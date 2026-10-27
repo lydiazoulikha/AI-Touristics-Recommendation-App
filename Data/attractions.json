@@ -1,0 +1,5500 @@
+[
+  {
+    "name": "Le Jardin d'Essai du Hamma",
+    "category": "Garden",
+    "city": "Algiers",
+    "gps": [
+      36.748,
+      3.076
+    ],
+    "description": "An 80-hectare garden designed in 1832 with exotic flora, research facilities, and historical significance (site of the 1932 Tarzan film). Features Moorish-inspired pavilions and shaded pathways.",
+    "rating": 4.7,
+    "cost": "150 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Metro Station",
+      "Museum of Fine Arts"
+    ],
+    "image": "Hamma-Algeirs.jpg"
+  },
+  {
+    "name": "Bardo Museum",
+    "category": "Museum",
+    "city": "Algiers",
+    "gps": [
+      36.764,
+      3.0577
+    ],
+    "description": "Housed in a 19th-century Ottoman palace, showcases prehistoric artifacts, traditional costumes, and Roman mosaics. Highlights include Berber jewelry collections.",
+    "rating": 4.5,
+    "cost": "300 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Cafes",
+      "Public Transport",
+      "Casbah"
+    ],
+    "image": "bardo.jpg"
+  },
+  {
+    "name": "Notre Dame d'Afrique",
+    "category": "Cultural",
+    "city": "Algiers",
+    "gps": [
+      36.8028,
+      3.0396
+    ],
+    "description": "Neo-Byzantine basilica (1872) offering panoramic bay views. Features a silver statue of the Virgin Mary and interfaith inscriptions in French/Arabic.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Cable Car Station",
+      "Souvenir Shops"
+    ],
+    "image": "NotreDameDafrique.jpg"
+  },
+  {
+    "name": "Casbah of Algiers",
+    "category": "Historical",
+    "city": "Algiers",
+    "gps": [
+      36.7848,
+      3.06
+    ],
+    "description": "UNESCO World Heritage Site with Ottoman-era palaces, mosques, and labyrinthine streets. Key landmarks: Ketchaoua Mosque (1612) and Dar Hassan Pacha.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Traditional Tea Houses",
+      "Carpet Workshops",
+      "Guided Tour Offices"
+    ],
+    "image": "La-casbah-dAlger.jpg"
+  },
+  {
+    "name": "Martyrs' Memorial (Maqam Echahid)",
+    "category": "Historical",
+    "city": "Algiers",
+    "gps": [
+      36.7742,
+      3.0703
+    ],
+    "description": "A monument commemorating Algeria's independence struggle, featuring three palm leaves and an eternal flame",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Public Transport",
+      "Restaurants"
+    ],
+    "image": "memorial-du-martyr.jpg"
+  },
+  {
+    "name": "Ketchaoua Mosque",
+    "category": "Cultural",
+    "city": "Algiers",
+    "gps": [
+      36.7852,
+      3.06049
+    ],
+    "description": "A blend of Moorish and Byzantine styles, originally a mosque, then a cathedral, and now a mosque again",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Casbah",
+      "Restaurants"
+    ],
+    "image": "ketchaoua-mosque.jpg"
+  },
+  {
+    "name": "Palais des Raïs",
+    "category": "Cultural",
+    "city": "Algiers",
+    "gps": [
+      36.78861,
+      3.06364
+    ],
+    "description": "A 16th-century palace showcasing Ottoman grandeur, located in the lower Casbah",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Casbah",
+      "Restaurants"
+    ],
+    "image": "Palais_des_Raisr.jpg"
+  },
+  {
+    "name": "Garden of Prague",
+    "category": "Garden",
+    "city": "Algiers",
+    "gps": [
+      36.789,
+      3.059
+    ],
+    "description": "Known for its vibrant street art portraits and parakeets, offering a lively atmosphere.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "0.5 hour",
+    "nearby_amenities": [
+      "Public Transport",
+      "Cafes"
+    ],
+    "image": "Garden_of_Prague.jpg"
+  },
+  {
+    "name": "Djamaâ El-Djazaïr",
+    "category": "Religious",
+    "city": "Algiers",
+    "gps": [
+      36.73583,
+      3.13806
+    ],
+    "description": "The third-largest mosque in the world, featuring the world's tallest minaret at 265 meters. It includes a prayer hall for 120,000 worshippers, a one-million book library, and a museum of Islamic art.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Public Transport",
+      "Restaurants",
+      "Shopping Centers"
+    ],
+    "image": "Djamaâ_El-Djazaïr.jpg"
+  },
+  {
+    "name": "La Grande Poste d'Alger",
+    "category": "Cultural",
+    "city": "Algiers",
+    "gps": [
+      36.7742,
+      3.0583
+    ],
+    "description": "A masterpiece of neo-Moorish architecture, now housing the Museum of Post and Telecommunications. Features intricate geometric patterns and vaulted ceilings.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Public Transport",
+      "Restaurants",
+      "Casbah"
+    ],
+    "unique_feature": "Historical significance as a colonial-era post office.",
+    "image": "La_Grande_post.jpg"
+  },
+  {
+    "name": "Teri Park",
+    "category": "Amusement Park",
+    "city": "Algiers",
+    "gps": [
+      36.75,
+      3.0333
+    ],
+    "description": "An indoor amusement park featuring children's rides, climbing games, a 4D theater, and a food court.",
+    "rating": 4.5,
+    "cost": "300 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Food Court",
+      "Secure Parking"
+    ],
+    "image": "Teri_park.jpg"
+  },
+  {
+    "name": "Beb Ezzouar Shopping Mall",
+    "category": "Shopping Mall",
+    "city": "Algiers",
+    "gps": [
+      36.7236,
+      3.1825
+    ],
+    "description": "A large shopping mall offering a variety of international and local retail stores, entertainment options, and dining facilities.",
+    "rating": 4.3,
+    "cost": "Variable",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Cinema",
+      "Food Court",
+      "Parking"
+    ],
+    "image": "bab_ezzouar.jpg"
+  },
+  {
+    "name": "Musée des Beaux-Arts d'Alger",
+    "category": "Museum",
+    "city": "Algiers",
+    "gps": [
+      36.748,
+      3.076
+    ],
+    "description": "Features a diverse collection of Algerian and international art, including works from the 19th and 20th centuries.",
+    "rating": 4.4,
+    "cost": "200 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Jardin d'Essai du Hamma",
+      "Public Transport"
+    ],
+    "image": "Musee-des-beaux-arts.jpg"
+  },
+  {
+    "name": "Port Sidi Fredj",
+    "category": "Port",
+    "city": "Algiers",
+    "gps": [
+      36.7667,
+      2.8833
+    ],
+    "description": "A scenic port area with historical significance as the site of the French landing in 1830. Offers beautiful views and seafood restaurants.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Beach Access"
+    ],
+    "image": "Port_de_Sidi_Fredj.jpg"
+  },
+  {
+    "name": "Garden City Mall",
+    "category": "Shopping Mall",
+    "city": "Algiers",
+    "gps": [
+      36.7507,
+      2.9517
+    ],
+    "description": "A premier shopping and entertainment hub in Dély Ibrahim, Algiers. It features a diverse range of retail outlets from international brands to local boutiques. The mall provides various dining options and recreational facilities including cinemas and play areas for children.",
+    "rating": 4.2,
+    "cost": "Variable",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Cinemas",
+      "Play areas",
+      "Parking"
+    ],
+    "image": "Garden_City_Mall.jpeg"
+  },
+  {
+    "name": "Tipaza Roman Ruins",
+    "category": "Historical",
+    "city": "Tipaza",
+    "gps": [
+      36.5894,
+      2.55
+    ],
+    "description": "Coastal UNESCO site with 3rd-century Christian basilica, Roman theater, and thermal baths. Notable for Phoenician-Roman fusion architecture.",
+    "rating": 4.7,
+    "cost": "400 DZD",
+    "visit_duration": "3 hours",
+    "nearby_amenities": [
+      "Beach Access",
+      "Archaeological Museum"
+    ],
+    "image": "Tipaza_Romain_ruins.jpg"
+  },
+  {
+    "name": "Royal Mausoleum of Mauretania (Kbour-er-Roumia)",
+    "category": "Historical",
+    "city": "Tipaza",
+    "gps": [
+      36.6,
+      2.45
+    ],
+    "description": "Ancient mausoleum believed to be the tomb of King Juba II and Queen Cleopatra Selene.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Scenic Views",
+      "Local Guides"
+    ],
+    "tourist_type": "Archaeology Enthusiasts",
+    "image": "Royal_Mausoleum_of_Mauretania.jpg"
+  },
+  {
+    "name": "Chréa Mountains",
+    "category": "Nature",
+    "city": "Blida",
+    "gps": [
+      36.428455,
+      2.879427
+    ],
+    "description": "A breathtaking mountain range within Chréa National Park, offering stunning landscapes, diverse flora and fauna, and a cool climate. It is known for its ancient Atlas cedar forests and is home to a population of the endangered Barbary macaque.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-12 hours",
+    "nearby_amenities": [
+      "Hiking trails",
+      "Picnic spots",
+      "Lookout points"
+    ],
+    "image": "cherea_mountains.jpg"
+  },
+  {
+    "name": "Monastère de Tibhirine",
+    "category": "Religious",
+    "city": "Médéa",
+    "gps": [
+      36.2956,
+      2.7157
+    ],
+    "description": "A monastery with historical and religious significance, located near Médéa.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Limited"
+    ],
+    "image": "Monastère_de_Tibhirine.jpg"
+  },
+  {
+    "name": "Lac Dhaya",
+    "category": "Lake",
+    "city": "Médéa",
+    "gps": [
+      36.3666,
+      2.6918
+    ],
+    "description": "A body of water near Médéa, offering scenic views and a natural environment.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "3-5 hours",
+    "nearby_amenities": [
+      "Limited"
+    ],
+    "image": "lac_dhya.jpg"
+  },
+  {
+    "name": "Cascade Zonday (Zonday Waterfalls)",
+    "category": "Nature",
+    "city": "Médéa",
+    "gps": [
+      36.3493,
+      2.8018
+    ],
+    "description": "A beautiful set of waterfalls located in El-Hamdania, near Médéa, Algeria. It's a popular destination for hiking and day trips, offering scenic trails and natural beauty[3][6].",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "5-8 hours",
+    "nearby_amenities": [
+      "Hiking trails"
+    ],
+    "image": "cascade_zonday.jpg"
+  },
+  {
+    "name": "Fort Santa Cruz",
+    "category": "Historical",
+    "city": "Oran",
+    "gps": [
+      35.7083,
+      -0.6548
+    ],
+    "description": "16th-century Spanish fortress complex with chapel and underground tunnels. Offers views of Murdjajo Mountain and Oran Bay.",
+    "rating": 4.6,
+    "cost": "300 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Cable Car to Bey's Palace",
+      "Seafood Restaurants"
+    ],
+    "image": "fort_santa_cruz.jpg"
+  },
+  {
+    "name": "Bey's Palace",
+    "category": "Cultural",
+    "city": "Oran",
+    "gps": [
+      35.7,
+      -0.65
+    ],
+    "description": "18th-century palace showcasing Ottoman architecture. Features intricate tilework and historical artifacts.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Sidi El Houari District",
+      "Restaurants",
+      "Cable Car Station"
+    ],
+    "image": "beys_palace_oran.jpg"
+  },
+  {
+    "name": "Boulevard des Lions",
+    "category": "Shopping Mall",
+    "city": "Oran",
+    "gps": [
+      35.7,
+      -0.63
+    ],
+    "description": "A lively boulevard in Oran popular with families and groups of friends.",
+    "rating": 4.2,
+    "cost": "Variable",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Shopping Center",
+      "3D and 9D Cinemas",
+      "Trampoline Park",
+      "Ice Skating Rink",
+      "Various Restaurants"
+    ],
+    "image": "boulevard_des_lions.jpg"
+  },
+  {
+    "name": "Ahmed Zabana National Museum",
+    "category": "Museum",
+    "city": "Oran",
+    "gps": [
+      35.69,
+      -0.6453
+    ],
+    "description": "Features artifacts from ancient civilizations, including Roman mosaics and prehistoric tools.",
+    "rating": 4.4,
+    "cost": "200 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Public Transport",
+      "Restaurants",
+      "Cultural Center"
+    ],
+    "image": "ahmed_zabana_museum.jpg"
+  },
+  {
+    "name": "Cathedral of the Sacred Heart of Oran",
+    "category": "Cultural",
+    "city": "Oran",
+    "gps": [
+      35.7,
+      -0.646
+    ],
+    "description": "Roman and Byzantine landmark now serving as a public library and cultural center.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport",
+      "Bookstores"
+    ],
+    "image": "cathedral_sacred_heart_oran.jpg"
+  },
+  {
+    "name": "Oran Sea Front",
+    "category": "Nature",
+    "city": "Oran",
+    "gps": [
+      35.7096,
+      -0.643
+    ],
+    "description": "Picturesque coastal area with stunning views and a vibrant atmosphere.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "1-3 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Ice Cream Parlors",
+      "Beachside Cafes"
+    ],
+    "image": "oran_sea_front.jpg"
+  },
+  {
+    "name": "Canastel Forest",
+    "category": "Nature",
+    "city": "Oran",
+    "gps": [
+      35.762,
+      -0.56414
+    ],
+    "description": "Tranquil forest area ideal for hiking and relaxation.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Hiking Trails"
+    ],
+    "image": "canastel_forest.jpg"
+  },
+  {
+    "name": "Regional Theater of Oran",
+    "category": "Cultural",
+    "city": "Oran",
+    "gps": [
+      35.7,
+      -0.65
+    ],
+    "description": "Cultural center hosting local plays and concerts.",
+    "rating": 4.4,
+    "cost": "Variable",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport",
+      "Cultural Center"
+    ],
+    "image": "regional_theater_oran.jpg"
+  },
+  {
+    "name": "Centre Commercial et de Loisirs Es-Senia",
+    "category": "Shopping Mall",
+    "city": "Oran",
+    "gps": [
+      35.64,
+      -0.5904
+    ],
+    "description": "A modern shopping and leisure center featuring 120 stores, 3 cinemas, a bowling alley, kids' park, library, and hypermarket. Offers a diverse dining experience with 23 restaurants.",
+    "rating": 4.3,
+    "cost": "Variable",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking for 2000 vehicles",
+      "Public Transport",
+      "Restaurants"
+    ],
+    "image": "centre_commercial_es_senia.jpg"
+  },
+  {
+    "name": "AZ Mall Grand Oran",
+    "category": "Shopping Mall",
+    "city": "Oran",
+    "gps": [
+      35.676,
+      -0.6
+    ],
+    "description": "A shopping mall offering a variety of retail stores, dining options, and entertainment facilities.",
+    "rating": 3.9,
+    "cost": "Variable",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport",
+      "Parking"
+    ],
+    "image": "az_mall_grand_oran.jpg"
+  },
+  {
+    "name": "Abdelhamid Ben Badis Mosque",
+    "category": "Religious",
+    "city": "Oran",
+    "gps": [
+      35.697,
+      -0.623
+    ],
+    "description": "Inaugurated in 2015, this mosque is a revered place of worship and a prominent symbol of Oran, known for its Andalusian-Maghrebi architectural style. It can accommodate 25,000 worshipers. Its minaret is 104 meters high and covered in glass. It's a meeting place for high-level figures.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport"
+    ],
+    "image": "abdelhamid_ben_badis_mosque.jpg"
+  },
+  {
+    "name": "Arènes d'Oran",
+    "category": "Historical",
+    "city": "Oran",
+    "gps": [
+      35.69,
+      -0.66
+    ],
+    "description": "Originally built in 1890 (wooden structure) and rebuilt in 1908/1910, these are the only bullfighting arena in Algeria. It can host 10,000 spectators. Used for bullfighting, football, boxing, and wrestling. Reopened in 2018 after rehabilitation.",
+    "rating": 4.3,
+    "cost": "60 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport"
+    ],
+    "image": "arenes_oran.jpg"
+  },
+  {
+    "name": "Disco Maghreb",
+    "category": "Cultural",
+    "city": "Oran",
+    "gps": [
+      35.7,
+      -0.65
+    ],
+    "description": "A historic music store made famous by DJ Snake's music video. It's become a cultural landmark and a place of pilgrimage for fans of Raï music and a must-see for visitors to Oran. In 2022, French President Emmanuel Macron visited this location.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "0.5-1 hour",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport"
+    ],
+    "image": "disco_maghreb.jpg"
+  },
+  {
+    "name": "Sebkha of Oran",
+    "category": "Nature",
+    "city": "Oran",
+    "gps": [
+      35.56677413645729,
+      0.7907912564314122
+    ],
+    "description": "A salt lake located 15 km south of Oran in the municipality of Misserghin. It is a Ramsar site recognized for its importance as a habitat for migratory birds, including flamingos and other waders. The lake dries up during summer due to high evaporation rates and is surrounded by agricultural lands.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "3-5 hours",
+    "nearby_amenities": [
+      "Limited",
+      "Agricultural areas"
+    ],
+    "image": "sebkha_oran.jpg"
+  },
+  {
+    "name": "Great Mosque of Tlemcen",
+    "category": "Religious",
+    "city": "Tlemcen",
+    "gps": [
+      34.8833,
+      -1.3167
+    ],
+    "description": "Built in 1082, this mosque is a highlight of Tlemcen's Islamic heritage.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "City Center",
+      "Restaurants"
+    ],
+    "image": "great_mosque_tlemcen.jpg"
+  },
+  {
+    "name": "Al Mechouar Palace",
+    "category": "Historical",
+    "city": "Tlemcen",
+    "gps": [
+      34.8833,
+      -1.3089
+    ],
+    "description": "A Zianide Royal Palace with a rich history dating back to 1145.",
+    "rating": 4.6,
+    "cost": "300 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "City Center",
+      "Public Transport"
+    ],
+    "image": "al_mechouar_palace.jpg"
+  },
+  {
+    "name": "Mansourah Ruins",
+    "category": "Historical",
+    "city": "Tlemcen",
+    "gps": [
+      34.8709,
+      -1.3389
+    ],
+    "description": "Remains of a 14th-century citadel built by the Merinid dynasty.",
+    "rating": 4.4,
+    "cost": "80 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Public Transport",
+      "Restaurants"
+    ],
+    "image": "mansourah_ruins.jpg"
+  },
+  {
+    "name": "Lalla Setti Plateau",
+    "category": "Nature",
+    "city": "Tlemcen",
+    "gps": [
+      34.8685,
+      -1.32
+    ],
+    "description": "Offers panoramic views of Tlemcen from a height of 1000 meters.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-5 hours",
+    "nearby_amenities": [
+      "Public Transport",
+      "Restaurants"
+    ],
+    "image": "lalla_setti_plateau.jpg"
+  },
+  {
+    "name": "Beni Add Cave",
+    "category": "Nature",
+    "city": "Tlemcen",
+    "gps": [
+      34.8536,
+      -1.2
+    ],
+    "description": "A natural cave located about 30 minutes from Tlemcen.",
+    "rating": 4.4,
+    "cost": "50 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Public Transport",
+      "Picnic Areas"
+    ],
+    "image": "beni_add_cave.jpg"
+  },
+  {
+    "name": "El Ourit Waterfalls",
+    "category": "Nature",
+    "city": "Tlemcen",
+    "gps": [
+      34.86,
+      -1.27
+    ],
+    "description": "A scenic waterfall area ideal for hiking and relaxation.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "Picnic Areas"
+    ],
+    "image": "el_ourit_waterfalls.jpg"
+  },
+  {
+    "name": "Marsa Ben M'hidi Beach",
+    "category": "Nature",
+    "city": "Tlemcen",
+    "gps": [
+      35.08418725538024,
+      -2.207698122669854
+    ],
+    "description": "A coastal area with beaches and scenic views.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "3-10 hours",
+    "nearby_amenities": [
+      "Beach Amenities",
+      "Water Sports Rentals",
+      "Parking",
+      "Restrooms",
+      "Restaurants",
+      "Cafes"
+    ],
+    "image": "Marsa_Ben_M'hidi_Beach.jpg"
+  },
+  {
+    "name": "Mosquée Sidi Boumediene",
+    "category": "Religious",
+    "city": "Tlemcen",
+    "gps": [
+      34.8778,
+      -1.2896
+    ],
+    "description": "A mosque located in the El Eubbad district of Tlemcen. It was originally built as a tomb in 1339 by the Merinid sultan Abou l'Hassan Ali as an annex to the mausoleum of Sidi Boumediene and includes a madrasa (built in 1347), a small palace (Dar es Sultân), a zaouia, a hammam, and latrines.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Transport"
+    ],
+    "image": "mosquee_sidi_boumediene.jpg"
+  },
+  {
+    "name": "Timgad Ruins",
+    "category": "Historical",
+    "city": "Batna",
+    "gps": [
+      35.4875,
+      6.4681
+    ],
+    "description": "Complete Roman grid city (100 AD) with 3,500-seat theater, Trajan's Arch, and advanced drainage systems. Called 'Algerian Pompeii'.",
+    "rating": 4.6,
+    "cost": "500 DZD",
+    "visit_duration": "2.5 hours",
+    "nearby_amenities": [
+      "Visitor Center",
+      "Guided Tours"
+    ],
+    "image": "Timgad_Ruins.jpg"
+  },
+  {
+    "name": "Cap Carbon",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.9127,
+      5.0999
+    ],
+    "description": "Dramatic limestone cliffs with 1906 lighthouse. Hiking trails connect to Aokas coastal caves and Gouraya National Park.",
+    "rating": 4.3,
+    "cost": "200 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Ferry Terminal"
+    ],
+    "image": "Cap_Carbon.jpg"
+  },
+  {
+    "name": "Constantine Bridge",
+    "category": "Cultural",
+    "city": "Constantine",
+    "gps": [
+      36.365,
+      6.6147
+    ],
+    "description": "'City of Bridges' featuring Sidi M'Cid suspension bridge (1912) and Palais d'Ahmed Bey. Historic Jewish quarter with Ottoman architecture.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "3 hours",
+    "nearby_amenities": [
+      "Cable Cars",
+      "Traditional Bakeries"
+    ],
+    "image": "Constantine_Bridge.jpg"
+  },
+  {
+    "name": "Cirta Museum",
+    "category": "Museum",
+    "city": "Constantine",
+    "gps": [
+      36.365,
+      6.6147
+    ],
+    "description": "A well-preserved Roman mosaic depicting allegorical representations of the four seasons. Typical of Roman-era floor decorations in wealthy homes, it exhibits intricate designs and a variety of colored tiles.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Museum Cafe",
+      "Gift Shop"
+    ],
+    "image": "Cirta_Museum.jpg"
+  },
+  {
+    "name": "Tassili n'Ajjer",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      25.5,
+      9
+    ],
+    "description": "UNESCO World Heritage sandstone plateau with 15,000+ Neolithic rock engravings. Features 'Crying Cow' and 'Swimming People' art sites.",
+    "rating": 4.7,
+    "cost": "600 DZD",
+    "visit_duration": "8-12 hours",
+    "nearby_amenities": [
+      "Campgrounds",
+      "Guided 4x4 Tours"
+    ],
+    "image": "Tassili_n'Ajjer.jpg"
+  },
+  {
+    "name": "Moul N'Aga Pass",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      24.004,
+      10.9439
+    ],
+    "description": "Dramatic mountain pass offering panoramic desert views and ancient rock carvings. Popular for hiking and photography.",
+    "rating": 4.6,
+    "cost": "300 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Campgrounds",
+      "Local Guides"
+    ],
+    "image": "Moul_N'Aga_Pass.jpg"
+  },
+  {
+    "name": "Tadrart Rouge",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      23.6721146,
+      10.896877
+    ],
+    "description": "Stunning red sandstone formations and dunes, known as the 'Red Tadrart.' Iconic Sahara Desert landscape.",
+    "rating": 4.8,
+    "cost": "1500 DZD",
+    "visit_duration": "4-10 hours",
+    "nearby_amenities": [
+      "Desert Camps",
+      "4x4 Rentals"
+    ],
+    "image": "Tadrart_Rouge.webp"
+  },
+  {
+    "name": "Essendilène Valley",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      24.959595,
+      9.009221
+    ],
+    "description": "Remote valley with striking sandstone cliffs and prehistoric rock art. Ideal for off-road exploration.",
+    "rating": 4.9,
+    "cost": "0 DZD",
+    "visit_duration": "5-6 hours",
+    "nearby_amenities": [
+      "Camping Sites",
+      "Guided Tours"
+    ],
+    "image": "Essendilène_Valley.jpg"
+  },
+  {
+    "name": "Fort Charlet",
+    "category": "Historical",
+    "city": "Djanet",
+    "gps": [
+      24.5514523,
+      9.4842383
+    ],
+    "description": "19th-century Ottoman-era fort offering insights into Djanet's history and strategic desert trade routes.",
+    "rating": 4.2,
+    "cost": "100 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Museum",
+      "Town Center"
+    ],
+    "image": "Fort_Charlet.jpg"
+  },
+  {
+    "name": "Iherir Valley",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      25.4173294,
+      8.4179192
+    ],
+    "description": "UNESCO-listed valley with freshwater springs, prehistoric engravings, and rare Saharan wildlife.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Eco-Lodges",
+      "Guided Hikes",
+      "Oasis d' iherir"
+    ],
+    "image": "iherir-valey-djanet.jpg"
+  },
+  {
+    "name": "Tikoubaouine Arch",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      24.7392189,
+      9.1717242
+    ],
+    "description": "Natural sandstone arch sculpted by erosion. A breathtaking spot for sunset views and photography.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Picnic Areas"
+    ],
+    "image": "Tikoubaouine_Arch.jpg"
+  },
+  {
+    "name": "Sefar Rock Art Site",
+    "category": "Historical",
+    "city": "Djanet",
+    "gps": [
+      24.4753933,
+      9.9130294
+    ],
+    "description": "One of the most iconic rock art sites in the Tassili n'Ajjer region, featuring Neolithic-era paintings and carvings dating back to 6000 BCE. Highlights include the famous 'Great God of Sefar,' a towering humanoid figure, and vivid scenes of ancient pastoral life. A UNESCO World Heritage gem.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Campgrounds"
+    ],
+    "image": "sefar-rock-site-djanet.jpg"
+  },
+  {
+    "name": "Djemila",
+    "category": "Historical",
+    "city": "Sétif",
+    "gps": [
+      36.32,
+      5.735
+    ],
+    "description": "Best-preserved Roman town in North Africa with Capitolium temple, 3,000-seat theater, and mosaic-filled Christian quarter.",
+    "rating": 4.6,
+    "cost": "400 DZD",
+    "visit_duration": "2.5 hours",
+    "nearby_amenities": [
+      "Archaeological Museum",
+      "Hiking Trails"
+    ],
+    "image": "Djemila.jpg"
+  },
+  {
+    "name": "Basilique Saint Augustin",
+    "category": "Cultural",
+    "city": "Annaba",
+    "gps": [
+      36.88194,
+      7.74472
+    ],
+    "description": "A 19th-century basilica blending Roman, Byzantine, and Berbero-Moorish styles, perched atop the Hill of Hippo in Annaba, housing a relic of Saint Augustine.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "0.5-1 hour",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Restrooms",
+      "Museum",
+      "Archaeological Site"
+    ],
+    "image": "Basilique_Saint_Augustin.jpg"
+  },
+  {
+    "name": "Musee des Ruines d' Hippone",
+    "category": "Museum",
+    "city": "Annaba",
+    "gps": [
+      36.86667,
+      7.73333
+    ],
+    "description": "A museum showcasing artifacts from over a century of excavations at Hippo Regius, offering panoramic views of Annaba and its historical landmarks.",
+    "rating": 4,
+    "cost": "200 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Public Restrooms",
+      "Gift Shop",
+      "Guided Tours",
+      "Information Center"
+    ],
+    "image": "Musee_des_Ruines_d'Hippone.jpg"
+  },
+  {
+    "name": "Farouk Land",
+    "category": "Amusement Park",
+    "city": "Annaba",
+    "gps": [
+      36.866,
+      7.7346
+    ],
+    "description": "An amusement park in Annaba offering various rides, games, and family-friendly attractions, ideal for leisure and entertainment.",
+    "rating": 5,
+    "cost": "100 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Public Restrooms",
+      "Gift Shop",
+      "Picnic Areas",
+      "First Aid Stations"
+    ],
+    "image": "Farouk_Land.jpg"
+  },
+  {
+    "name": "Seraidi Forest",
+    "category": "Nature",
+    "city": "Annaba",
+    "gps": [
+      36.91667,
+      7.66667
+    ],
+    "description": "A scenic location in Seraïdi, known for its lush forests, mountain views, and tranquil atmosphere, ideal for nature lovers and hikers.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Cafés",
+      "Public Restrooms",
+      "Hiking Trails",
+      "Scenic Viewpoints"
+    ],
+    "image": "Seraidi_Forest.jpg"
+  },
+  {
+    "name": "Hammam Debagh Hot Springs",
+    "category": "Nature",
+    "city": "Guelma",
+    "gps": [
+      36.46111,
+      7.26667
+    ],
+    "description": "A natural hot spring in Guelma, famous for its therapeutic waters and stunning waterfall, attracting visitors seeking relaxation and wellness.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Cafés",
+      "Public Restrooms",
+      "Parking",
+      "Thermal Baths",
+      "Souvenir Shops"
+    ],
+    "image": "hammam-debagh-guelma.jpg"
+  },
+  {
+    "name": "Guelma Roman Theatre",
+    "category": "Historical",
+    "city": "Guelma",
+    "gps": [
+      36.4672,
+      7.4333
+    ],
+    "description": "A well-preserved ancient Roman amphitheater in Guelma, showcasing impressive architecture and hosting cultural events and performances.",
+    "rating": 4,
+    "cost": "100 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Cafés",
+      "Public Restrooms"
+    ],
+    "image": "Guelma_Roman_Theatre.jpg"
+  },
+  {
+    "name": "Parc National El Kala",
+    "category": "Nature",
+    "city": "El Tarf",
+    "gps": [
+      36.8781,
+      8.4436
+    ],
+    "description": "A UNESCO-listed national park in northeastern Algeria, known for its diverse ecosystems, rich wildlife, and scenic lakes, making it a paradise for nature lovers and birdwatchers.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Scenic Viewpoints",
+      "Visitor Center",
+      "Wildlife Observation Areas",
+      "Public Restrooms"
+    ],
+    "image": "Parc_National_El_Kala.jpg"
+  },
+  {
+    "name": "National Museum of Antiquities of Algiers",
+    "category": "Museum",
+    "city": "Algiers",
+    "gps": [
+      36.76139,
+      3.04611
+    ],
+    "description": "The oldest museum in Algeria and Africa, showcasing a vast collection of classical antiquities and Islamic art from various Arab-Muslim dynasties, located in Algiers' Freedom Park.",
+    "rating": 4.4,
+    "cost": "200 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Public Restrooms",
+      "Library"
+    ],
+    "image": "National_Museum_of_Antiquities_of_Algiers.jpg"
+  },
+  {
+    "name": "Dounia Parc",
+    "category": "Nature",
+    "city": "Algiers",
+    "gps": [
+      36.74305,
+      2.9724
+    ],
+    "description": "A vast urban park in Algiers, offering lush green spaces, walking trails, recreational areas, and scenic views, perfect for relaxation and outdoor activities.",
+    "rating": 3.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Restaurants",
+      "Cafés",
+      "Playgrounds",
+      "Walking Trails",
+      "Picnic Areas",
+      "Public Restrooms",
+      "Parking"
+    ],
+    "image": "Dounia_Parc.jpg"
+  },
+  {
+    "name": "Villa Abd-el-Tif",
+    "category": "Museum",
+    "city": "Algiers",
+    "gps": [
+      36.74504,
+      3.0733
+    ],
+    "description": "A historic villa in Algiers, known for its Moorish architecture and artistic legacy, once home to the Abd-el-Tif Prize laureates, fostering creativity and cultural exchange.",
+    "rating": 4.3,
+    "cost": "150 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Public Restrooms",
+      "Scenic Viewpoints"
+    ],
+    "image": "Villa_Abd-el-Tif.jpg"
+  },
+  {
+    "name": "Villa Boulkine",
+    "category": "Historical",
+    "city": "Algiers",
+    "gps": [
+      36.7345,
+      3.0915
+    ],
+    "description": "A 19th-century architectural gem in Hussein Dey, Algiers, once the secondary residence of Dey Hussein, now serving as the temporary home for the Grand Museum of Africa.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Restaurants",
+      "Public Restrooms",
+      "Parking",
+      "Metro Station",
+      "Stadium"
+    ],
+    "image": "Villa_Boulkine.jpg"
+  },
+  {
+    "name": "M'Zab Valley",
+    "category": "Cultural",
+    "city": "Ghardaïa",
+    "gps": [
+      32.49,
+      3.67
+    ],
+    "description": "A UNESCO World Heritage site, M'Zab Valley features five fortified cities established in the 10th century by the Ibadites, showcasing unique medieval architecture and traditional human habitat adapted to the Sahara Desert environment.",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 days",
+    "nearby_amenities": [
+      "Hotels",
+      "Restaurants",
+      "Guided Tours",
+      "Souvenir Shops",
+      "Cafés"
+    ],
+    "image": "M'Zab_Valley.jpg"
+  },
+  {
+    "name": "Ain El Fouara Fountain",
+    "category": "Cultural",
+    "city": "Sétif",
+    "gps": [
+      36.18944,
+      5.40497
+    ],
+    "description": "A renowned fountain known for its intricate sculpture and as a symbol of Sétif.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "0.5 hour",
+    "nearby_amenities": [
+      "Cafés",
+      "Shops"
+    ],
+    "image": "Ain_El_Fouara_Fountain.jpg"
+  },
+  {
+    "name": "Sétif Archaeological Museum",
+    "category": "Museum",
+    "city": "Sétif",
+    "gps": [
+      36.192186258904,
+      5.409908696237017
+    ],
+    "description": "Museum housing artifacts from the Roman and Byzantine periods.",
+    "rating": 4.5,
+    "cost": "150 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Gift Shop",
+      "Guided Tours"
+    ],
+    "image": "Sétif_Archaeological_Museum.jpg"
+  },
+  {
+    "name": "Park Mall Sétif",
+    "category": "Shopping Mall",
+    "city": "Sétif",
+    "gps": [
+      36.1911,
+      5.4137
+    ],
+    "description": "A modern shopping center with various retail outlets and an indoor amusement park.",
+    "rating": 4.6,
+    "cost": "Variable",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Food Court",
+      "parking",
+      "prayer Areas"
+    ],
+    "image": "Park_Mall_Sétif.jpg"
+  },
+  {
+    "name": "Emir Abdelkader Mosque",
+    "category": "Religious",
+    "city": "Constantine",
+    "gps": [
+      36.34713210397179,
+      6.603390940422307
+    ],
+    "description": "One of the largest mosques in Algeria, showcasing stunning Ottoman-inspired architecture.",
+    "rating": 4.9,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Prayer Areas",
+      "Shops"
+    ],
+    "image": "Emir_Abdelkader_Mosque.jpg"
+  },
+  {
+    "name": "Pont Sidi M'Cid",
+    "category": "Nature",
+    "city": "Constantine",
+    "gps": [
+      36.37264181304701,
+      6.614391153916172
+    ],
+    "description": "A suspension bridge offering breathtaking panoramic views of the Rhumel Gorge.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "0.5 hour",
+    "nearby_amenities": [
+      "Photo Spots",
+      "Benches",
+      "Viewpoints"
+    ],
+    "image": "Pont_Sidi_M'Cid.jpg"
+  },
+  {
+    "name": "Monument aux Morts",
+    "category": "Historical",
+    "city": "Constantine",
+    "gps": [
+      36.37536529384592,
+      6.613642625080477
+    ],
+    "description": "A war memorial perched atop a hill, providing expansive city views.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Viewpoints",
+      "Benches"
+    ],
+    "image": "Monument_aux_Morts.jpg"
+  },
+  {
+    "name": "Palais d'Ahmed Bey",
+    "category": "Historical",
+    "city": "Constantine",
+    "gps": [
+      36.367958942038435,
+      6.611419780901351
+    ],
+    "description": "A historic palace reflecting Ottoman-era architecture with beautiful courtyards.",
+    "rating": 4.7,
+    "cost": "250 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Gift Shop"
+    ],
+    "image": "Palais_d'Ahmed_Bey.jpg"
+  },
+  {
+    "name": "Hoggar Mountains",
+    "category": "Nature",
+    "city": "Tamanrasset",
+    "gps": [
+      23.290495650409653,
+      5.536439029266573
+    ],
+    "description": "A breathtaking desert landscape with volcanic mountains, scenic sunrises, and home to the Assekrem Plateau.",
+    "rating": 4.6,
+    "cost": "Variable",
+    "visit_duration": "8-12 hours",
+    "nearby_amenities": [
+      "Camping Areas",
+      "Hiking Trails"
+    ],
+    "image": "Hoggar_Mountains.jpg"
+  },
+  {
+    "name": "Assekrem Plateau",
+    "category": "Nature",
+    "city": "Tamanrasset",
+    "gps": [
+      23.28451888591167,
+      5.608760087488796
+    ],
+    "description": "A high-altitude plateau offering stunning sunrise and sunset views, famously visited by Charles de Foucauld.",
+    "rating": 4.7,
+    "cost": "Variable",
+    "visit_duration": "8-16 hours",
+    "nearby_amenities": [
+      "Lodges",
+      "Photography Spots"
+    ],
+    "image": "Assekrem_Plateau.jpg"
+  },
+  {
+    "name": "Taghit Oasis",
+    "category": "Nature",
+    "city": "Béchar",
+    "gps": [
+      30.92518861793609,
+      -2.030575203968185
+    ],
+    "description": "A beautiful desert oasis with massive sand dunes and palm groves, perfect for relaxation and adventure.",
+    "rating": 4.8,
+    "cost": "Variable",
+    "visit_duration": "6-12 hours",
+    "nearby_amenities": [
+      "Hotels",
+      "Camel Rides",
+      "Sandboarding"
+    ],
+    "image": "Taghit_Oasis.webp"
+  },
+  {
+    "name": "Ahaggar National Park",
+    "category": "Nature",
+    "city": "Tamanrasset",
+    "gps": [
+      23.1432003,
+      6.411794
+    ],
+    "description": "Vast protected desert park encompassing volcanic peaks, sand dunes, and archaeological sites. Home to the endangered Saharan cheetah.",
+    "rating": 4.7,
+    "cost": "800 DZD (entry permit)",
+    "visit_duration": "6-14 hours",
+    "nearby_amenities": [
+      "Visitor Center",
+      "Campgrounds"
+    ],
+    "image": "ahaggar-national-park.jpg"
+  },
+  {
+    "name": "National Museum of Ahaggar",
+    "category": "Museum",
+    "city": "Tamanrasset",
+    "gps": [
+      22.7976,
+      5.5391
+    ],
+    "description": "A museum dedicated to preserving the cultural and natural heritage of the Ahaggar (Hoggar) region. Exhibits include Tuareg artifacts, traditional jewelry, tools, historical photographs, and displays on the area's geology, prehistoric rock art, and nomadic lifestyles. Highlights the ecological and anthropological significance of the Ahaggar Cultural Park, a UNESCO-recognized site.",
+    "rating": 4.2,
+    "cost": "200 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Souvenir Shops",
+      "Cafes",
+      "Town Center"
+    ],
+    "image": "National_Museum_of_Ahaggar.jpg"
+  },
+  {
+    "name": "Tazrouk Village",
+    "category": "Cultural",
+    "city": "Tamanrasset",
+    "gps": [
+      23.4225572,
+      6.2650813
+    ],
+    "description": "Traditional Tuareg village nestled in the Hoggar Mountains. Offers insights into nomadic lifestyles and handicrafts like silver jewelry.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Local Markets",
+      "Guided Village Tours"
+    ],
+    "image": "Tazrouk_Village.jpg"
+  },
+  {
+    "name": "Erg Tihodaïne",
+    "category": "Nature",
+    "city": "Tamanrasset",
+    "gps": [
+      25.2666667,
+      6.5333333
+    ],
+    "description": "Remote dune field ideal for 4x4 safaris, camel treks, and stargazing. Known for its golden sands and isolation.",
+    "rating": 4.6,
+    "cost": "2500 DZD (guided tour)",
+    "visit_duration": "8-12 hours",
+    "nearby_amenities": [
+      "Desert Camps",
+      "Tour Agencies"
+    ],
+    "image": "Erg_Tihodaïne.jpg"
+  },
+  {
+    "name": "Tikjda National Park",
+    "category": "Nature",
+    "city": "Bouira",
+    "gps": [
+      36.44312894176837,
+      4.11527339439725
+    ],
+    "description": "A scenic mountain resort in the Djurdjura Range, offering skiing in winter and hiking in summer. Known for its stunning alpine views.",
+    "rating": 4.3,
+    "cost": "Variable",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Ski Rentals",
+      "Restaurants",
+      "Hiking Trails"
+    ],
+    "image": "Tikjda_National_Park.jpg"
+  },
+  {
+    "name": "Brezina Oasis",
+    "category": "Nature",
+    "city": "El Bayadh",
+    "gps": [
+      33.0978,
+      1.2587
+    ],
+    "description": "An oasis town at the foot of the Saharan Atlas. Explore the traditional palm groves and witness the ancient system of water distribution. Rich in prehistoric vestiges, including rock engravings.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Local shops",
+      "Basic services"
+    ],
+    "image": "brezina-oasis-bayadh.jpg"
+  },
+  {
+    "name": "Hammam Salihine",
+    "category": "Nature",
+    "city": "Khenchela",
+    "gps": [
+      35.4403,
+      7.0844
+    ],
+    "description": "Sulphur springs known for their medical properties, believed to heal skin conditions and rheumatism. Visited for recreation and increasingly popular[1][2].",
+    "rating": 4.2,
+    "cost": "250 DZD",
+    "visit_duration": "3-6 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Hammam_Salihine.jpg"
+  },
+  {
+    "name": "Aqua Palm Les Jardains des Zibans Biskra",
+    "category": "Amusement Park",
+    "city": "Biskra",
+    "gps": [
+      34.8252,
+      5.7731
+    ],
+    "description": "A water park offering recreation and entertainment.",
+    "rating": 4.5,
+    "cost": "1800 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Water slides",
+      "Swimming pools",
+      "Refreshments"
+    ],
+    "image": "aqua-palm-biskra.jpg"
+  },
+  {
+    "name": "Landon Garden",
+    "category": "Garden",
+    "city": "Biskra",
+    "gps": [
+      34.8457,
+      5.7336
+    ],
+    "description": "A public garden providing a relaxing venue for families. Biskra's breathtaking public gardens provide families with the perfect venue to relax and spend time together [1][2].",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Landon_Garden.jpg"
+  },
+  {
+    "name": "Sidna Oqba Ibn Nafi Mosque",
+    "category": "Religious",
+    "city": "Biskra",
+    "gps": [
+      34.8505,
+      5.6973
+    ],
+    "description": "A significant mosque near Biskra, reflecting the region's spiritual heritage [2].",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Sidna_Oqba_Ibn_Nafi_Mosque.jpg"
+  },
+  {
+    "name": "Timimoun Oasis",
+    "category": "Nature",
+    "city": "Timimoun",
+    "gps": [
+      29.2689,
+      0.231
+    ],
+    "description": "A small oasis town known as the 'Red Oasis' with distinctive red mud-brick architecture in the Sudanese style. Explore the ancient Ksour, palm groves, and experience the unique blend of Berber, Arab, and African cultures.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 days",
+    "nearby_amenities": [
+      "Local Guesthouses",
+      "Restaurants serving traditional cuisine",
+      "Souvenir Shops"
+    ],
+    "image": "Timimoun_Oasis.jpg"
+  },
+  {
+    "name": "Ksar Draa",
+    "category": "Historical",
+    "city": "Timimoun",
+    "gps": [
+      29.5457,
+      0.1818
+    ],
+    "description": "A fascinating architectural wonder and one of the most significant and well-preserved ksars in the Timimoun region. Built in the 14th century with walls made of sand, straw, and clay, it features narrow alleys, winding staircases, and hidden courtyards. It has houses, mosques and kitchens.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-6 hours",
+    "nearby_amenities": [
+      "Local shops",
+      "Restaurants"
+    ],
+    "image": "Ksar_Draa.jpg"
+  },
+  {
+    "name": "La Gazelle d'Or Resort & Spa",
+    "category": "Resort",
+    "city": "El Oued",
+    "gps": [
+      33.3494,
+      6.8038
+    ],
+    "description": "A luxurious 4.5-star resort and spa in El Oued, offering a unique desert experience with tent and deluxe room accommodations. Features 3 outdoor pools, an indoor pool, a full-service spa, and multiple dining options serving international cuisine [1][3].",
+    "rating": 4.2,
+    "cost": "20000 DZD",
+    "visit_duration": "2-3 days",
+    "nearby_amenities": [
+      "Spa",
+      "Swimming pools",
+      "Restaurants",
+      "Fitness center"
+    ],
+    "image": "la-gazelle-dor-eloued.jpg"
+  },
+  {
+    "name": "The Dunes of El Oued",
+    "category": "Nature",
+    "city": "El Oued",
+    "gps": [33.3600, 6.8670],
+    "description": "Expansive sand dunes surrounding El Oued, offering iconic desert experiences such as camel treks and stunning sunset views.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Camel Trekking",
+      "Desert Camps"
+    ],
+    "image": "The_Dunes_of_El_Oued.jpg"
+  },
+  {
+    "name": "Qal'at Bani Hammad",
+    "category": "Historical",
+    "city": "M'Sila",
+    "gps": [
+      35.8139,
+      4.7933
+    ],
+    "description": "A fortified palatine city and UNESCO World Heritage site. Founded in 1007, it served as the first capital of the Hammadid dynasty, showcasing medieval Islamic architecture. It was abandoned in 1090 and partly destroyed in 1152.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Limited"
+    ],
+    "image": "Qal'at_Bani_Hammad.jpg"
+  },
+  {
+    "name": "Djurdjura National Park",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.4667,
+      4.1333
+    ],
+    "description": "A natural gem in the Kabylie region, renowned for its dramatic mountain ranges, lush forests, and diverse wildlife, including the endangered Barbary Macaque. The park offers hiking trails with stunning viewpoints and is steeped in cultural significance with the local Kabyle people.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "8-12 hours",
+    "nearby_amenities": [
+      "Hotels",
+      "Campgrounds",
+      "Hiking trails",
+      "Visitor center at Tikjda"
+    ],
+    "image": "djurjura.jpg"
+  },
+  {
+    "name": "Beni Abbes Museum",
+    "category": "Museum",
+    "city": "Béchar",
+    "gps": [
+      30.1292,
+      -2.1767
+    ],
+    "description": "A museum dedicated to desert fauna, fossils, and Algerian arts and crafts. It displays an extensive range of different types of dates, minerals, rocks, and objects from the Paleolithic and Neolithic eras. Supported by the Saharan Research Center.",
+    "rating": 4.2,
+    "cost": "300 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Beni_Abbes_Museum.webp"
+  },
+  {
+    "name": "Port de Stora",
+    "category": "Port",
+    "city": "Skikda",
+    "gps": [
+      36.8792,
+      6.9065
+    ],
+    "description": "A picturesque fishing port near Skikda, offering stunning coastal views, fresh seafood, and a gateway to boat tours and maritime activities.",
+    "rating": 3.9,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Cafés",
+      "Fishing Spots",
+      "Boat Tours"
+    ],
+    "image": "port-de-stora.jpg"
+  },
+  {
+    "name": "La Place",
+    "category": "Cultural",
+    "city": "Skikda",
+    "gps": [
+      36.8665,
+      6.9063
+    ],
+    "description": "A vibrant public square in the heart of Skikda, known for its historic architecture, lively atmosphere, and a popular gathering spot for locals and visitors.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "0.5-1 hour",
+    "nearby_amenities": [
+      "Cafés",
+      "Shops",
+      "Restaurants",
+      "Public Seating"
+    ],
+    "image": "La_Place.jpg"
+  },
+  {
+    "name": "Madaure Ruins",
+    "category": "Cultural",
+    "city": "Souk Ahras",
+    "gps": [
+      36.2844,
+      7.9519
+    ],
+    "description": "Ancient Roman ruins in Souk Ahras, once home to a renowned university and the philosopher Apuleius, offering a glimpse into Algeria's rich classical past.",
+    "rating": 4.3,
+    "cost": "150 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Information Center"
+    ],
+    "image": "Madaure_Ruins.jpg"
+  },
+  {
+    "name": "Thubursicum (Khamissa)",
+    "category": "Historical",
+    "city": "Souk Ahras",
+    "gps": [
+      36.4556,
+      7.9511
+    ],
+    "description": "An ancient Roman archaeological site near Khemissa, known for its well-preserved Roman theater, forums, public baths, and other ruins that offer insight into the city's historical significance.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Public Restrooms",
+      "Guided Tours",
+      "Parking",
+      "Information Center"
+    ],
+    "image": "Thubursicum(Khamissa).jpg"
+  },
+  {
+    "name": "lacs de Burgas",
+    "category": "Lake",
+    "city": "Souk Ahras",
+    "gps": [
+      36.258669,
+      7.852478
+    ],
+    "description": "The Burgas Lakes near Taoura in Souk Ahras are the largest natural lakes in the region. They are a peaceful haven for many birds, including flamingos and the rare white-headed duck. The area offers stunning landscapes and a unique spot for nature lovers and birdwatchers.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Public Restrooms",
+      "Guided Tours",
+      "Parking",
+      "Restaruants",
+      "Tawra University"
+    ],
+    "image": "lacs_de_Burgas.jpg"
+  },
+  {
+    "name": "The olive tree of St. Augustine",
+    "category": "Historical",
+    "city": "Souk Ahras",
+    "gps": [
+      36.2844431,
+      7.9590463
+    ],
+    "description": "a revered 2,900-year-old olive tree in Souk Ahras, Algeria, where Saint Augustine is said to have meditated and written under its branches alongside his mother, Saint Monica. Certified by dendrochronology in 1953, this ancient symbol of faith and resilience—linked to biblical figures and Mediterranean history—draws pilgrims and scholars alike. Restored in 2005 with Italian collaboration, the site now features a museum and stands as a spiritual landmark, echoing UNESCO's World Olive Day (November 26) as a testament to its global cultural and religious legacy.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Public Restrooms",
+      "small museum",
+      "Parking",
+      "Restaruants",
+      "cafes"
+    ],
+    "image": "The_olive_tree_of_St_Augustine.jpg"
+  },
+  {
+    "name": "Mujahid Museum",
+    "category": "Museum",
+    "city": "Souk Ahras",
+    "gps": [
+      36.287316,
+      7.967866
+    ],
+    "description": "honors Algeria's fight for freedom (1954–1962) with photos, weapons, and stories of local heroes. Located in a historic city, it's a moving tribute to courage and sacrifice. Perfect for understanding Algeria's past. 🇩🇿",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Parking",
+      "Restaruants",
+      "cafes"
+    ],
+    "image": "Mujahid_Museum.jpg"
+  },
+  {
+    "name": "Mosque of Al-Aman",
+    "category": "Religious",
+    "city": "Souk Ahras",
+    "gps": [
+      36.285538,
+      7.954362
+    ],
+    "description": " is a stunning modern mosque in the city center, built from 2011 to 2016. It holds 4,400 worshippers and includes a Quranic school, a 200-seat library, and parking. With its elegant design, it's a peaceful place for prayer and cultural discovery. ",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "hotels",
+      "Parking",
+      "Restaruants",
+      "cafes"
+    ],
+    "image": "Mosque_of_Al-Aman.jpg"
+  },
+  {
+    "name": "Lac Tonga",
+    "category": "Lake",
+    "city": "El Tarf",
+    "gps": [
+      36.8911,
+      8.4433
+    ],
+    "description": "A freshwater lake within El Kala National Park, recognized as a Ramsar site, providing a crucial habitat for aquatic plants and migratory birds, making it a paradise for nature lovers and birdwatchers.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Wildlife Observation Areas",
+      "Scenic Viewpoints",
+      "Visitor Center"
+    ],
+    "image": "Lac_Tonga.jpg"
+  },
+  {
+    "name": "Monument historique de Challe et Maurice",
+    "category": "Historical",
+    "city": "El Tarf",
+    "gps": [
+      36.9236,
+      8.4512
+    ],
+    "description": "A significant historical monument located in Ain El Assel, El Tarf, Algeria, recognized for its cultural heritage and national significance.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Parking",
+      "Information Center",
+      "Guided Tours"
+    ],
+    "image": "Monument_historique de_Challe_et_Maurice.png"
+  },
+  {
+    "name": "Palais de Lala Fatma",
+    "category": "Historical",
+    "city": "El Tarf",
+    "gps": [
+      36.895,
+      8.313
+    ],
+    "description": "An ancient Roman-era site located in a cork oak forest near Oued Djenane, showcasing remnants from Roman, Byzantine, and Islamic periods, recently designated as a national protected archaeological site.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Information Center",
+      "Scenic Viewpoints"
+    ],
+    "image": "Palais_de_Lala_Fatma.jpg"
+  },
+  {
+    "name": "Église Saint Cyprien",
+    "category": "Religious",
+    "city": "El Tarf",
+    "gps": [
+      36.8956,
+      8.4433
+    ],
+    "description": "A historic Catholic church in El kala, serving as a significant place of worship for the local Christian community.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "0.5-1 hour",
+    "nearby_amenities": [
+      "Cafés",
+      "Public Transportation"
+    ],
+    "image": "Église_Saint_Cyprien.jpg"
+  },
+  {
+    "name": "Zoo Brabtia et Aqua Park",
+    "category": "Amusement Park",
+    "city": "El Tarf",
+    "gps": [
+      36.8958,
+      8.4447
+    ],
+    "description": "A combined zoological and aquatic amusement park in El Kala, featuring a variety of wildlife species, water attractions, and family-friendly entertainment.",
+    "rating": 4.2,
+    "cost": "1500 DZD",
+    "visit_duration": "3-5 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Picnic Areas",
+      "Restrooms",
+      "Parking",
+      "Gift Shops",
+      "Children's Play Area"
+    ],
+    "image": "Zoo_Brabtia_et_Aqua_Park.jpg"
+  },
+  {
+    "name": "Mosquée El-Atik 'Ibn Khaldoune'",
+    "category": "Religious",
+    "city": "Guelma",
+    "gps": [
+      36.4622,
+      7.4266
+    ],
+    "description": "One of Guelma's oldest mosques, blending Ottoman and French architectural influences, located centrally on Rue Malika Bouzit.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "0.5-1 hour",
+    "nearby_amenities": [
+      "Shops",
+      "Public Restrooms"
+    ],
+    "image": "Mosquée_El-Atik_'Ibn_Khaldoune'.jpg"
+  },
+  {
+    "name": "Île Srigina",
+    "category": "Nature",
+    "city": "Skikda",
+    "gps": [
+      36.9378,
+      6.8861
+    ],
+    "description": "Île Srigina is a small island located at the western entrance of Skikda's harbor in Algeria. The island's name is believed to originate from the Punic term 'rus gunia,' meaning 'cape of the creek.'",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Boat Tours",
+      "Fishing Spots",
+      "Scenic Viewpoints"
+    ],
+    "image": "ile-srigina-skikda.jpg"
+  },
+  {
+    "name": "Grottes de Wadi Bo’kouz",
+    "category": "Nature",
+    "city": "Tébessa",
+    "gps": [
+      35.4125,
+      8.1194
+    ],
+    "description": "A fascinating cave system in Tébessa, Algeria, known for its geological formations and natural beauty, attracting adventure seekers and nature lovers.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "Guided Tours"
+    ],
+    "image": "Grottes_de_Wadi_Bo’kouz.jpg"
+  },
+  {
+    "name": "Timerkanine Lake",
+    "category": "Lake",
+    "city": "Oum El-Bouaghi",
+    "gps": [
+      35.7667,
+      7.8667
+    ],
+    "description": "Recognized internationally under the Ramsar Convention, the lake is a popular destination for tourists seeking relaxation and leisure, as well as a natural laboratory for scientific tourism, attracting students and researchers.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Hiking Trails",
+      "Bird Watching Platforms"
+    ],
+    "image": "Timerkanine_Lake.jpg"
+  },
+  {
+    "name": "Nécropole mégalithique de Sefia",
+    "category": "Historical",
+    "city": "Oum El-Bouaghi",
+    "gps": [
+      35.8667,
+      6.9333
+    ],
+    "description": "The site was registered in 1900 and classified as a national heritage site on January 23, 1968.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Guided Tours",
+      "Information Panels"
+    ],
+    "image": "Nécropole_mégalithique_de_Sefia.jpg"
+  },
+  {
+    "name": "Sidi Rghis Mount Forest",
+    "category": "Nature",
+    "city": "Oum El-Bouaghi",
+    "gps": [
+      35.8833,
+      7.0833
+    ],
+    "description": "The forest is characterized by its lush greenery and diverse vegetation, including Aleppo pine, oak, wormwood, and cork trees. It serves as a habitat for various wildlife species such as wild rabbits, blond foxes, jackals, eagles, and partridges.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Hiking Trails",
+      "Picnic Areas",
+      "Paragliding Spots",
+      "Wildlife Observation Points"
+    ],
+    "image": "Sidi_Rghis_Mount_Forest.jpg"
+  },
+  {
+    "name": "Mosquée El Atique",
+    "category": "Religious",
+    "city": "Oum El-Bouaghi",
+    "gps": [
+      35.8781,
+      7.1139
+    ],
+    "description": "The mosque showcases traditional Algerian Islamic architecture, featuring intricate tile work and stunning calligraphy, reflecting the region's rich Islamic heritage.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "0.5-1 hour",
+    "nearby_amenities": [
+      "Parking",
+      "Cafés",
+      "Shops"
+    ],
+    "image": "Mosquée_El_Atique.jpg"
+  },
+  {
+    "name": "Zoo de Oum El Bouaghi",
+    "category": "Amusement Park",
+    "city": "Oum El-Bouaghi",
+    "gps": [
+      35.8781,
+      7.1139
+    ],
+    "description": "it serves as a popular destination for both locals and visitors seeking leisure and educational experiences.",
+    "rating": 4,
+    "cost": "350 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Cafés",
+      "Restrooms",
+      "Playground"
+    ],
+    "image": "Zoo_de_Oum_El_Bouaghi.jpg"
+  },
+  {
+    "name": "Beni Belaid Beach",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.879499,
+      6.111168
+    ],
+    "description": "A serene beach known for its clear waters and tranquil environment.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "benibelaid.jpg"
+  },
+  {
+    "name": "Lake of Beni Belaid",
+    "category": "Lake",
+    "city": "Jijel",
+    "gps": [
+      36.88,
+      6.112
+    ],
+    "description": "A picturesque lake adjacent to the beach, ideal for picnics and bird-watching.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "Lake_of_Beni_Belaid.jpg"
+  },
+  {
+    "name": "Plage Rocher aux Moules",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.859,
+      6.0005
+    ],
+    "description": "Features unique rock formations and is popular among snorkeling enthusiasts.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "Plage_Rocher_aux_Moules.jpg"
+  },
+  {
+    "name": "El Djenah",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.85,
+      5.995
+    ],
+    "description": "A beautiful beach offering stunning sunsets and a peaceful environment.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2.5 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "El_Djenah.jpg"
+  },
+  {
+    "name": "Plage Kotama",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.82,
+      5.965
+    ],
+    "description": "A lively beach known for its local eateries and vibrant atmosphere.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "2.5 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "plage_kotama.jpg"
+  },
+  {
+    "name": "Grand Phare",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.815,
+      5.96
+    ],
+    "description": "Located near a historic lighthouse, offering panoramic views and a glimpse into maritime history.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "Grand_Phare.jpg"
+  },
+  {
+    "name": "Zouai",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.823392,
+      5.73955
+    ],
+    "description": "A hidden gem with crystal-clear waters and soft sandy shores, ideal for relaxation.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "Zouai.jpg"
+  },
+  {
+    "name": "Rabta",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.82055,
+      5.76671
+    ],
+    "description": "A tranquil beach near Jijel city, offering scenic views and a relaxing environment.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "Rabta.jpg"
+  },
+  {
+    "name": "La Crique",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.819339,
+      5.706459
+    ],
+    "description": "A stunning beach with rocky cliffs and breathtaking sea views, perfect for photography.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "La_Crique.jpg"
+  },
+  {
+    "name": "Plage d'Ouled Bounnar",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.819416,
+      5.713016
+    ],
+    "description": "A peaceful beach surrounded by nature, ideal for family outings and picnics.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels"
+    ],
+    "image": "Plage_d'Ouled_Bounnar.jpg"
+  },
+  {
+    "name": "Taza National Park",
+    "category": "Nature",
+    "city": "Jijel",
+    "gps": [
+      36.700194,
+      5.559389
+    ],
+    "description": "A UNESCO-recognized biosphere reserve, Taza National Park boasts diverse flora and fauna, including the endangered Barbary macaque. Visitors can explore its lush forests and scenic mountains.",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "3 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Picnic Areas"
+    ],
+    "image": "Taza_National_Park.jpg"
+  },
+  {
+    "name": "Caves of Jijel (Grottes Merveilleuses)",
+    "category": "Nature",
+    "city": "Jijel",
+    "gps": [
+      36.82,
+      5.7667
+    ],
+    "description": "Known as the 'Marvelous Caves,' these limestone caves feature stunning stalactites and stalagmites, offering visitors a unique subterranean experience.",
+    "rating": 4.5,
+    "cost": "200 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Gift Shop"
+    ],
+    "image": "Caves_of_jijel_Grottes_Merveilleuses.jpg"
+  },
+  {
+    "name": "Îles Cavallo",
+    "category": "Beach",
+    "city": "Jijel",
+    "gps": [
+      36.8667,
+      5.75
+    ],
+    "description": "A picturesque island located 950 meters off the coast, accessible by boat. It's ideal for short boat trips, sightseeing, and exploring the natural beauty.",
+    "rating": 5,
+    "cost": "1000 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Boat Rentals",
+      "Picnic Areas"
+    ],
+    "image": "Îles_Cavallo.JPG"
+  },
+  {
+    "name": "Grand Phare (Great Lighthouse)",
+    "category": "Historical",
+    "city": "Jijel",
+    "gps": [
+      36.815,
+      5.7667
+    ],
+    "description": "This historic lighthouse offers panoramic views of the Mediterranean Sea and the surrounding coastline, making it a popular spot for photography and sightseeing.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Parking",
+      "Viewing Platforms"
+    ],
+    "image": "Grand_Phare_Great_Lighthouse.jpg"
+  },
+  {
+    "name": "Kotama Museum",
+    "category": "Museum",
+    "city": "Jijel",
+    "gps": [
+      36.82,
+      5.7667
+    ],
+    "description": "A museum showcasing the rich history and cultural heritage of the Jijel region, featuring artifacts, traditional crafts, and historical exhibits.",
+    "rating": 4.3,
+    "cost": "100 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restrooms",
+      "Guided Tours"
+    ],
+    "image": "Museum_of_Ifri.jpg"
+  },
+  {
+    "name": "Animal Park - Kissir El Aouana",
+    "category": "Amusement Park",
+    "city": "Jijel",
+    "gps": [
+      36.85,
+      5.75
+    ],
+    "description": "A family-friendly park home to various animal species, offering visitors the chance to observe wildlife in a natural setting.",
+    "rating": 4,
+    "cost": "300 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Cafeteria",
+      "Playground"
+    ],
+    "image": "Animal_Park_Kissir_El_Aouana.jpg"
+  },
+  {
+    "name": "Baba Arroudj Fortress",
+    "category": "Historical",
+    "city": "Jijel",
+    "gps": [
+      36.8205,
+      5.7512
+    ],
+    "description": "A historic fortress dating back to the Ottoman era, offering a glimpse into Algeria's rich maritime history.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Cafes"
+    ],
+    "image": "Baba_Arroudj_Fortress.jpg"
+  },
+  {
+    "name": "Ziama Mansouriah Coastal Town",
+    "category": "Nature",
+    "city": "Jijel",
+    "gps": [
+      36.65,
+      5.4
+    ],
+    "description": "A charming coastal town known for its picturesque scenery, local seafood cuisine, and peaceful environment.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Shops"
+    ],
+    "image": "Ziama_Mansouriah_Coastal_Town.jpg"
+  },
+  {
+    "name": "Ouled Djellal Sand Dunes",
+    "category": "Nature",
+    "city": "Biskra",
+    "gps": [
+      34.417,
+      5.067
+    ],
+    "description": "Expansive dunes offering breathtaking sunset views and an authentic desert experience.",
+    "rating": 4.8,
+    "cost": "Variable",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Camel Rides",
+      "Guided Tours"
+    ],
+    "image": "ouled-djellal-biskra.jpg"
+  },
+  {
+    "name": "Oued El Bared",
+    "category": "Nature",
+    "city": "Sétif",
+    "gps": [
+      36.47,
+      5.476
+    ],
+    "description": "A scenic river with crystal-clear waters, surrounded by lush greenery and rocky cliffs.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "4-6 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Hiking Trails",
+      "Camping"
+    ],
+    "image": "Oued_El_Bared.jpg"
+  },
+  {
+    "name": "El Firma Club",
+    "category": "Amusement Park",
+    "city": "Sétif",
+    "gps": [
+      36.21,
+      5.4
+    ],
+    "description": "A family-friendly leisure complex offering swimming pools, sports activities, and relaxation areas.",
+    "rating": 4.6,
+    "cost": "1000 DZD",
+    "visit_duration": "3-8 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Sports Facilities",
+      "Playgrounds"
+    ],
+    "image": "El_Firma_Club.jpg"
+  },
+  {
+    "name": "Ain Droj Fountain",
+    "category": "Nature",
+    "city": "Sétif",
+    "gps": [
+      36.1872,
+      5.4125
+    ],
+    "description": "A historic natural fountain known for its refreshing mineral-rich waters and tranquil surroundings.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Rest Areas",
+      "Local Cafés"
+    ],
+    "image": "Ain_Droj_Fountain.jpg"
+  },
+  {
+    "name": "Al Moujahidin Museum",
+    "category": "Historical",
+    "city": "Sétif",
+    "gps": [
+      36.1913,
+      5.4115
+    ],
+    "description": "A museum dedicated to the history of Algeria's independence movement, featuring artifacts and documents from the war.",
+    "rating": 4.7,
+    "cost": "300 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Parking",
+      "Gift Shop"
+    ],
+    "image": "Al_Moujahidin_Museum.jpg"
+  },
+  {
+    "name": "Bougaa Mountains",
+    "category": "Nature",
+    "city": "Sétif",
+    "gps": [
+      36.4,
+      5.2
+    ],
+    "description": "A breathtaking mountainous region perfect for hiking, picnicking, and nature exploration.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Camping",
+      "Hiking Trails",
+      "Picnic Areas"
+    ],
+    "image": "Bougaa_Mountains.jpg"
+  },
+  {
+    "name": "Megress Mountains",
+    "category": "Nature",
+    "city": "Sétif",
+    "gps": [
+      36.331798,
+      5.355749
+    ],
+    "description": "A breathtaking mountainous region perfect for hiking, picnicking, and nature exploration.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Camping",
+      "Hiking Trails",
+      "Picnic Areas"
+    ],
+    "image": "Megress_Mountains.jpg"
+  },
+  {
+    "name": "Hammam Sokhna",
+    "category": "Resort",
+    "city": "Sétif",
+    "gps": [
+      35.9729,
+      5.83687
+    ],
+    "description": "A natural hot spring surrounded by beautiful landscapes, offering therapeutic mineral waters.",
+    "rating": 3.8,
+    "cost": "9000 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Hotels",
+      "Restaurants",
+      "Thermal Baths"
+    ],
+    "image": "Hammam_Sokhna.jpg"
+  },
+  {
+    "name": "Hammam Guergour",
+    "category": "Resort",
+    "city": "Sétif",
+    "gps": [
+      36.32676,
+      5.05812
+    ],
+    "description": "A famous thermal spa known for its sulfur-rich hot springs, ideal for relaxation and health benefits.",
+    "rating": 4.9,
+    "cost": "2500 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Hotels",
+      "Restaurants",
+      "Thermal Baths"
+    ],
+    "image": "Hammam_Guergour.jpg"
+  },
+  {
+    "name": "Aïn L'Hanech Archaeological Site",
+    "category": "Historical",
+    "city": "Sétif",
+    "gps": [
+      36.20648,
+      5.664638
+    ],
+    "description": "One of the oldest human sites, possibly marking the first human presence. It features 1.7-million-year-old stone tools and early human remains, making it a key prehistoric site in North Africa.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Educational Panels",
+      "Parking"
+    ],
+    "image": "Aïn_L'Hanech_Archaeological_Site.jpg"
+  },
+  {
+    "name": "Aïn Salah Sand Dunes",
+    "category": "Nature",
+    "city": "Tamanrasset",
+    "gps": [
+      27.2,
+      2.4833
+    ],
+    "description": "Expansive sand dunes offering a quintessential Sahara experience, ideal for sandboarding and camel treks.",
+    "rating": 4.8,
+    "cost": "Variable",
+    "visit_duration": "6-8 hours",
+    "nearby_amenities": [
+      "Camping Areas",
+      "Guided Tours"
+    ],
+    "image": "ain-salah-sand-dunes.jpg"
+  },
+  {
+    "name": "Soumaa Plateau",
+    "category": "Nature",
+    "city": "Tébessa",
+    "gps": [
+      35.4,
+      8.133
+    ],
+    "description": "A vast highland region with stunning landscapes, caves, and prehistoric sites.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "Rest Areas"
+    ],
+    "image": "Soumaa_Plateau.jpg"
+  },
+  {
+    "name": "Aït Ouabane Village",
+    "category": "Cultural",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.4815,
+      4.2941
+    ],
+    "description": "A breathtaking Kabyle village nestled in the Djurdjura mountains, known for its traditional architecture and stunning views.",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Traditional Guesthouses",
+      "Hiking Trails",
+      "Local Cafés"
+    ],
+    "image": "Village_Ait_El_Kaid.jpg"
+  },
+  {
+    "name": "Beni Yenni",
+    "category": "Cultural",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.57779,
+      4.19599
+    ],
+    "description": "A historic Kabyle village famous for its traditional silver jewelry craftsmanship and panoramic mountain scenery.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Handicraft Shops",
+      "Local Cafés",
+      "Hiking Trails"
+    ],
+    "image": "Beni_Yenni.jpg"
+  },
+  {
+    "name": "Yakouren Forest",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.74,
+      4.47
+    ],
+    "description": "A lush forest perfect for hiking, picnicking, and spotting wildlife, offering a cool retreat in summer.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "6-12 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Hiking Trails",
+      "Campsites"
+    ],
+    "image": "Yakouren_Forest.jpg"
+  },
+  {
+    "name": "Tizi N'Kouilal",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.5819,
+      4.2328
+    ],
+    "description": "A scenic mountain pass with panoramic views, winding roads, and a gateway to many traditional Kabyle villages.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Scenic Viewpoints",
+      "Local Restaurants"
+    ],
+    "image": "Tizi_N'Kouilal.jpg"
+  },
+  {
+    "name": "Oued Sebaou River",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.725,
+      3.924
+    ],
+    "description": "A picturesque river with lush surroundings, offering relaxing spots for picnicking and enjoying nature.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Fishing Spots",
+      "Hiking Trails"
+    ],
+    "image": "Oued_Sebaou_River.jpg"
+  },
+  {
+    "name": "Azeffoun Beach",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.9,
+      4.4
+    ],
+    "description": "A serene Mediterranean beach with crystal-clear waters and golden sands.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "5-10 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Parking",
+      "Hotels"
+    ],
+    "image": "Azeffoun_Beach.webp"
+  },
+  {
+    "name": "Tighramt Park",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.82032,
+      4.04567
+    ],
+    "description": "A family-friendly park with playgrounds, walking trails, and green spaces for relaxation.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Playgrounds",
+      "Picnic Areas"
+    ],
+    "image": "Tighramt_Park.jpg"
+  },
+  {
+    "name": "Thala Guilef",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.47978,
+      4.02788
+    ],
+    "description": "A scenic mountain area with fresh springs, dense forests, and a peaceful environment for hiking and relaxation.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "Camping Areas",
+      "Local Restaurants"
+    ],
+    "image": "Thala_Guilef.jpg"
+  },
+  {
+    "name": "Barbadjani Beach",
+    "category": "Beach",
+    "city": "Tlemcen",
+    "gps": [
+      35.0333,
+      -1.7833
+    ],
+    "description": "A secluded beach accessible only by boat, known for its natural beauty and historical significance. It features a freshwater spring and is nestled under a large cliff.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Limited"
+    ],
+    "image": "Barbadjani_Beach.jpg"
+  },
+  {
+    "name": "Sbiat Beach",
+    "category": "Beach",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.5333,
+      -1.0833
+    ],
+    "description": "A picturesque beach with a presqu'île and several islets. It is popular for camping and offers a serene natural environment.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "4-10 hours",
+    "nearby_amenities": [
+      "Camping sites",
+      "Local shops"
+    ],
+    "image": "Sbiat_Beach.jpg"
+  },
+  {
+    "name": "Les Andalouses Beach",
+    "category": "Beach",
+    "city": "Oran",
+    "gps": [
+      35.7833,
+      -0.6333
+    ],
+    "description": "A popular beach with golden sand, part of a large tourist complex offering various amenities and activities like water sports.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Hotels",
+      "Restaurants",
+      "Water sports facilities"
+    ],
+    "image": "Les_Andalouses_Beach.png"
+  },
+  {
+    "name": "Cap Rousseau",
+    "category": "Beach",
+    "city": "Oran",
+    "gps": [
+      35.7742,
+      -0.5516
+    ],
+    "description": "A scenic cape with beaches and natural beauty, known for its historic significance.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Limited"
+    ],
+    "image": "Cap_Rousseau.jpg"
+  },
+  {
+    "name": "Cap Djenat",
+    "category": "Beach",
+    "city": "Boumerdès",
+    "gps": [
+      36.8782,
+      3.7205
+    ],
+    "description": "A cape with beaches and natural beauty, part of the El Kala National Park.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "National Park",
+      "Limited"
+    ],
+    "image": "Cap_Djenat.jpg"
+  },
+  {
+    "name": "Dellys Beach",
+    "category": "Beach",
+    "city": "Boumerdès",
+    "gps": [
+      36.9167,
+      3.9167
+    ],
+    "description": "A popular beach town with scenic views and historic sites.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Local shops"
+    ],
+    "image": "Dellys_Beach.jpg"
+  },
+  {
+    "name": "Tichy Beach",
+    "category": "Beach",
+    "city": "Béjaïa",
+    "gps": [
+      36.7833,
+      5.0833
+    ],
+    "description": "A popular beach in Béjaïa, offering scenic views and local amenities.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Local shops"
+    ],
+    "image": "Tichy_Beach.jpg"
+  },
+  {
+    "name": "Collo Beach",
+    "category": "Beach",
+    "city": "Skikda",
+    "gps": [
+      37.0167,
+      6.5667
+    ],
+    "description": "A scenic beach in Collo, known for its natural beauty and local charm.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Limited"
+    ],
+    "image": "Collo_Beach.jpg"
+  },
+  {
+    "name": "Village Ait El Kaid",
+    "category": "Cultural",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.51101917869863,
+      4.103998125109986
+    ],
+    "description": "A traditional village known for its historical and cultural heritage.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Village_Ait_El_Kaid.jpg"
+  },
+  {
+    "name": "Grotte Ifri n-teriel",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.51664439137907,
+      4.10102686135285
+    ],
+    "description": "An ancient cave located in Agouni Gueghrane, known for its cultural significance and historical artifacts",
+    "rating": 4.8,
+    "cost": "200DA",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Cultural Sites"
+    ],
+    "image": "Grotte_Ifri_n-teriel.jpg"
+  },
+  {
+    "name": "La Grotte d'Anou",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.46979083941765,
+      4.191870511956074
+    ],
+    "description": "A mysterious cave with natural formations, perfect for exploration.",
+    "rating": 4.5,
+    "cost": "2000DA",
+    "visit_duration": "2-3 Hours",
+    "nearby_amenities": [
+      "Cultural Sites"
+    ],
+    "image": "La_Grotte_d'Anou.jpg"
+  },
+  {
+    "name": "Main du Juif",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.4865010567156,
+      4.204843384120294
+    ],
+    "description": " a striking rock formation in Tizi Ouzou, known for its unique shape resembling a hand",
+    "rating": 4.9,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Hiking Trails"
+    ],
+    "image": "Main_du_Juif.jpg"
+  },
+  {
+    "name": "Ifri N'Dlal",
+    "category": "Historical",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.67713945192814,
+      4.424203498706064
+    ],
+    "description": "A grotto carved into the rock, containing inscriptions in ancient Berber script.",
+    "rating": 3.8,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Ifri_N'Dlal.jpg"
+  },
+  {
+    "name": "Ancient Villages Aourir and Moknea",
+    "category": "Cultural",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.67231470882251,
+      4.432362119598503
+    ],
+    "description": "Traditional Kabyle villages.",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 Hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "aourir-tizi.jpg"
+  },
+  {
+    "name": "Ruines romaines",
+    "category": "Historical",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.90838523283387,
+      4.4349283219061215
+    ],
+    "description": "Ancient Roman ruins",
+    "rating": 3.8,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Ruines_romaines.jpg"
+  },
+  {
+    "name": "Plage les Caroubiers",
+    "category": "Beach",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.89131726155061,
+      4.4020554894827555
+    ],
+    "description": "A beautiful beach on the northwestern coast of Azeffoun, ideal for relaxation.",
+    "rating": 3.9,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaruants",
+      "Hotels",
+      "Cafés"
+    ],
+    "image": "Plage_les_Caroubiers.jpg"
+  },
+  {
+    "name": "Plage Sidi-Khelifa",
+    "category": "Beach",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.88377859533915,
+      4.51821160319113
+    ],
+    "description": "A serene beach to the northeast of Azeffoun, known for its peaceful atmosphere.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaruants",
+      "Hotels",
+      "Cafes"
+    ],
+    "image": "Plage_Sidi-Khelifa.jpg"
+  },
+  {
+    "name": "Petit Paradis",
+    "category": "Beach",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.886066475044814,
+      4.572267836584797
+    ],
+    "description": "A picturesque area offering beautiful natural views and serene surroundings.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaruants",
+      "Hotels",
+      "Cafes"
+    ],
+    "image": "Petit_Paradis.jpg"
+  },
+  {
+    "name": "Mont de Tamgout",
+    "category": "Nature",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.82465911253464,
+      4.416857685955141
+    ],
+    "description": "",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Hiking Trails"
+    ],
+    "image": "mont-tamgout.jpg"
+  },
+  {
+    "name": "Plage Corso",
+    "category": "Beach",
+    "city": "Boumerdès",
+    "gps": [
+      36.766763334892744,
+      3.4532527898027254
+    ],
+    "description": "A beach known for its beautiful coastline and clear waters.",
+    "rating": 3.8,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaruants",
+      "Hotels",
+      "Cafes"
+    ],
+    "image": "Plage_Corso.jpg"
+  },
+  {
+    "name": "Plage Boudouaou El Bahri",
+    "category": "Beach",
+    "city": "Boumerdès",
+    "gps": [
+      36.775348501536406,
+      3.411077492450189
+    ],
+    "description": "A serene beach offering a peaceful atmosphere for visitors.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaruants",
+      "Hotels",
+      "Cafes"
+    ],
+    "image": "Plage_Boudouaou_El_Bahri.webp"
+  },
+  {
+    "name": "Plage du Figuier",
+    "category": "Beach",
+    "city": "Boumerdès",
+    "gps": [
+      36.778779021279476,
+      3.516269110194683
+    ],
+    "description": "A quiet beach known for its fig trees and tranquil environment.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Restaruants",
+      "Hotels",
+      "Cafes"
+    ],
+    "image": "Plage_du_Figuier.jpg"
+  },
+  {
+    "name": "Aokas Craftsmanship Center (Centre de l'Artisanat à Aokas)",
+    "category": "Cultural",
+    "city": "Béjaïa",
+    "gps": [
+      36.64013940097449,
+      5.240938414019272
+    ],
+    "description": "A craft center with 22 workshops dedicated to various local art forms.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants"
+    ],
+    "image": "Aokas_Craftsmanship_Center.jpg"
+  },
+  {
+    "name": "House of the Soummam Congress (Maison du Congrès de la Soummam)",
+    "category": "Historical",
+    "city": "Béjaïa",
+    "gps": [
+      36.550759623584476,
+      4.550989008494017
+    ],
+    "description": "A historic house where key meetings of the Algerian revolution took place.",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Wildlife Observation Points"
+    ],
+    "image": "House_of_the_Soummam_Congress.jpg"
+  },
+  {
+    "name": "Tomb of Sheikh Ahddad (Tombeau de Chikh Ahddad)",
+    "category": "Historical",
+    "city": "Béjaïa",
+    "gps": [
+      36.517991453995286,
+      4.710391087908245
+    ],
+    "description": "A significant historical site related to Sheikh Ahddad, a major figure in the local history.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Tomb_of_Sheikh_Ahddad.jpg"
+  },
+  {
+    "name": "Tomb of El Mokrani (Tombeau d'El Mokrani)",
+    "category": "Historical",
+    "city": "Béjaïa",
+    "gps": [
+      36.29557614812591,
+      4.5794187098046715
+    ],
+    "description": " The final resting place of El Mokrani, a local hero",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Tomb_of_El_Mokrani.jpg"
+  },
+  {
+    "name": "Museum of Ifri ",
+    "category": "Historical",
+    "city": "Béjaïa",
+    "gps": [
+      36.55090969710629,
+      4.551260024230193
+    ],
+    "description": "a cultural and historical site known for its significance during the Algerian War",
+    "rating": 4.8,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Wildlife Observation Points"
+    ],
+    "image": "Museum_of_Ifri.jpg"
+  },
+  {
+    "name": "Roman Ruins of Tiklate (Les Ruines Romaines de Tiklate)",
+    "category": "Historical",
+    "city": "Béjaïa",
+    "gps": [
+      36.65753196608864,
+      4.837855385257641
+    ],
+    "description": "Ancient Roman ruins",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Picnic Areas"
+    ],
+    "image": "Roman_Ruins_of_Tiklate.jpg"
+  },
+  {
+    "name": "Touja Spring (Source de l'Eau Touja)",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.752308740467576,
+      4.895339208545372
+    ],
+    "description": " A natural spring that provides fresh water",
+    "rating": 3.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Hiking Trails"
+    ],
+    "image": "Touja_Spring.jpg"
+  },
+  {
+    "name": "Black Lake of Akfadou (Le Lac Noir Akfadou)",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.69671445235191,
+      4.602674662199735
+    ],
+    "description": "A mysterious and beautiful lake nestled in the mountains",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "6-10 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "Picnic Areas",
+      "Wildlife Observation Points"
+    ],
+    "image": "Black_Lake_of_Akfadou.jpg"
+  },
+  {
+    "name": "Kherrata Gorges (Les Gorges de Kherrata)",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.530967150387895,
+      5.28498279665224
+    ],
+    "description": "a natural rock formations known for their deep cliffs and scenic views, popular for hiking and nature exploration",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Hiking Trails"
+    ],
+    "image": "Kherrata_Gorges.jpg"
+  },
+  {
+    "name": "Brise de Mer",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.757231960257954,
+      5.0940370730301785
+    ],
+    "description": "A charming seaside area in Bejaia, perfect for a relaxing walk by the sea.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Beach Access",
+      "Cafés"
+    ],
+    "image": "Brise_de_Mer.jpg"
+  },
+  {
+    "name": "Yemma Gouraya",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.77162266712763,
+      5.081368442834204
+    ],
+    "description": "A famous mountain in Bejaia, offering hiking trails and panoramic views of the city and the sea",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Beach Access"
+    ],
+    "image": "Yemma_Gouraya.jpg"
+  },
+  {
+    "name": "Aiguades Beaches (Plages les Aiguades)",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.764994309313884,
+      5.103047484181613
+    ],
+    "description": "Known for their crystal-clear waters and picturesque views",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "5-10 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels",
+      "Parking",
+      "Cafes"
+    ],
+    "image": "Aiguades_Beaches.jpg"
+  },
+  {
+    "name": "Kefrida Waterfall (Cascade de Kefrida)",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.57072378720996,
+      5.2896610680126885
+    ],
+    "description": "A stunning natural waterfall, ideal for nature lovers and those looking to escape into a tranquil environment.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "4-10 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Picnic Areas",
+      "Restrooms"
+    ],
+    "image": "Kefrida_Waterfall.jpg"
+  },
+  {
+    "name": "Place du 1er Novembre",
+    "category": "Cultural",
+    "city": "Béjaïa",
+    "gps": [
+      36.75246425609905,
+      5.085459623246589
+    ],
+    "description": "A central square in Bejaia, it holds historical significance and is a lively gathering place for locals and visitors alike.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Cafes",
+      "Hotels"
+    ],
+    "image": "Place_du_1er_Novembre.jpg"
+  },
+  {
+    "name": "Bab El Fouka",
+    "category": "Historical",
+    "city": "Béjaïa",
+    "gps": [
+      36.754949462178416,
+      5.081226996859788
+    ],
+    "description": "A significant historical gateway, representing the architectural and cultural heritage of Bejaia.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Unknown"
+    ],
+    "image": "Bab_El_Fouka.jpg"
+  },
+  {
+    "name": "Monkey Peak (Pic des Singes)",
+    "category": "Nature",
+    "city": "Béjaïa",
+    "gps": [
+      36.76944486493275,
+      5.0963161372833445
+    ],
+    "description": "A popular hiking destination offering breathtaking views and known for its population of Barbary monkeys.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "4-10 hours",
+    "nearby_amenities": [
+      "Picnic Areas"
+    ],
+    "image": "Monkey_Peak.jpg"
+  },
+  {
+    "name": "Chenoua Beach (Plage de Chenoua)",
+    "category": "Nature",
+    "city": "Tipaza",
+    "gps": [
+      36.60260469072381,
+      2.4128991659261496
+    ],
+    "description": "A beautiful beach in Tipaza, known for its crystal-clear waters and scenic views",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "4-10 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Hotels",
+      "Cafes"
+    ],
+    "image": "Chenoua_Beach.jpg"
+  },
+  {
+    "name": "Plage Saint-Cloud",
+    "category": "Nature",
+    "city": "Annaba",
+    "gps": [
+      36.919279,
+      7.764824
+    ],
+    "description": "Plage Saint-Cloud, also known as Plage Fellah Rachid, is a popular beach located north of Annaba, Algeria. Renowned for its expansive shoreline and scenic beauty, it attracts visitors year-round due to its convenient location and accessibility.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Shops",
+      "Restrooms"
+    ],
+    "image": "Plage_Saint_Cloud.jpg"
+  },
+  {
+    "name": "Plage Chapuis (Rizzi Amor)",
+    "category": "Beach",
+    "city": "Annaba",
+    "gps": [
+      36.9175,
+      7.7667
+    ],
+    "description": "Plage Chapuis, also known as Rizzi Amor, is a popular beach in Annaba, featuring fine, high-quality sand stretching over several hundred meters. It is one of the four beautiful beaches located in the northern part of Annaba.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Cafés",
+      "Restrooms",
+      "Shops"
+    ],
+    "image": "Plage_Chapuis.jpg"
+  },
+  {
+    "name": "Plage Sable d'Or Chetaïbi",
+    "category": "Nature",
+    "city": "Annaba",
+    "gps": [
+      37.078838,
+      7.387577
+    ],
+    "description": "Plage Sable d'Or, located in Chetaïbi, Annaba,Visitors can enjoy sunbathing, swimming, and exploring the natural beauty of the area.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Cafés",
+      "Restrooms"
+    ],
+    "image": "Plage_Sable_d'Or_Chetaïbi.jpg"
+  },
+  {
+    "name": "plage El Marsa",
+    "category": "Nature",
+    "city": "Skikda",
+    "gps": [
+      37.025912,
+      7.255878
+    ],
+    "description": "El Marsa is a picturesque coastal village located approximately 60 kilometers east of Skikda. Once a simple fishing village, it has transformed into a popular tourist destination, attracting visitors with its expansive sandy beaches, charming pebble coves, and scenic calanques. ",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "4-10 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "plage_El_Marsa.jpg"
+  },
+  {
+    "name": "Plage Vieille Calle",
+    "category": "Nature",
+    "city": "El Tarf",
+    "gps": [
+      36.916359,
+      8.340023
+    ],
+    "description": "Plage Vieille Calle, located in El Kala, El Tarf Province, is renowned for its extensive stretch of golden sand and clear blue waters. ",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Cafés",
+      "Restrooms"
+    ],
+    "image": "Plage_Vieille_Calle.jpg"
+  },
+  {
+    "name": "Plage Echatt",
+    "category": "Nature",
+    "city": "Annaba",
+    "gps": [
+      36.841958,
+      7.874237
+    ],
+    "description": "Plage Echatt is a serene beach located in the town of Echatt, near Annaba, The beach is a popular spot among locals, especially during the summer months, providing a peaceful retreat from the bustling city life.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Cafés",
+      "Restrooms"
+    ],
+    "image": "Plage_Echatt.jpg"
+  },
+  {
+    "name": "Plage Djenane El Bey",
+    "category": "Nature",
+    "city": "Annaba",
+    "gps": [
+      36.950134,
+      7.705643
+    ],
+    "description": "Plage Djenane El Bey, also known as Plage Oued Boqrat, is a serene beach located near Seraïdi in the Annaba province of Algeria.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "Plage_Djenane_El_Bey.jpg"
+  },
+  {
+    "name": "Plage Bikini",
+    "category": "Nature",
+    "city": "Skikda",
+    "gps": [
+      36.898293,
+      6.880145
+    ],
+    "description": "Plage Bikini is a beach located near the village of Stora in Skikda, Algeria. It extends from the grand bend to the edge of the fishing port's jetty.",
+    "rating": 3.8,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "Plage_Bikini.webp"
+  },
+  {
+    "name": "Plage Bleu 2",
+    "category": "Beach",
+    "city": "Tipaza",
+    "gps": [
+      36.63981,
+      2.333309
+    ],
+    "description": "A compact beach adorned with rocks, offering opportunities for swimming, picnicking, and various recreational water activities.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Parking",
+      "Boat Rentals",
+      "Picnic Areas"
+    ],
+    "image": "Plage_Bleu_2.jpg"
+  },
+  {
+    "name": "Plage Sacrée Gouraya",
+    "category": "Beach",
+    "city": "Tipaza",
+    "gps": [
+      36.568421,
+      1.882513
+    ],
+    "description": "A serene beach located in Boukhlidja, Gouraya, known for its natural beauty and tranquil atmosphere.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-8 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Parking",
+      "Picnic Areas",
+      "Boat Rentals"
+    ],
+    "image": "Plage_Sacrée_Gouraya.jpg"
+  },
+  {
+    "name": "Patrice Lumumba Garden",
+    "category": "Garden",
+    "city": "Blida",
+    "gps": [
+      36.4725,
+      2.8275
+    ],
+    "description": "Established in 1858 during the French colonial era as Jardin Bizot, this historic garden was renamed in 1968 to honor Congolese independence leader Patrice Lumumba.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Restaurants",
+      "Mosque",
+      "Cultural Center"
+    ],
+    "image": "Patrice_Lumumba_Garden.jpg"
+  },
+  {
+    "name": "Iron Park",
+    "category": "Amusement Park",
+    "city": "Blida",
+    "gps": [
+      36.522369,
+      2.818062
+    ],
+    "description": "Iron Park offers a variety of amenities including a gym, billiards, fast food restaurants, and a cafeteria, making it a popular spot for both fitness enthusiasts and families seeking leisure activities.",
+    "rating": 3.9,
+    "cost": "Variable",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Restaurants",
+      "Parking",
+      "Public Transport Access"
+    ],
+    "image": "Iron_Park.jpg"
+  },
+  {
+    "name": "Jewish Cemetery of Blida",
+    "category": "Historical",
+    "city": "Blida",
+    "gps": [
+      36.476018,
+      2.839571
+    ],
+    "description": "The Jewish Cemetery of Blida stands as a testament to the city's once-thriving Jewish community. Although the Jewish population in Blida has significantly diminished since Algeria's independence, the cemetery remains a historical site reflecting the rich cultural tapestry of the region.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Cafés",
+      "Restaurants",
+      "Public Transport Access"
+    ],
+    "image": "Jewish_Cemetery_of_Blida.jpg"
+  },
+  {
+    "name": "Ain al-Naqah Rock Carvings",
+    "category": "Historical",
+    "city": "Djelfa",
+    "gps": [
+      34.3502,
+      3.2616
+    ],
+    "description": "The Ain al-Naqah Rock Carvings are a nationally recognized archaeological site. The site comprises six stations featuring a total of 71 prehistoric rock engravings, offering valuable insights into the region's ancient history and art.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Local Cafés",
+      "Guided Tours",
+      "Parking",
+      "Public Transport Access"
+    ],
+    "image": "ain_al_naqah_rock_carvings.jpg"
+  },
+  {
+    "name": "Senalba Forest",
+    "category": "Nature",
+    "city": "Djelfa",
+    "gps": [
+      34.564303,
+      3.036171
+    ],
+    "description": "Senalba Forest, located near Djelfa, Algeria, is a significant natural reserve known for its dense Aleppo pine (Pinus halepensis) woodlands.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Hiking Trails",
+      "Guided Tours",
+      "Parking Facilities"
+    ],
+    "image": "senalba_forest.webp"
+  },
+  {
+    "name": "Agoulmime Lake",
+    "category": "Lake",
+    "city": "Tizi Ouzou",
+    "gps": [
+      36.4642,
+      4.0681
+    ],
+    "description": "Agoulmime Lake, also known as Tamda n Agoulmime, is a high-altitude alpine lake situated at approximately 1,700 meters in the Djurdjura Mountains of northern Algeria.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "Scenic Viewpoints",
+      "Picnic Areas",
+      "Camping Spots"
+    ],
+    "image": "lac_agulmim.jpg"
+  },
+  {
+    "name": "Petit Vichy Garden",
+    "category": "Garden",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.376488,
+      -0.965453
+    ],
+    "description": "Petit Vichy Garden is Known for its lush greenery and tranquil ambiance, the garden offers visitors a peaceful retreat with well-maintained walking paths, shaded seating areas, and a variety of local flora.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Walking Trails",
+      "Seating Areas",
+      "Local Cafés",
+      "Restrooms"
+    ],
+    "image": "petit_vichy_garden.jpg"
+  },
+  {
+    "name": "Mosquée Al-Houda",
+    "category": "Religious",
+    "city": "Béchar",
+    "gps": [
+      31.633522,
+      -2.198242
+    ],
+    "description": "Mosquée Al-Houda serves as a central hub for the local Muslim community, hosting daily prayers and religious gatherings.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Parc",
+      "gym"
+    ],
+    "image": "mosquee_al_houda.jpg"
+  },
+  {
+    "name": "Dar Eddaya",
+    "category": "Resort",
+    "city": "El Oued",
+    "gps": [
+      33.365088,
+      6.846127
+    ],
+    "description": "Dar Eddaya is a charming guest house located in the residential neighborhood of Hai Ennour in El Oued, Algeria.",
+    "rating": 5,
+    "cost": "Variable",
+    "visit_duration": "2-8 hours",
+    "nearby_amenities": [
+      "Local Markets",
+      "Restaurants",
+      "Cultural Sites"
+    ],
+    "image": "dar_eddaya.jpg"
+  },
+  {
+    "name": "Cap Figalo Beach",
+    "category": "Nature",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.58542299953683,
+      -1.179062846337538
+    ],
+    "description": "Cap Figalo Beach is known for its rugged coastline and deep blue waters. Ideal for snorkeling and coastal walks, the area offers stunning views of the Mediterranean horizon.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "cap_figalo_beach.jpg"
+  },
+  {
+    "name": "Bou Zadjar Beach",
+    "category": "Nature",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.6114455177521,
+      -1.1513584550907507
+    ],
+    "description": "Bou Zadjar Beach is admired for its clear waters and nearby hiking paths. It's a great location for a day trip combining swimming, exploration, and photography.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "bou_zadjar_beach.webp"
+  },
+  {
+    "name": "Plage Rachgoun Beach",
+    "category": "Nature",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.34104186004034,
+      -1.4630242354562266
+    ],
+    "description": "Plage Rachgoun is one of the region's most iconic beaches, offering views of Rachgoun Island. It's perfect for sunrise walks and peaceful swims in crystal-clear waters.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "plage_rachgoun_beach.jpg"
+  },
+  {
+    "name": "Terga Beach",
+    "category": "Nature",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.482066936563776,
+      -1.2323113644102626
+    ],
+    "description": "Terga Beach offers a perfect balance between relaxation and activity. Its calm bay is great for swimming, and its promenade attracts families and tourists alike.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "terga_beach.webp"
+  },
+  {
+    "name": "Medegh 1 Beach",
+    "category": "Nature",
+    "city": "Aïn Témouchent",
+    "gps": [
+      35.68087180905607,
+      -1.0675164565202886
+    ],
+    "description": "Medegh 1 Beach stands out for its dramatic cliffs and natural beauty. It's less crowded than other beaches, offering a peaceful atmosphere for contemplation and seaside picnics.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "medegh_1_beach.jpg"
+  },
+  {
+    "name": "Pont Sidi Rached",
+    "category": "Historical",
+    "city": "Constantine",
+    "gps": [
+      36.362936842970534,
+      6.613614219608882
+    ],
+    "description": "Completed in 1912, the Sidi Rached Bridge is a multiple-span arch viaduct that crosses the Rhummel River gorge, connecting the Coudiat district to Constantine's train station. At the time of its construction, it was the tallest concrete bridge in the world, featuring 27 arches with the largest spanning 70 meters.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "Pont_Sidi_Rached.jpg"
+  },
+  {
+    "name": "Pont El Kantara",
+    "category": "Historical",
+    "city": "Constantine",
+    "gps": [
+      36.369455314488675,
+      6.6184242085484275
+    ],
+    "description": "The El Kantara Bridge is the oldest in Constantine, originally serving as a Roman aqueduct. Reconstructed multiple times, the current concrete arch bridge was completed in the 19th century, spanning the Rhumel River gorge and connecting different parts of the city.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "Pont_El_Kantara.jpg"
+  },
+  {
+    "name": "Pont Mellah Slimane",
+    "category": "Historical",
+    "city": "Constantine",
+    "gps": [
+      36.36693878919292,
+      6.614976788929979
+    ],
+    "description": "Opened in April 1925, the Mellah Slimane Bridge is a 125-meter-long suspension footbridge that stands approximately 110 meters above the Rhumel River. It connects the train station neighborhood to the old town center, offering pedestrians a thrilling crossing experience.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "30 minutes",
+    "nearby_amenities": [
+      "Restrooms"
+    ],
+    "image": "Pont_Mellah_Slimane.jpg"
+  },
+  {
+    "name": "Théâtre Régional Mohamed Tahar Fergani",
+    "category": "Cultural",
+    "city": "Constantine",
+    "gps": [
+      36.36586863883418,
+      6.6105621809730755
+    ],
+    "description": "Established in 1973, the Regional Theatre of Constantine was renamed in 2017 to honor the renowned Malouf singer Mohamed-Tahar Fergani. Located in the heart of the city, the theatre hosts a variety of performances, including plays, concerts, and cultural events.",
+    "rating": 4.5,
+    "cost": "Varies by event",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms",
+      "Cafes"
+    ],
+    "image": "Théâtre_Régional_Mohamed_Tahar_Fergani.jpg"
+  },
+  {
+    "name": "Jardin de l'Aqueduc Romain",
+    "category": "Nature",
+    "city": "Constantine",
+    "gps": [
+      36.35084038796594,
+      6.617827965630298
+    ],
+    "description": "The Roman Aqueduct Garden offers a serene environment with lush greenery and historical significance. Located near the remnants of an ancient Roman aqueduct, it's an ideal spot for relaxation and leisurely walks.",
+    "rating": 5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "Jardin_de_l'Aqueduc_Romain.jpg"
+  },
+  {
+    "name": "Monts Chelia",
+    "category": "Nature",
+    "city": "Khenchela",
+    "gps": [
+      35.326257661423035,
+      6.659807235434382
+    ],
+    "description": "Monts Chelia, also known as Djebel Chélia, is the highest peak in the Aurès Mountains and the second highest in Algeria, standing at 2,328 meters. Located west of Khenchela in Bouhmama county, it offers panoramic views and is a popular spot for hikers and nature enthusiasts.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "4-6 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms",
+      "Picnic areas"
+    ],
+    "image": "monts_chelia.jpg"
+  },
+  {
+    "name": "Canyon de Ghoufi",
+    "category": "Nature",
+    "city": "Batna",
+    "gps": [
+      35.05856690189807,
+      6.175359364791057
+    ],
+    "description": "The Ghoufi Canyon, also known as the Balconies of Ghoufi, is a breathtaking site located in the Aurès region. This deep canyon features ancient cave dwellings carved into its cliffs and overlooks a lush oasis, offering a glimpse into the area's rich history and natural beauty.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "Canyon_de_Ghoufi.jpg"
+  },
+  {
+    "name": "Parc National de Djebel Aissa",
+    "category": "Nature",
+    "city": "Naâma",
+    "gps": [
+      32.954744392641885,
+      0.4937485011400684
+    ],
+    "description": "Established in 2003, Djebel Aissa National Park spans 24,400 hectares in the Saharan Atlas region. It boasts diverse landscapes, including mountains, valleys, and forests, and is home to various endemic and endangered species, making it a haven for wildlife enthusiasts.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "4-5 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms",
+      "Visitor Center"
+    ],
+    "image": "parc_national_djebel_aissa.jpg"
+  },
+  {
+    "name": "Lac Agulmim",
+    "category": "Nature",
+    "city": "Bouira",
+    "gps": [
+      36.632708176315276,
+      4.5046569816971465
+    ],
+    "description": "Lac Agulmim, situated in the Tikejda region, is a serene mountain lake surrounded by lush greenery and rocky landscapes. It's a popular spot for picnics, nature walks, and offers stunning views, especially during sunrise and sunset.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "lac_agulmim.jpg"
+  },
+  {
+    "name": "La plage de Sidi Lakhdar",
+    "category": "Beach",
+    "city": "Mostaganem",
+    "gps": [
+      36.20870415562302,
+      0.38009745019327773
+    ],
+    "description": "Located in the commune of Sidi Lakhdar, this beach is renowned for its golden sands and clear waters, providing an ideal setting for swimming and water sports.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms"
+    ],
+    "image": "plage_sidi_lakhdar.jpg"
+  },
+  {
+    "name": "Cap Ivi",
+    "category": "Nature",
+    "city": "Mostaganem",
+    "gps": [36.117486414835625, 0.22182943002164085],
+    "description": "A scenic cape on the Mediterranean coast, known for its rugged cliffs, panoramic sea views, and tranquil atmosphere. Popular for hiking, photography, and sunset watching.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Picnic Areas",
+      "Walking Trails"
+    ],
+    "image": "Cap_Ivi.jpg"
+  },
+  {
+    "name": "Salamandre Beach",
+    "category": "Beach",
+    "city": "Mostaganem",
+    "gps": [
+      35.91313623530849,
+      0.05437981802623946
+    ],
+    "description": "A beautiful and peaceful beach known for its golden sand, crystal-clear waters, and picturesque views, perfect for a relaxing day by the sea.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restrooms",
+      "Restaurants",
+      "Cafes",
+      "Boutiques"
+    ],
+    "image": "salamandre_beach.jpg"
+  },
+  {
+    "name": "Hadjadj beach",
+    "category": "Beach",
+    "city": "Mostaganem",
+    "gps": [
+      36.14666669936615,
+      0.30134543477268233
+    ],
+    "description": "A serene beach known for its clear waters and tranquil environment, suitable for swimming and relaxation.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Parking"
+    ],
+    "image": "hadjadj_beach.jpg"
+  },
+  {
+    "name": "Parc Mosta Land",
+    "category": "Amusement Park",
+    "city": "Mostaganem",
+    "gps": [
+      35.95432578186449,
+      0.09917718937280462
+    ],
+    "description": "An amusement park offering a variety of rides and attractions for families and children.",
+    "rating": 4.1,
+    "cost": "200 DA",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Parking",
+      "Restrooms",
+      "Food Stalls"
+    ],
+    "image": "parc_mosta_land.jpg"
+  },
+  {
+    "name": "Mausoleum of Medghacen",
+    "category": "Historical",
+    "city": "Batna",
+    "gps": [
+      35.70788061410484,
+      6.434999172605006
+    ],
+    "description": "A royal Numidian mausoleum, a symbol of Algeria's ancient heritage, offering insights into the region's early civilizations.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Historical site",
+      "Cultural tours"
+    ],
+    "image": "Mausoleum_of_Medghacen.jpg"
+  },
+  {
+    "name": "1st November Mosque",
+    "category": "Religious",
+    "city": "Batna",
+    "gps": [
+      35.54682574650567,
+      6.166569873077366
+    ],
+    "description": "An iconic mosque with symbolic value, reflecting Algeria's historical struggle for independence.",
+    "rating": 4.9,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Religious site",
+      "Guided tours"
+    ],
+    "image": "1st_November_Mosque.jpg"
+  },
+  {
+    "name": "Lambaesis Ruins",
+    "category": "Historical",
+    "city": "Batna",
+    "gps": [
+      35.492063530128085,
+      6.254945857130927
+    ],
+    "description": "Ancient Roman military site featuring impressive ruins, including a theater, baths, and temple ruins.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Archaeological sites"
+    ],
+    "image": "Lambaesis_Ruins.jpg"
+  },
+  {
+    "name": "Belezma National Park",
+    "category": "Nature",
+    "city": "Batna",
+    "gps": [
+      35.56336772028595,
+      5.948667364646422
+    ],
+    "description": "A national park known for its rich biodiversity, lush forests, and serene hiking trails, ideal for nature lovers and wildlife enthusiasts.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Nature trails",
+      "Wildlife watching"
+    ],
+    "image": "Belezma_National_Park.jpg"
+  },
+  {
+    "name": "Hammam Melouane",
+    "category": "Nature",
+    "city": "Blida",
+    "gps": [
+      36.4282,
+      2.8339
+    ],
+    "description": "A relaxing thermal spa located in a lush natural setting near Algiers, Hammam Melouane offers naturally heated pools, a spa center, and comfortable accommodations. It is ideal for stress relief and wellness therapy, especially during weekdays.",
+    "rating": 4.3,
+    "cost": "2500 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Spa center",
+      "Restaurant",
+      "Hotels",
+      "Playground"
+    ],
+    "image": "Hammam_Melouane.jpg"
+  },
+  {
+    "name": "Djebel Messaâd",
+    "category": "Nature",
+    "city": "M'Sila",
+    "gps": [
+      35.6611,
+      4.8667
+    ],
+    "description": "Djebel Messaâd is one of the highest points in the Hodna region and offers stunning panoramic views. A favorite among local hikers and nature lovers, it's an ideal spot for trekking and exploring the natural landscapes of M'Sila.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "2-6 hours",
+    "nearby_amenities": [
+      "Hiking trails",
+      "Natural lookout points",
+      "Parking area",
+      "Picnic spots"
+    ],
+    "image": "djebel_messaad.jpg"
+  },
+  {
+    "name": "Tomb of Tin Hinan",
+    "category": "Historical",
+    "city": "M'Sila",
+    "gps": [
+      35.7075,
+      4.5453
+    ],
+    "description": "A symbolic and cultural site believed to be inspired by the original Tomb of Tin Hinan. While not the original tomb, this local replica pays homage to the Berber queen and reflects M'Sila’s heritage and admiration of Amazigh history.",
+    "rating": 3.8,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Local market",
+      "Souvenir shops",
+      "Public restrooms",
+      "Guided tour availability"
+    ],
+    "image": "tomb_of_tin_hinan.jpg"
+  },
+  {
+    "name": "Hodna Salt Lake (Chott El Hodna)",
+    "category": "Nature",
+    "city": "M'Sila",
+    "gps": [
+      35.5359,
+      4.4206
+    ],
+    "description": "Chott El Hodna is a large seasonal salt lake located in the Hodna region. It is a vital wetland that attracts migratory birds and offers a unique desert-lake landscape perfect for nature photography and eco-tourism.",
+    "rating": 4,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Bird-watching spots",
+      "Nature trails",
+      "Resting areas",
+      "Information panels"
+    ],
+    "image": "hodna_salt_lake.jpg"
+  },
+  {
+    "name": "Bou Saâda Museum of Nasreddine Dinet",
+    "category": "Museum",
+    "city": "M'Sila",
+    "gps": [
+      35.2085,
+      4.1743
+    ],
+    "description": "This museum is dedicated to the French-Algerian orientalist painter Nasreddine Dinet, who spent much of his life in Bou Saâda. It houses original paintings, personal items, and artifacts reflecting Algerian culture through his eyes.",
+    "rating": 4.4,
+    "cost": "500 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Art gallery",
+      "Gift shop",
+      "Parking",
+      "Café"
+    ],
+    "image": "bou_saada_museum_nasreddine_dinet.jpg"
+  },
+  {
+    "name": "Grande Mosquée de Ghardaïa",
+    "category": "Religious",
+    "city": "Ghardaïa",
+    "gps": [
+      32.4963,
+      3.643
+    ],
+    "description": "Constructed in 1048, the Grande Mosquée de Ghardaïa stands as a central spiritual and communal hub. Its distinctive minaret and desert-adapted architecture symbolize the city's historical significance and religious devotion.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Historical sites",
+      "Local eateries",
+      "Souvenir shops",
+      "Cultural exhibitions"
+    ],
+    "image": "grande_mosquee_ghardaia.jpg"
+  },
+  {
+    "name": "Ancienne Cité de Ghardaïa",
+    "category": "Historical",
+    "city": "Ghardaïa",
+    "gps": [
+      32.49,
+      3.67
+    ],
+    "description": "The old city of Ghardaïa offers a labyrinth of narrow alleys, traditional houses, and bustling markets. Visitors can immerse themselves in the daily life and customs of the Mozabite community.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Artisan workshops",
+      "Traditional cafés",
+      "Local guides",
+      "Cultural landmarks"
+    ],
+    "image": "ancienne_cite_ghardaia.jpg"
+  },
+  {
+    "name": "Reptiles Zoo",
+    "category": "Amusement Park",
+    "city": "Ghardaïa",
+    "gps": [
+      32.4833,
+      3.6667
+    ],
+    "description": "A specialized reptile zoo showcasing a variety of desert reptiles, offering educational insights into the region's unique fauna.",
+    "rating": 4.2,
+    "cost": "300 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Guided tours",
+      "Educational exhibits",
+      "Refreshment stands",
+      "Parking facilities"
+    ],
+    "image": "reptiles_zoo_ghardaia.jpg"
+  },
+  {
+    "name": "Grotte de Cervantes",
+    "category": "Historical",
+    "city": "Bouira",
+    "gps": [
+      36.4942,
+      4.0417
+    ],
+    "description": "Cave where Spanish writer Miguel de Cervantes was held captive in 1577. Now a cultural heritage site with informational displays.",
+    "rating": 4.2,
+    "cost": "100 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Information plaques",
+      "Guided tours",
+      "Parking area",
+      "Viewing platforms"
+    ],
+    "image": "grotte_de_cervantes.jpg"
+  },
+  {
+    "name": "Tala Guilef Cave",
+    "category": "Nature",
+    "city": "Bouira",
+    "gps": [
+      36.5128,
+      4.0789
+    ],
+    "description": "Spectacular limestone cave system with impressive stalactites, requiring guided exploration with proper equipment.",
+    "rating": 4.7,
+    "cost": "500 DZD (with guide)",
+    "visit_duration": "3 hours",
+    "nearby_amenities": [
+      "Equipment rental",
+      "Certified guides",
+      "Safety briefing area",
+      "Parking"
+    ],
+    "image": "tala_guilef_cave.jpg"
+  },
+  {
+    "name": "Aïn Chrichira",
+    "category": "Nature",
+    "city": "Tébessa",
+    "gps": [
+      35.3928,
+      8.0925
+    ],
+    "description": "Picturesque natural spring surrounded by ancient olive groves, with crystal-clear waters emerging from Jurassic limestone formations.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Picnic tables",
+      "Walking trails",
+      "Natural swimming pools",
+      "Local cafes"
+    ],
+    "image": "ain_chrichira.jpg"
+  },
+  {
+    "name": "Byzantine Walls",
+    "category": "Historical",
+    "city": "Tébessa",
+    "gps": [
+      35.4072,
+      8.1214
+    ],
+    "description": "6th-century defensive walls built by Emperor Justinian, featuring 14 surviving towers and original stonework incorporating Roman materials.",
+    "rating": 4.5,
+    "cost": "50 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Illuminated at night",
+      "Walking path",
+      "Historical markers",
+      "Panoramic viewpoints"
+    ],
+    "image": "byzantine_walls_tebessa.jpg"
+  },
+  {
+    "name": "Sebkha Circuit",
+    "category": "Nature",
+    "city": "Timimoun",
+    "gps": [
+      29.2639,
+      0.2306
+    ],
+    "description": "A scenic off-road tour around Timimoun featuring oases, sand dunes, ksour like Ighzer, and picturesque Saharan views. Popular for 4×4 adventures.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Photo Spots",
+      "Local Markets"
+    ],
+    "image": "sebkha_circuit.jpg"
+  },
+  {
+    "name": "Ighzer Citadel and Cave",
+    "category": "Historical",
+    "city": "Timimoun",
+    "gps": [
+      29.275,
+      0.245
+    ],
+    "description": "A historic citadel combined with a natural cave, offering insight into the region’s heritage and defense architecture.",
+    "rating": 4.1,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Walking Trails",
+      "Panoramic Views"
+    ],
+    "image": "ighzer_citadel_and_cave.jpg"
+  },
+  {
+    "name": "Ksar Faoun",
+    "category": "Cultural",
+    "city": "Timimoun",
+    "gps": [
+      29.2805,
+      0.2612
+    ],
+    "description": "A traditional ksar showcasing desert architecture and community life, surrounded by palm trees and ancient irrigation systems.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Fougara System",
+      "Palm Groves"
+    ],
+    "image": "ksar_faoun.jpg"
+  },
+  {
+    "name": "Fougara Irrigation System",
+    "category": "Cultural",
+    "city": "Timimoun",
+    "gps": [
+      29.285,
+      0.255
+    ],
+    "description": "An ancient underground water channeling system used for irrigation across the oasis. A unique and sustainable water solution.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "45 minutes",
+    "nearby_amenities": [
+      "Palm Groves",
+      "Cultural Tours"
+    ],
+    "image": "fougara_irrigation_system.jpeg"
+  },
+  {
+    "name": "El Amra Dam",
+    "category": "Historical",
+    "city": "Aïn Defla",
+    "gps": [
+      36.2,
+      1.92
+    ],
+    "description": "A serene dam built during French colonial rule, ideal for picnics and nature walks.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "1.5 hours",
+    "nearby_amenities": [
+      "Fishing spots",
+      "Food vendors"
+    ],
+    "image": "el_amra_dam.jpg"
+  },
+  {
+    "name": "Ottoman Fort of Aïn Defla",
+    "category": "Historical",
+    "city": "Aïn Defla",
+    "gps": [
+      36.25,
+      1.95
+    ],
+    "description": "A 19th-century Ottoman-era fortress offering panoramic views of the city and surrounding hills.",
+    "rating": 4.2,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Park",
+      "Tea stalls"
+    ],
+    "image": "ottoman_fort_ain_defla.jpg"
+  },
+  {
+    "name": "Grand Erg Occidental Dunes",
+    "category": "Nature",
+    "city": "Aïn Salah",
+    "gps": [
+      27.2,
+      2.48
+    ],
+    "description": "Expansive sand dunes offering classic Saharan landscapes and camel trekking opportunities.",
+    "rating": 4.5,
+    "cost": "Free",
+    "visit_duration": "2-4 hours",
+    "nearby_amenities": [
+      "Camel tours"
+    ],
+    "image": "grand_erg_occidental_dunes.jpg"
+  },
+  {
+    "name": "Ksar of Aïn Salah",
+    "category": "Historical",
+    "city": "Aïn Salah",
+    "gps": [
+      27.25,
+      2.5
+    ],
+    "description": "Traditional fortified village showcasing Saharan architecture and oasis living.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Local guides"
+    ],
+    "image": "ksar_ain_salah.jpeg"
+  },
+  {
+    "name": "Aïn Salah Date Palm Oasis",
+    "category": "Nature",
+    "city": "Aïn Salah",
+    "gps": [
+      27.23,
+      2.52
+    ],
+    "description": "Lush palm grove contrasting with surrounding desert, demonstrating traditional irrigation systems.",
+    "rating": 4.1,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Date markets"
+    ],
+    "image": "ain_salah_date_palm_oasis.jpg"
+  },
+  {
+    "name": "Tanezrouft Desert Landscape",
+    "category": "Nature",
+    "city": "Bordj Badji Mokhtar",
+    "gps": [
+      21.5,
+      0.9
+    ],
+    "description": "Starkly beautiful desert plains known as one of the most extreme Saharan environments.",
+    "rating": 4.3,
+    "cost": "Free",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "4x4 tours"
+    ],
+    "image": "tanezrouft_desert_landscape.jpg"
+  },
+  {
+    "name": "Chott Melrhir Salt Flats",
+    "category": "Nature",
+    "city": "El M'Ghair",
+    "gps": [
+      34,
+      5.5
+    ],
+    "description": "Seasonal salt lake creating surreal landscapes that change with the seasons.",
+    "rating": 4.1,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Viewing areas"
+    ],
+    "image": "chott_melrhir_salt_flats.jpg"
+  },
+  {
+    "name": "El M'Ghair Oasis",
+    "category": "Nature",
+    "city": "El M'Ghair",
+    "gps": [
+      33.95,
+      5.55
+    ],
+    "description": "Lush palm grove in the desert region, showcasing traditional Saharan agriculture.",
+    "rating": 3.9,
+    "cost": "Free",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Local farms"
+    ],
+    "image": "el_mghair_oasis.jpg"
+  },
+  {
+    "name": "Nomadic Heritage Center",
+    "category": "Cultural",
+    "city": "El M'Ghair",
+    "gps": [
+      33.96,
+      5.53
+    ],
+    "description": "Small museum dedicated to preserving the nomadic traditions of the region.",
+    "rating": 3.7,
+    "cost": "100 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Handicrafts"
+    ],
+    "image": "nomadic_heritage_center.jpg"
+  },
+  {
+    "name": "El Menia Oasis",
+    "category": "Nature",
+    "city": "El Menia",
+    "gps": [
+      30.58,
+      2.88
+    ],
+    "description": "Beautiful desert oasis with palm groves and traditional irrigation systems.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Date markets"
+    ],
+    "image": "el_menia_oasis.jpg"
+  },
+  {
+    "name": "Ksar El Menia",
+    "category": "Historical",
+    "city": "El Menia",
+    "gps": [
+      30.6,
+      2.9
+    ],
+    "description": "Traditional fortified village with distinctive Saharan architecture.",
+    "rating": 3.9,
+    "cost": "Free",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Local guides"
+    ],
+    "image": "ksar_el_menia.jpg"
+  },
+  {
+    "name": "Desert Star Observation",
+    "category": "Nature",
+    "city": "El Menia",
+    "gps": [
+      30.62,
+      2.85
+    ],
+    "description": "Excellent spot for stargazing due to minimal light pollution in the Sahara.",
+    "rating": 4.5,
+    "cost": "Free",
+    "visit_duration": "Evening",
+    "nearby_amenities": [
+      "Observation areas"
+    ],
+    "image": "desert_star_observation.jpg"
+  },
+  {
+    "name": "Relizane City Park",
+    "category": "Garden",
+    "city": "Relizane",
+    "gps": [
+      35.74,
+      0.56
+    ],
+    "description": "Central urban park with walking paths, fountains, and family-friendly spaces.",
+    "rating": 3.8,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Cafés",
+      "Playgrounds"
+    ],
+    "image": "relizane_city_park.jpg"
+  },
+  {
+    "name": "Oued Mina Valley",
+    "category": "Nature",
+    "city": "Relizane",
+    "gps": [
+      35.8,
+      0.6
+    ],
+    "description": "Picturesque river valley with agricultural landscapes and small villages.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Picnic spots"
+    ],
+    "image": "oued_mina_valley.jpg"
+  },
+  {
+    "name": "Relizane Regional Museum",
+    "category": "Museum",
+    "city": "Relizane",
+    "gps": [
+      35.73,
+      0.55
+    ],
+    "description": "Local history museum showcasing artifacts from the region's past.",
+    "rating": 3.7,
+    "cost": "100 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Guided tours"
+    ],
+    "image": "relizane_regional_museum.jpg"
+  },
+  {
+    "name": "Saïda Forest Park",
+    "category": "Nature",
+    "city": "Saïda",
+    "gps": [
+      34.85,
+      0.15
+    ],
+    "description": "Wooded recreational area with walking trails and picnic spots.",
+    "rating": 3.9,
+    "cost": "Free",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Picnic areas"
+    ],
+    "image": "saida_forest_park.jpg"
+  },
+  {
+    "name": "Djebel Ouarkziz",
+    "category": "Nature",
+    "city": "Saïda",
+    "gps": [
+      34.9,
+      0.2
+    ],
+    "description": "Mountainous area offering hiking opportunities and scenic views.",
+    "rating": 4.1,
+    "cost": "Free",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Hiking trails"
+    ],
+    "image": "djebel_ouarkziz.jpg"
+  },
+  {
+    "name": "Saïda Old Town",
+    "category": "Historical",
+    "city": "Saïda",
+    "gps": [
+      34.83,
+      0.15
+    ],
+    "description": "Traditional quarter with colonial-era architecture and local markets.",
+    "rating": 3.8,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Souks",
+      "Cafés"
+    ],
+    "image": "saida_old_town.jpg"
+  },
+  {
+    "name": "Sidi Bel Abbès City Center",
+    "category": "Cultural",
+    "city": "Sidi Bel Abbès",
+    "gps": [
+      35.2,
+      -0.63
+    ],
+    "description": "Vibrant downtown area with colonial architecture and lively markets.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Shops"
+    ],
+    "image": "sidi_bel_abbes_city_center.jpg"
+  },
+  {
+    "name": "Mekerra River Park",
+    "category": "Nature",
+    "city": "Sidi Bel Abbès",
+    "gps": [
+      35.19,
+      -0.64
+    ],
+    "description": "Riverside green space with walking paths and recreational areas.",
+    "rating": 3.9,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Walking paths"
+    ],
+    "image": "mekerra_river_park.jpg"
+  },
+  {
+    "name": "Sidi Bel Abbès Museum",
+    "category": "Museum",
+    "city": "Sidi Bel Abbès",
+    "gps": [
+      35.21,
+      -0.62
+    ],
+    "description": "Regional museum showcasing local history and cultural artifacts.",
+    "rating": 3.8,
+    "cost": "100 DZD",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Guided tours"
+    ],
+    "image": "sidi_bel_abbes_museum.jpg"
+  },
+  {
+    "name": "Tiaret Roman Ruins",
+    "category": "Historical",
+    "city": "Tiaret",
+    "gps": [
+      35.37,
+      1.32
+    ],
+    "description": "Remains of ancient Roman settlements in the region.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Historical markers"
+    ],
+    "image": "tiaret_roman_ruins.jpg"
+  },
+  {
+    "name": "Djebel Nador",
+    "category": "Nature",
+    "city": "Tiaret",
+    "gps": [
+      35.4,
+      1.35
+    ],
+    "description": "Mountainous area offering hiking opportunities and panoramic views.",
+    "rating": 4.2,
+    "cost": "Free",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Hiking trails"
+    ],
+    "image": "djebel_nador.JPG"
+  },
+  {
+    "name": "Tiaret Grand Mosque",
+    "category": "Religious",
+    "city": "Tiaret",
+    "gps": [
+      35.37,
+      1.33
+    ],
+    "description": "Historic mosque with distinctive regional architecture.",
+    "rating": 4.1,
+    "cost": "Free",
+    "visit_duration": "30 minutes",
+    "nearby_amenities": [
+      "Prayer areas"
+    ],
+    "image": "tiaret_grand_mosque.jpg"
+  },
+  {
+    "name": "Tindouf Oasis",
+    "category": "Nature",
+    "city": "Tindouf",
+    "gps": [
+      27.67,
+      -8.13
+    ],
+    "description": "Lush palm grove providing shade and fresh dates in the desert.",
+    "rating": 4,
+    "cost": "Free",
+    "visit_duration": "2-6 hour",
+    "nearby_amenities": [
+      "Date markets"
+    ],
+    "image": "tindouf_oasis.jpg"
+  },
+  {
+    "name": "Tissemsilt National Park",
+    "category": "Nature",
+    "city": "Tissemsilt",
+    "gps": [
+      35.6,
+      1.8
+    ],
+    "description": "Forested area with hiking trails and picnic spots in the Tell Atlas mountains.",
+    "rating": 4.1,
+    "cost": "Free",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Picnic areas"
+    ],
+    "image": "tissemsilt_national_park.jpg"
+  },
+  {
+    "name": "Tissemsilt Dam",
+    "category": "Nature",
+    "city": "Tissemsilt",
+    "gps": [
+      35.62,
+      1.82
+    ],
+    "description": "Scenic reservoir offering water activities and pleasant views.",
+    "rating": 3.9,
+    "cost": "Free",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Viewing areas"
+    ],
+    "image": "tissemsilt_dam.jpg"
+  },
+  {
+    "name": "Old Town Quarter",
+    "category": "Historical",
+    "city": "Tissemsilt",
+    "gps": [
+      35.61,
+      1.81
+    ],
+    "description": "Traditional neighborhood with historic architecture and local markets.",
+    "rating": 3.8,
+    "cost": "Free",
+    "visit_duration": "1 hour",
+    "nearby_amenities": [
+      "Souks",
+      "Cafés"
+    ],
+    "image": "tissemsilt_old_town.jpg"
+  },
+  {
+    "name": "Al-Murabitin Garden",
+    "category": "Garden",
+    "city": "Touggourt",
+    "gps": [
+      33.1048,
+      6.0684
+    ],
+    "description": "A sprawling urban oasis featuring lush greenery, shaded pathways, and ornamental fountains. Perfect for relaxation in the heart of the city.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Cafes",
+      "Rest Areas",
+      "Tea Shops"
+    ],
+    "image": "al_murabitin_garden.jpg"
+  },
+  {
+    "name": "Megarine Lake",
+    "category": "Lake",
+    "city": "Touggourt",
+    "gps": [
+      33.2034,
+      6.0973
+    ],
+    "description": "Tranquil desert lake surrounded by palm groves, attracting migratory birds and offering stunning sunset reflections.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Picnic Areas",
+      "Bird Watching Zones"
+    ],
+    "image": "megarine_lake.jpg"
+  },
+  {
+    "name": "Massoudi Park",
+    "category": "Amusement Park",
+    "city": "Touggourt",
+    "gps": [
+      33.0676,
+      6.0329
+    ],
+    "description": "largest amusement park, featuring thrilling rides, a towering Ferris wheel with city views, and family-friendly attractions. A vibrant hub for outdoor fun and entertainment in the heart of the city.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Children's Playground",
+      "Snack Kiosks"
+    ],
+    "image": "massoudi_park.jpg"
+  },
+  {
+    "name": "Erg Admer",
+    "category": "Nature",
+    "city": "Djanet",
+    "gps": [
+      24.2225,
+      9.2422
+    ],
+    "description": "Expansive dune sea southeast of Djanet, known for its golden sand dunes and scenic Saharan vistas.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "3-5 hours",
+    "nearby_amenities": [
+      "Desert Camps",
+      "Camel Trekking"
+    ],
+    "image": "erg_admer.jpg"
+  },
+  {
+    "name": "Guelta d'Afilal",
+    "category": "Nature",
+    "city": "Illizi",
+    "gps": [
+      16.9057,
+      21.7744
+    ],
+    "description": "Permanent desert waterhole surrounded by palm groves, sustaining wildlife and nomadic communities for millennia.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "Nomadic Camps",
+      "Hiking Trails"
+    ],
+    "image": "guelta_d_afilal.jpg"
+  },
+  {
+    "name": "Fadnoun Plateau",
+    "category": "Nature",
+    "city": "Illizi",
+    "gps": [
+      26.2036,
+      8.7003
+    ],
+    "description": "A rugged, elevated landscape of rocky plains and striking canyons, ideal for off-road exploration and hiking.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "4-6 hours",
+    "nearby_amenities": [
+      "Guided Tours",
+      "Wildlife Spotting"
+    ],
+    "image": "fadnoun_plateau.jpg"
+  },
+  {
+    "name": "In Guezzam Dunes",
+    "category": "Nature",
+    "city": "In Guezzam",
+    "gps": [
+      20.3867,
+      5.7761
+    ],
+    "description": "Expansive rolling sand dunes near the Niger border, offering breathtaking desert vistas and opportunities for off-road exploration.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "2-3 hours",
+    "nearby_amenities": [
+      "4x4 Tours",
+      "Camel Trekking"
+    ],
+    "image": "in_guezzam_dunes.jpg"
+  },
+  {
+    "name": "Ksar Badjouda",
+    "category": "Historical",
+    "city": "In Salah",
+    "gps": [
+      27.1962,
+      2.4769
+    ],
+    "description": "A traditional mudbrick fortress showcasing local Saharan architecture and the town's rich history.",
+    "rating": 4.2,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Local Shops",
+      "Traditional Market"
+    ],
+    "image": "Ksar_Badjouda.jpg"
+  },
+  {
+    "name": "Grand Erg Occidental",
+    "category": "Nature",
+    "city": "In Salah",
+    "gps": [
+      27.2167,
+      2.4667
+    ],
+    "description": "Vast sea of golden dunes offering classic Saharan experiences near Algeria's geographic center.",
+    "rating": 4.7,
+    "cost": "0 DZD",
+    "visit_duration": "3-6 hours",
+    "nearby_amenities": [
+      "Camel Tours",
+      "Dune Camping"
+    ],
+    "image": "grand_erg_occidental_in_salah.jpg"
+  },
+  {
+    "name": "Djebel Amour",
+    "category": "Nature",
+    "city": "Laghouat",
+    "gps": [
+      34,
+      2
+    ],
+    "description": "Mountainous region with dramatic cliffs and hidden valleys, popular for hiking and geological exploration.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "3-5 hours",
+    "nearby_amenities": [
+      "Hiking Trails",
+      "4x4 Access Points"
+    ],
+    "image": "djebel_amour.jpg"
+  },
+  {
+    "name": "Kheneg",
+    "category": "Nature",
+    "city": "Laghouat",
+    "gps": [
+      33.7448,
+      2.7946
+    ],
+    "description": "Dramatic desert canyon with wind-carved rock formations, offering rugged natural beauty and ancient geological displays.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "No formal amenities"
+    ],
+    "image": "kheneg_canyon.jpg"
+  },
+  {
+    "name": "Beni Haroun Dam",
+    "category": "Nature",
+    "city": "Mila",
+    "gps": [
+      36.6033,
+      6.283
+    ],
+    "description": "Algeria’s largest dam, offering scenic views, boat rides, and picnic spots along the reservoir.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Fishing Access",
+      "Cafés"
+    ],
+    "image": "beni_haroun_dam.jpg"
+  },
+  {
+    "name": "Fontaine Antique d’Ain El-Bled",
+    "category": "Historical",
+    "city": "Mila",
+    "gps": [
+      36.4521,
+      6.2738
+    ],
+    "description": "An ancient Roman fountain considered one of the oldest in Algeria and Africa. Discovered in the 5th century AD, it continues to flow even today, reflecting the rich history of the old city of Mila.",
+    "rating": 4.4,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Historic City Walls",
+      "Local Shops"
+    ],
+    "image": "fontaine_ain_el_bled.jpg"
+  },
+  {
+    "name": "Old Ksar of Ouargla",
+    "category": "Historical",
+    "city": "Ouargla",
+    "gps": [
+      31.968,
+      5.3272
+    ],
+    "description": "Ancient fortified village with labyrinthine alleys and traditional Saharan architecture, showcasing centuries-old urban design.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Local Guides",
+      "Traditional Tea Houses"
+    ],
+    "image": "old_ksar_ouargla.jpg"
+  },
+  {
+    "name": "Souk d’Ouargla",
+    "category": "Cultural",
+    "city": "Ouargla",
+    "gps": [
+      31.9633,
+      5.3262
+    ],
+    "description": "A bustling market offering textiles, spices, and artisanal products, reflecting the vibrant culture of southern Algeria.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Restaurants",
+      "Handicraft Stalls"
+    ],
+    "image": "souk_ouargla.jpg"
+  },
+  {
+    "name": "Bordj M'krani",
+    "category": "Historical",
+    "city": "Bordj Bou Arréridj",
+    "gps": [
+      36.0725,
+      4.7615
+    ],
+    "description": "Ottoman-era watchtower and garrison in the city center, serving as a strategic military structure during Algeria's colonial period.",
+    "rating": 4.5,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "City Center Parking",
+      "Local Cafes"
+    ],
+    "image": "bordj_mkrani.jpg"
+  },
+  {
+    "name": "Djebel Mansoura",
+    "category": "Nature",
+    "city": "Bordj Bou Arréridj",
+    "gps": [
+      36.0322,
+      4.445
+    ],
+    "description": "Mountainous region with pine forests and hiking trails, providing scenic overlooks of the Medjana Plain.",
+    "rating": 4.6,
+    "cost": "0 DZD",
+    "visit_duration": "3-4 hours",
+    "nearby_amenities": [
+      "Hiking Paths",
+      "Picnic Spots"
+    ],
+    "image": "djebel_mansoura.jpg"
+  },
+  {
+    "name": "Grand Erg Occidental (Adrar Section)",
+    "category": "Nature",
+    "city": "Adrar",
+    "gps": [
+      30.6631,
+      0.0142
+    ],
+    "description": "Vast expanse of golden Saharan dunes offering iconic desert experiences, including camel treks and overnight camping under star-filled skies.",
+    "rating": 4.7,
+    "cost": "0 DZD (Guided tours extra)",
+    "visit_duration": "Half-day to Full-day",
+    "nearby_amenities": [
+      "Desert Camps",
+      "4x4 Rentals"
+    ],
+    "image": "grand_erg_occidental_adrar.jpg"
+  },
+  {
+    "name": "Ksar of Tamantit",
+    "category": "Historical",
+    "city": "Adrar",
+    "gps": [
+      27.7656,
+      -0.2606
+    ],
+    "description": "A centuries-old fortified adobe settlement showcasing traditional Saharan architecture and a rich cultural heritage.",
+    "rating": 4.3,
+    "cost": "0 DZD",
+    "visit_duration": "1-2 hours",
+    "nearby_amenities": [
+      "Local Craft Shops",
+      "Guided Tours"
+    ],
+    "image": "ksar_tamantit.jpg"
+  }
+]

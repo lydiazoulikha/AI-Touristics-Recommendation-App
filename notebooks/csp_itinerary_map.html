@@ -1,0 +1,2288 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f3b3a17ab680c230eae7768f2b71b571 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f3b3a17ab680c230eae7768f2b71b571" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f3b3a17ab680c230eae7768f2b71b571 = L.map(
+                "map_f3b3a17ab680c230eae7768f2b71b571",
+                {
+                    center: [36.7525, 3.04197],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ea2bd5cebf23c6f9a9ce79bd67858bb1 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ea2bd5cebf23c6f9a9ce79bd67858bb1.addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            var marker_cluster_683110329508329f2b1fa2b38dc4444e = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_f4409b12657b3031a9c3b97281f0264f = L.marker(
+                [36.7345, 3.0915],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_727f688506278f3316c5ec7b77b9a8b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a89944f6c7a66c397de914307100fba4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdf98fa3825d12fddbc39af7255e3813 = $(`<div id="html_fdf98fa3825d12fddbc39af7255e3813" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Villa Boulkine<br><b>Category:</b> Historical<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_a89944f6c7a66c397de914307100fba4.setContent(html_fdf98fa3825d12fddbc39af7255e3813);
+            
+        
+
+        marker_f4409b12657b3031a9c3b97281f0264f.bindPopup(popup_a89944f6c7a66c397de914307100fba4)
+        ;
+
+        
+    
+    
+            marker_f4409b12657b3031a9c3b97281f0264f.bindTooltip(
+                `<div>
+                     Day 1: Villa Boulkine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f4409b12657b3031a9c3b97281f0264f.setIcon(icon_727f688506278f3316c5ec7b77b9a8b0);
+            
+    
+            var marker_6f9f290b83fe61a0aca52166f1b095e1 = L.marker(
+                [36.748, 3.076],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_4fcc96cd0600cfcaeb0c753dfeabb67b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e59883105a6ca6332393cf9b3d34ae79 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c3125a14a46f1e30051dcd2626d9817 = $(`<div id="html_9c3125a14a46f1e30051dcd2626d9817" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Musée des Beaux-Arts d'Alger<br><b>Category:</b> Museum<br><b>Cost:</b> 200 DZD</div>`)[0];
+                popup_e59883105a6ca6332393cf9b3d34ae79.setContent(html_9c3125a14a46f1e30051dcd2626d9817);
+            
+        
+
+        marker_6f9f290b83fe61a0aca52166f1b095e1.bindPopup(popup_e59883105a6ca6332393cf9b3d34ae79)
+        ;
+
+        
+    
+    
+            marker_6f9f290b83fe61a0aca52166f1b095e1.bindTooltip(
+                `<div>
+                     Day 1: Musée des Beaux-Arts d'Alger
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f9f290b83fe61a0aca52166f1b095e1.setIcon(icon_4fcc96cd0600cfcaeb0c753dfeabb67b);
+            
+    
+            var marker_1f56132c1663c2e6248fe8843f39c4e1 = L.marker(
+                [36.76139, 3.04611],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_eac9665b4e59a8c7f8df3d0c5a4ccc13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_62091245a58c672891543a0ac306a884 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35899580acd8d67b3f60d42a8f916b1a = $(`<div id="html_35899580acd8d67b3f60d42a8f916b1a" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> National Museum of Antiquities of Algiers<br><b>Category:</b> Museum<br><b>Cost:</b> 200 DZD</div>`)[0];
+                popup_62091245a58c672891543a0ac306a884.setContent(html_35899580acd8d67b3f60d42a8f916b1a);
+            
+        
+
+        marker_1f56132c1663c2e6248fe8843f39c4e1.bindPopup(popup_62091245a58c672891543a0ac306a884)
+        ;
+
+        
+    
+    
+            marker_1f56132c1663c2e6248fe8843f39c4e1.bindTooltip(
+                `<div>
+                     Day 1: National Museum of Antiquities of Algiers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f56132c1663c2e6248fe8843f39c4e1.setIcon(icon_eac9665b4e59a8c7f8df3d0c5a4ccc13);
+            
+    
+            var marker_db7eda241f7b2b857a60893e001c08cd = L.marker(
+                [36.74504, 3.0733],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_9fb8aeba890bce08bd051acb353a2c83 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eec99fdd390427b56ebbc0e1405bb9e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a256e0759f9b4c166a63144764faac08 = $(`<div id="html_a256e0759f9b4c166a63144764faac08" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Villa Abd-el-Tif<br><b>Category:</b> Museum<br><b>Cost:</b> 150 DZD</div>`)[0];
+                popup_eec99fdd390427b56ebbc0e1405bb9e7.setContent(html_a256e0759f9b4c166a63144764faac08);
+            
+        
+
+        marker_db7eda241f7b2b857a60893e001c08cd.bindPopup(popup_eec99fdd390427b56ebbc0e1405bb9e7)
+        ;
+
+        
+    
+    
+            marker_db7eda241f7b2b857a60893e001c08cd.bindTooltip(
+                `<div>
+                     Day 1: Villa Abd-el-Tif
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_db7eda241f7b2b857a60893e001c08cd.setIcon(icon_9fb8aeba890bce08bd051acb353a2c83);
+            
+    
+            var marker_885f3801ff35895fa6090d174ec7a2f3 = L.marker(
+                [36.7742, 3.0703],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_2c1ada2184635cc6d72261c86feb4844 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5a25cda05f83916e8a0f91cbb976e2b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9e219da0012cba7d9e55a22583d4f69 = $(`<div id="html_c9e219da0012cba7d9e55a22583d4f69" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Martyrs' Memorial (Maqam Echahid)<br><b>Category:</b> Historical<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_5a25cda05f83916e8a0f91cbb976e2b0.setContent(html_c9e219da0012cba7d9e55a22583d4f69);
+            
+        
+
+        marker_885f3801ff35895fa6090d174ec7a2f3.bindPopup(popup_5a25cda05f83916e8a0f91cbb976e2b0)
+        ;
+
+        
+    
+    
+            marker_885f3801ff35895fa6090d174ec7a2f3.bindTooltip(
+                `<div>
+                     Day 1: Martyrs' Memorial (Maqam Echahid)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_885f3801ff35895fa6090d174ec7a2f3.setIcon(icon_2c1ada2184635cc6d72261c86feb4844);
+            
+    
+            var marker_a7e3a0c0b5d3686f1c9a480078ce3da9 = L.marker(
+                [36.764, 3.0577],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_356164af99531b80eb1a8150c38284e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90861126f72ef5708d1dd3e3da844b18 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_544f2884e69dc8f8583f29bfb9358965 = $(`<div id="html_544f2884e69dc8f8583f29bfb9358965" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Bardo Museum<br><b>Category:</b> Museum<br><b>Cost:</b> 300 DZD</div>`)[0];
+                popup_90861126f72ef5708d1dd3e3da844b18.setContent(html_544f2884e69dc8f8583f29bfb9358965);
+            
+        
+
+        marker_a7e3a0c0b5d3686f1c9a480078ce3da9.bindPopup(popup_90861126f72ef5708d1dd3e3da844b18)
+        ;
+
+        
+    
+    
+            marker_a7e3a0c0b5d3686f1c9a480078ce3da9.bindTooltip(
+                `<div>
+                     Day 1: Bardo Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a7e3a0c0b5d3686f1c9a480078ce3da9.setIcon(icon_356164af99531b80eb1a8150c38284e8);
+            
+    
+            var marker_05db39e81c76b543e55b08acd6d979d3 = L.marker(
+                [36.7848, 3.06],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_7f33cefffb561f9f7672e9a7b20a77b5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83e5e20c827c21de31f064f8ef2cc253 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cd7e8a1a0cf8bd58a39c8eaaf33a0ee = $(`<div id="html_9cd7e8a1a0cf8bd58a39c8eaaf33a0ee" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Casbah of Algiers<br><b>Category:</b> Historical<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_83e5e20c827c21de31f064f8ef2cc253.setContent(html_9cd7e8a1a0cf8bd58a39c8eaaf33a0ee);
+            
+        
+
+        marker_05db39e81c76b543e55b08acd6d979d3.bindPopup(popup_83e5e20c827c21de31f064f8ef2cc253)
+        ;
+
+        
+    
+    
+            marker_05db39e81c76b543e55b08acd6d979d3.bindTooltip(
+                `<div>
+                     Day 1: Casbah of Algiers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_05db39e81c76b543e55b08acd6d979d3.setIcon(icon_7f33cefffb561f9f7672e9a7b20a77b5);
+            
+    
+            var marker_0ca311302c75082b0c1a745758d7e717 = L.marker(
+                [36.74305, 2.9724],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_fb6a56d3975199735ec4933f2af61cec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f0a3b1a10f09b904f84fb04c02cda916 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cdcb0066a9b719a3877e98119d6c4d24 = $(`<div id="html_cdcb0066a9b719a3877e98119d6c4d24" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Dounia Parc<br><b>Category:</b> Nature<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_f0a3b1a10f09b904f84fb04c02cda916.setContent(html_cdcb0066a9b719a3877e98119d6c4d24);
+            
+        
+
+        marker_0ca311302c75082b0c1a745758d7e717.bindPopup(popup_f0a3b1a10f09b904f84fb04c02cda916)
+        ;
+
+        
+    
+    
+            marker_0ca311302c75082b0c1a745758d7e717.bindTooltip(
+                `<div>
+                     Day 1: Dounia Parc
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0ca311302c75082b0c1a745758d7e717.setIcon(icon_fb6a56d3975199735ec4933f2af61cec);
+            
+    
+            var marker_73b8e963320feb22fcf5f2742e7ed4ec = L.marker(
+                [36.476018, 2.839571],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_7abd1d0afd011374861d70a7dcc902d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d49a28627d7dbc6356c8c7baa6e1e41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e239f4905d0bf32916811aa8df9333c6 = $(`<div id="html_e239f4905d0bf32916811aa8df9333c6" style="width: 100.0%; height: 100.0%;"><b>Day 2:</b> Jewish Cemetery of Blida<br><b>Category:</b> Historical<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_1d49a28627d7dbc6356c8c7baa6e1e41.setContent(html_e239f4905d0bf32916811aa8df9333c6);
+            
+        
+
+        marker_73b8e963320feb22fcf5f2742e7ed4ec.bindPopup(popup_1d49a28627d7dbc6356c8c7baa6e1e41)
+        ;
+
+        
+    
+    
+            marker_73b8e963320feb22fcf5f2742e7ed4ec.bindTooltip(
+                `<div>
+                     Day 2: Jewish Cemetery of Blida
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73b8e963320feb22fcf5f2742e7ed4ec.setIcon(icon_7abd1d0afd011374861d70a7dcc902d7);
+            
+    
+            var marker_52c91ec1a668186e4b35c0e57f196096 = L.marker(
+                [36.4282, 2.8339],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_a7da88c6081654d21925332c16267a10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71792bd84cdb66340d8b1f653f7c6a61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d29061862fb4891408bdae5bafed5ea5 = $(`<div id="html_d29061862fb4891408bdae5bafed5ea5" style="width: 100.0%; height: 100.0%;"><b>Day 2:</b> Hammam Melouane<br><b>Category:</b> Nature<br><b>Cost:</b> 2500 DZD</div>`)[0];
+                popup_71792bd84cdb66340d8b1f653f7c6a61.setContent(html_d29061862fb4891408bdae5bafed5ea5);
+            
+        
+
+        marker_52c91ec1a668186e4b35c0e57f196096.bindPopup(popup_71792bd84cdb66340d8b1f653f7c6a61)
+        ;
+
+        
+    
+    
+            marker_52c91ec1a668186e4b35c0e57f196096.bindTooltip(
+                `<div>
+                     Day 2: Hammam Melouane
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52c91ec1a668186e4b35c0e57f196096.setIcon(icon_a7da88c6081654d21925332c16267a10);
+            
+    
+            var marker_a86a7057a973460fd22cacfa60bccc76 = L.marker(
+                [36.428455, 2.879427],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_a86453a1b865811fe61a453b5472e4a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_60c723c2b5ae99aefeced561d8162f81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c4bd637289341f4fbdd1c159fc40785 = $(`<div id="html_4c4bd637289341f4fbdd1c159fc40785" style="width: 100.0%; height: 100.0%;"><b>Day 2:</b> Chréa Mountains<br><b>Category:</b> Nature<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_60c723c2b5ae99aefeced561d8162f81.setContent(html_4c4bd637289341f4fbdd1c159fc40785);
+            
+        
+
+        marker_a86a7057a973460fd22cacfa60bccc76.bindPopup(popup_60c723c2b5ae99aefeced561d8162f81)
+        ;
+
+        
+    
+    
+            marker_a86a7057a973460fd22cacfa60bccc76.bindTooltip(
+                `<div>
+                     Day 2: Chréa Mountains
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a86a7057a973460fd22cacfa60bccc76.setIcon(icon_a86453a1b865811fe61a453b5472e4a7);
+            
+    
+            var marker_6fd3ffab4e60f2b22b644b809b9ce12b = L.marker(
+                [36.3493, 2.8018],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_bd36ff4a0cdbc3594e3ffd883d797b4a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_656efb6d541208eb136484f68454955c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cddc00360f091ada100d7bcf7f4be446 = $(`<div id="html_cddc00360f091ada100d7bcf7f4be446" style="width: 100.0%; height: 100.0%;"><b>Day 3:</b> Cascade Zonday (Zonday Waterfalls)<br><b>Category:</b> Nature<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_656efb6d541208eb136484f68454955c.setContent(html_cddc00360f091ada100d7bcf7f4be446);
+            
+        
+
+        marker_6fd3ffab4e60f2b22b644b809b9ce12b.bindPopup(popup_656efb6d541208eb136484f68454955c)
+        ;
+
+        
+    
+    
+            marker_6fd3ffab4e60f2b22b644b809b9ce12b.bindTooltip(
+                `<div>
+                     Day 3: Cascade Zonday (Zonday Waterfalls)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6fd3ffab4e60f2b22b644b809b9ce12b.setIcon(icon_bd36ff4a0cdbc3594e3ffd883d797b4a);
+            
+    
+            var marker_57c3c6cbf804b7cfac4c75637e9b4091 = L.marker(
+                [36.5894, 2.55],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_d384d1290bff75e18f458e67e656d2d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea200485f70aef0228960a5d052bd6c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9bb12372bd8164b5c3f43e57d21da111 = $(`<div id="html_9bb12372bd8164b5c3f43e57d21da111" style="width: 100.0%; height: 100.0%;"><b>Day 4:</b> Tipaza Roman Ruins<br><b>Category:</b> Historical<br><b>Cost:</b> 400 DZD</div>`)[0];
+                popup_ea200485f70aef0228960a5d052bd6c7.setContent(html_9bb12372bd8164b5c3f43e57d21da111);
+            
+        
+
+        marker_57c3c6cbf804b7cfac4c75637e9b4091.bindPopup(popup_ea200485f70aef0228960a5d052bd6c7)
+        ;
+
+        
+    
+    
+            marker_57c3c6cbf804b7cfac4c75637e9b4091.bindTooltip(
+                `<div>
+                     Day 4: Tipaza Roman Ruins
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57c3c6cbf804b7cfac4c75637e9b4091.setIcon(icon_d384d1290bff75e18f458e67e656d2d1);
+            
+    
+            var marker_ed42e0f683a23170224d8e0c4cf99156 = L.marker(
+                [36.6, 2.45],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_17b031a7e567245780ff7a9a19801ee5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_205af4268204f704f496dcd824b1640c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05b089761f34f46f14bdb20f0a63ebe0 = $(`<div id="html_05b089761f34f46f14bdb20f0a63ebe0" style="width: 100.0%; height: 100.0%;"><b>Day 4:</b> Royal Mausoleum of Mauretania (Kbour-er-Roumia)<br><b>Category:</b> Historical<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_205af4268204f704f496dcd824b1640c.setContent(html_05b089761f34f46f14bdb20f0a63ebe0);
+            
+        
+
+        marker_ed42e0f683a23170224d8e0c4cf99156.bindPopup(popup_205af4268204f704f496dcd824b1640c)
+        ;
+
+        
+    
+    
+            marker_ed42e0f683a23170224d8e0c4cf99156.bindTooltip(
+                `<div>
+                     Day 4: Royal Mausoleum of Mauretania (Kbour-er-Roumia)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed42e0f683a23170224d8e0c4cf99156.setIcon(icon_17b031a7e567245780ff7a9a19801ee5);
+            
+    
+            var marker_eb3f6f8398da1fb75abb57deee6b995d = L.marker(
+                [36.60260469072381, 2.4128991659261496],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_12f2fe51999a5631e1a0901c5d32ef43 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_13bb8e2048bdb1be5d03903638123294 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9444ad46b16dcfe7af4556d26545df36 = $(`<div id="html_9444ad46b16dcfe7af4556d26545df36" style="width: 100.0%; height: 100.0%;"><b>Day 4:</b> Chenoua Beach (Plage de Chenoua)<br><b>Category:</b> Nature<br><b>Cost:</b> 0 DZD</div>`)[0];
+                popup_13bb8e2048bdb1be5d03903638123294.setContent(html_9444ad46b16dcfe7af4556d26545df36);
+            
+        
+
+        marker_eb3f6f8398da1fb75abb57deee6b995d.bindPopup(popup_13bb8e2048bdb1be5d03903638123294)
+        ;
+
+        
+    
+    
+            marker_eb3f6f8398da1fb75abb57deee6b995d.bindTooltip(
+                `<div>
+                     Day 4: Chenoua Beach (Plage de Chenoua)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eb3f6f8398da1fb75abb57deee6b995d.setIcon(icon_12f2fe51999a5631e1a0901c5d32ef43);
+            
+    
+            var marker_42cd8b36f6dd1340013a5df6f0be9d89 = L.marker(
+                [36.25, 1.95],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_e9f2dd97aa6e319d215e0936a3408816 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_37bf1526501b370631dc8ae25502d966 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9a80d0138eb674bfa71b9f9fa51f306 = $(`<div id="html_b9a80d0138eb674bfa71b9f9fa51f306" style="width: 100.0%; height: 100.0%;"><b>Day 5:</b> Ottoman Fort of Aïn Defla<br><b>Category:</b> Historical<br><b>Cost:</b> Free</div>`)[0];
+                popup_37bf1526501b370631dc8ae25502d966.setContent(html_b9a80d0138eb674bfa71b9f9fa51f306);
+            
+        
+
+        marker_42cd8b36f6dd1340013a5df6f0be9d89.bindPopup(popup_37bf1526501b370631dc8ae25502d966)
+        ;
+
+        
+    
+    
+            marker_42cd8b36f6dd1340013a5df6f0be9d89.bindTooltip(
+                `<div>
+                     Day 5: Ottoman Fort of Aïn Defla
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_42cd8b36f6dd1340013a5df6f0be9d89.setIcon(icon_e9f2dd97aa6e319d215e0936a3408816);
+            
+    
+            var marker_d3b630192144ce645012da85fe928246 = L.marker(
+                [36.2, 1.92],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_907033041c2213833b2a7e974bd53c4c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d11b30ca0026e9f6e1986baea600673b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1f2a8be8b84a9cad01a71ce8b18eca3 = $(`<div id="html_c1f2a8be8b84a9cad01a71ce8b18eca3" style="width: 100.0%; height: 100.0%;"><b>Day 5:</b> El Amra Dam<br><b>Category:</b> Historical<br><b>Cost:</b> Free</div>`)[0];
+                popup_d11b30ca0026e9f6e1986baea600673b.setContent(html_c1f2a8be8b84a9cad01a71ce8b18eca3);
+            
+        
+
+        marker_d3b630192144ce645012da85fe928246.bindPopup(popup_d11b30ca0026e9f6e1986baea600673b)
+        ;
+
+        
+    
+    
+            marker_d3b630192144ce645012da85fe928246.bindTooltip(
+                `<div>
+                     Day 5: El Amra Dam
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d3b630192144ce645012da85fe928246.setIcon(icon_907033041c2213833b2a7e974bd53c4c);
+            
+    
+            var marker_9770f76197a4f47a6e7b7761d44c333e = L.marker(
+                [35.62, 1.82],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_ed18b73340f2954e2ac17647f91a7724 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_012a6dc675be4b779a724bcfd48d9da9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a54e5c467d86e3adcaaa37577346b9ea = $(`<div id="html_a54e5c467d86e3adcaaa37577346b9ea" style="width: 100.0%; height: 100.0%;"><b>Day 6:</b> Tissemsilt Dam<br><b>Category:</b> Nature<br><b>Cost:</b> Free</div>`)[0];
+                popup_012a6dc675be4b779a724bcfd48d9da9.setContent(html_a54e5c467d86e3adcaaa37577346b9ea);
+            
+        
+
+        marker_9770f76197a4f47a6e7b7761d44c333e.bindPopup(popup_012a6dc675be4b779a724bcfd48d9da9)
+        ;
+
+        
+    
+    
+            marker_9770f76197a4f47a6e7b7761d44c333e.bindTooltip(
+                `<div>
+                     Day 6: Tissemsilt Dam
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9770f76197a4f47a6e7b7761d44c333e.setIcon(icon_ed18b73340f2954e2ac17647f91a7724);
+            
+    
+            var marker_2a3178ba85dd40e61857b53c01d87bcd = L.marker(
+                [35.61, 1.81],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_2f75e2daccd07f032c63543ae4f43e16 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ca46dbc161e78499df2a26245ae84cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81f475529a6f9ac734be38c52b3f66d0 = $(`<div id="html_81f475529a6f9ac734be38c52b3f66d0" style="width: 100.0%; height: 100.0%;"><b>Day 6:</b> Old Town Quarter<br><b>Category:</b> Historical<br><b>Cost:</b> Free</div>`)[0];
+                popup_4ca46dbc161e78499df2a26245ae84cd.setContent(html_81f475529a6f9ac734be38c52b3f66d0);
+            
+        
+
+        marker_2a3178ba85dd40e61857b53c01d87bcd.bindPopup(popup_4ca46dbc161e78499df2a26245ae84cd)
+        ;
+
+        
+    
+    
+            marker_2a3178ba85dd40e61857b53c01d87bcd.bindTooltip(
+                `<div>
+                     Day 6: Old Town Quarter
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2a3178ba85dd40e61857b53c01d87bcd.setIcon(icon_2f75e2daccd07f032c63543ae4f43e16);
+            
+    
+            var marker_c8a45bb21829fca396b11accdc4670d0 = L.marker(
+                [35.6, 1.8],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_bb9eb38bed4c65436326e76bbdc6cb74 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4033bbbecebc9e75d4a7137932bef08e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8e350898c03c5b5decbdc9041d9e2ba = $(`<div id="html_a8e350898c03c5b5decbdc9041d9e2ba" style="width: 100.0%; height: 100.0%;"><b>Day 6:</b> Tissemsilt National Park<br><b>Category:</b> Nature<br><b>Cost:</b> Free</div>`)[0];
+                popup_4033bbbecebc9e75d4a7137932bef08e.setContent(html_a8e350898c03c5b5decbdc9041d9e2ba);
+            
+        
+
+        marker_c8a45bb21829fca396b11accdc4670d0.bindPopup(popup_4033bbbecebc9e75d4a7137932bef08e)
+        ;
+
+        
+    
+    
+            marker_c8a45bb21829fca396b11accdc4670d0.bindTooltip(
+                `<div>
+                     Day 6: Tissemsilt National Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c8a45bb21829fca396b11accdc4670d0.setIcon(icon_bb9eb38bed4c65436326e76bbdc6cb74);
+            
+    
+            var marker_3f2cbd3d9afe45506bbbb9c23e2d1b4b = L.marker(
+                [35.4, 1.35],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_dda80b524e145d987b8dc5a26c98d205 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52e6e2cc1abac7ab1457afb0288cf790 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3b81d9fc77a023523940c5b599b1648 = $(`<div id="html_b3b81d9fc77a023523940c5b599b1648" style="width: 100.0%; height: 100.0%;"><b>Day 7:</b> Djebel Nador<br><b>Category:</b> Nature<br><b>Cost:</b> Free</div>`)[0];
+                popup_52e6e2cc1abac7ab1457afb0288cf790.setContent(html_b3b81d9fc77a023523940c5b599b1648);
+            
+        
+
+        marker_3f2cbd3d9afe45506bbbb9c23e2d1b4b.bindPopup(popup_52e6e2cc1abac7ab1457afb0288cf790)
+        ;
+
+        
+    
+    
+            marker_3f2cbd3d9afe45506bbbb9c23e2d1b4b.bindTooltip(
+                `<div>
+                     Day 7: Djebel Nador
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f2cbd3d9afe45506bbbb9c23e2d1b4b.setIcon(icon_dda80b524e145d987b8dc5a26c98d205);
+            
+    
+            var marker_96f4f0db9e4dd35bafa0a822d6d25edd = L.marker(
+                [35.37, 1.32],
+                {
+}
+            ).addTo(marker_cluster_683110329508329f2b1fa2b38dc4444e);
+        
+    
+            var icon_cdd1d76a7f87eb9951ca4f411c39bff6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "lightred",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57a0dcaad9e60628c1500e90e89dd9b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e984a7b244713c7ec6eebc2051aa758f = $(`<div id="html_e984a7b244713c7ec6eebc2051aa758f" style="width: 100.0%; height: 100.0%;"><b>Day 7:</b> Tiaret Roman Ruins<br><b>Category:</b> Historical<br><b>Cost:</b> Free</div>`)[0];
+                popup_57a0dcaad9e60628c1500e90e89dd9b2.setContent(html_e984a7b244713c7ec6eebc2051aa758f);
+            
+        
+
+        marker_96f4f0db9e4dd35bafa0a822d6d25edd.bindPopup(popup_57a0dcaad9e60628c1500e90e89dd9b2)
+        ;
+
+        
+    
+    
+            marker_96f4f0db9e4dd35bafa0a822d6d25edd.bindTooltip(
+                `<div>
+                     Day 7: Tiaret Roman Ruins
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_96f4f0db9e4dd35bafa0a822d6d25edd.setIcon(icon_cdd1d76a7f87eb9951ca4f411c39bff6);
+            
+    
+            marker_cluster_683110329508329f2b1fa2b38dc4444e.addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            var marker_cluster_0414cc78afb988dbf26ccb74ff9ba308 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_d1ef4dbfa19261a1d4a45bc71327fb1b = L.marker(
+                [36.7345, 3.0915],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_8d53c430e2e591da408135f53ed99a3a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e4cb41dc804122fc3a3706fb45527478 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8dd288b558fbfe5318f9b1e408db12d4 = $(`<div id="html_8dd288b558fbfe5318f9b1e408db12d4" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Oasis Hotel<br><b>Rating:</b> 3.3★<br><b>Price:</b> 4185 DZD/night</div>`)[0];
+                popup_e4cb41dc804122fc3a3706fb45527478.setContent(html_8dd288b558fbfe5318f9b1e408db12d4);
+            
+        
+
+        marker_d1ef4dbfa19261a1d4a45bc71327fb1b.bindPopup(popup_e4cb41dc804122fc3a3706fb45527478)
+        ;
+
+        
+    
+    
+            marker_d1ef4dbfa19261a1d4a45bc71327fb1b.bindTooltip(
+                `<div>
+                     Day 1 Hotel: Oasis Hotel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1ef4dbfa19261a1d4a45bc71327fb1b.setIcon(icon_8d53c430e2e591da408135f53ed99a3a);
+            
+    
+            var marker_85e951fdeb532853207e53ff81bfcbf0 = L.marker(
+                [36.7345, 3.0915],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_fb7e04bdb594f2e90a26b2713a49fa52 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d49c866927d8384f28df248bdc3a1053 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d11e95aa18e582e2959bde413864ec2 = $(`<div id="html_0d11e95aa18e582e2959bde413864ec2" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> Grand Hôtel des étrangers<br><b>Rating:</b> 5.0★<br><b>Price:</b> 9900 DZD/night</div>`)[0];
+                popup_d49c866927d8384f28df248bdc3a1053.setContent(html_0d11e95aa18e582e2959bde413864ec2);
+            
+        
+
+        marker_85e951fdeb532853207e53ff81bfcbf0.bindPopup(popup_d49c866927d8384f28df248bdc3a1053)
+        ;
+
+        
+    
+    
+            marker_85e951fdeb532853207e53ff81bfcbf0.bindTooltip(
+                `<div>
+                     Day 1 Hotel: Grand Hôtel des étrangers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85e951fdeb532853207e53ff81bfcbf0.setIcon(icon_fb7e04bdb594f2e90a26b2713a49fa52);
+            
+    
+            var marker_f9a08660684018a89df8a639bc71f7fc = L.marker(
+                [36.7345, 3.0915],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_94ad67937627602cba4148f3f3a4693f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_279323f665a9d48f5ecd0902b4fcc44c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6efa6abf2dbb8c42b7ec94578557691 = $(`<div id="html_b6efa6abf2dbb8c42b7ec94578557691" style="width: 100.0%; height: 100.0%;"><b>Day 1:</b> AD Hotel, Hydra<br><b>Rating:</b> 4.5★<br><b>Price:</b> 16200 DZD/night</div>`)[0];
+                popup_279323f665a9d48f5ecd0902b4fcc44c.setContent(html_b6efa6abf2dbb8c42b7ec94578557691);
+            
+        
+
+        marker_f9a08660684018a89df8a639bc71f7fc.bindPopup(popup_279323f665a9d48f5ecd0902b4fcc44c)
+        ;
+
+        
+    
+    
+            marker_f9a08660684018a89df8a639bc71f7fc.bindTooltip(
+                `<div>
+                     Day 1 Hotel: AD Hotel, Hydra
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9a08660684018a89df8a639bc71f7fc.setIcon(icon_94ad67937627602cba4148f3f3a4693f);
+            
+    
+            var marker_75e9ea7382b727f57f3bfec1b9ff5d74 = L.marker(
+                [36.476018, 2.839571],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_56f79078e8dd89ab98ff29b925a7e016 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9033d486da363011dbcfd7ff8e00a934 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_864c8a8cb2c7c40b7103d884abfd12da = $(`<div id="html_864c8a8cb2c7c40b7103d884abfd12da" style="width: 100.0%; height: 100.0%;"><b>Day 2:</b> Hotel El Annasser<br><b>Rating:</b> 3.8★<br><b>Price:</b> 7000 DZD/night</div>`)[0];
+                popup_9033d486da363011dbcfd7ff8e00a934.setContent(html_864c8a8cb2c7c40b7103d884abfd12da);
+            
+        
+
+        marker_75e9ea7382b727f57f3bfec1b9ff5d74.bindPopup(popup_9033d486da363011dbcfd7ff8e00a934)
+        ;
+
+        
+    
+    
+            marker_75e9ea7382b727f57f3bfec1b9ff5d74.bindTooltip(
+                `<div>
+                     Day 2 Hotel: Hotel El Annasser
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_75e9ea7382b727f57f3bfec1b9ff5d74.setIcon(icon_56f79078e8dd89ab98ff29b925a7e016);
+            
+    
+            var marker_549874bb75d2c371f565bbdf6bba395e = L.marker(
+                [36.476018, 2.839571],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_8a7dec7fb1ee402ef82a140d7944b14d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5c08f5e9d909e01abd0d9930b3978b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a8b300deccca87cbda3b0bd56e2c932 = $(`<div id="html_0a8b300deccca87cbda3b0bd56e2c932" style="width: 100.0%; height: 100.0%;"><b>Day 2:</b> Hotel Les Oranges<br><b>Rating:</b> 4.0★<br><b>Price:</b> 7800 DZD/night</div>`)[0];
+                popup_c5c08f5e9d909e01abd0d9930b3978b6.setContent(html_0a8b300deccca87cbda3b0bd56e2c932);
+            
+        
+
+        marker_549874bb75d2c371f565bbdf6bba395e.bindPopup(popup_c5c08f5e9d909e01abd0d9930b3978b6)
+        ;
+
+        
+    
+    
+            marker_549874bb75d2c371f565bbdf6bba395e.bindTooltip(
+                `<div>
+                     Day 2 Hotel: Hotel Les Oranges
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_549874bb75d2c371f565bbdf6bba395e.setIcon(icon_8a7dec7fb1ee402ef82a140d7944b14d);
+            
+    
+            var marker_10eee5d1d2691d7aa50b4bfc93b53ab1 = L.marker(
+                [36.476018, 2.839571],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_09f33c1ff8e2ae620843453fb3a38d8c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a97649afe6c297faa9023504face14b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c06c0256583b780834ab3af1e4c41a9e = $(`<div id="html_c06c0256583b780834ab3af1e4c41a9e" style="width: 100.0%; height: 100.0%;"><b>Day 2:</b> Hotel Blida Plaza<br><b>Rating:</b> 4.3★<br><b>Price:</b> 9000 DZD/night</div>`)[0];
+                popup_a97649afe6c297faa9023504face14b7.setContent(html_c06c0256583b780834ab3af1e4c41a9e);
+            
+        
+
+        marker_10eee5d1d2691d7aa50b4bfc93b53ab1.bindPopup(popup_a97649afe6c297faa9023504face14b7)
+        ;
+
+        
+    
+    
+            marker_10eee5d1d2691d7aa50b4bfc93b53ab1.bindTooltip(
+                `<div>
+                     Day 2 Hotel: Hotel Blida Plaza
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_10eee5d1d2691d7aa50b4bfc93b53ab1.setIcon(icon_09f33c1ff8e2ae620843453fb3a38d8c);
+            
+    
+            var marker_e3bc7b1cf41e5792dedcffbdee17dab6 = L.marker(
+                [36.3493, 2.8018],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_48f71f2a6d7380c58911e6f323f42db1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d430e94d2117d885155d6ec5622cdb31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08db6df91d8ea15efe5519d4ed0add1a = $(`<div id="html_08db6df91d8ea15efe5519d4ed0add1a" style="width: 100.0%; height: 100.0%;"><b>Day 3:</b> Hôtel Mongorno - Berrouaghia<br><b>Rating:</b> 4.2★<br><b>Price:</b> 9900 DZD/night</div>`)[0];
+                popup_d430e94d2117d885155d6ec5622cdb31.setContent(html_08db6df91d8ea15efe5519d4ed0add1a);
+            
+        
+
+        marker_e3bc7b1cf41e5792dedcffbdee17dab6.bindPopup(popup_d430e94d2117d885155d6ec5622cdb31)
+        ;
+
+        
+    
+    
+            marker_e3bc7b1cf41e5792dedcffbdee17dab6.bindTooltip(
+                `<div>
+                     Day 3 Hotel: Hôtel Mongorno - Berrouaghia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3bc7b1cf41e5792dedcffbdee17dab6.setIcon(icon_48f71f2a6d7380c58911e6f323f42db1);
+            
+    
+            var marker_9811aecfad1a9e8f1b814736f73903f4 = L.marker(
+                [36.3493, 2.8018],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_d18f528693fe1868f9d992ae2efdb210 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_128a7d3d8881dabe00fed5d6647ff7d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_759b1281f91615c3fde0724496129d5f = $(`<div id="html_759b1281f91615c3fde0724496129d5f" style="width: 100.0%; height: 100.0%;"><b>Day 3:</b> Hotel sekhri<br><b>Rating:</b> 3.4★<br><b>Price:</b> 9900 DZD/night</div>`)[0];
+                popup_128a7d3d8881dabe00fed5d6647ff7d0.setContent(html_759b1281f91615c3fde0724496129d5f);
+            
+        
+
+        marker_9811aecfad1a9e8f1b814736f73903f4.bindPopup(popup_128a7d3d8881dabe00fed5d6647ff7d0)
+        ;
+
+        
+    
+    
+            marker_9811aecfad1a9e8f1b814736f73903f4.bindTooltip(
+                `<div>
+                     Day 3 Hotel: Hotel sekhri
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9811aecfad1a9e8f1b814736f73903f4.setIcon(icon_d18f528693fe1868f9d992ae2efdb210);
+            
+    
+            var marker_16cb0c930fe11021215ea3c33c2c70c9 = L.marker(
+                [36.3493, 2.8018],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_aff822d111219f90832d92778b3be825 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c0de8d3da3b4bfc02f77f5c34ba7ec86 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_137960c854c6c859cb0ecb57eba69b4c = $(`<div id="html_137960c854c6c859cb0ecb57eba69b4c" style="width: 100.0%; height: 100.0%;"><b>Day 3:</b> Hotel happiness<br><b>Rating:</b> 4.3★<br><b>Price:</b> 9900 DZD/night</div>`)[0];
+                popup_c0de8d3da3b4bfc02f77f5c34ba7ec86.setContent(html_137960c854c6c859cb0ecb57eba69b4c);
+            
+        
+
+        marker_16cb0c930fe11021215ea3c33c2c70c9.bindPopup(popup_c0de8d3da3b4bfc02f77f5c34ba7ec86)
+        ;
+
+        
+    
+    
+            marker_16cb0c930fe11021215ea3c33c2c70c9.bindTooltip(
+                `<div>
+                     Day 3 Hotel: Hotel happiness
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_16cb0c930fe11021215ea3c33c2c70c9.setIcon(icon_aff822d111219f90832d92778b3be825);
+            
+    
+            var marker_36457156950d33bf9730c5eafbc5c54c = L.marker(
+                [36.5894, 2.55],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_b7f7f09a025dda3ff416c2b286015bf5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96182bed538e0c8c8b22f6218b995f2e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d578db6ba4166302232f1ed2c37f01ae = $(`<div id="html_d578db6ba4166302232f1ed2c37f01ae" style="width: 100.0%; height: 100.0%;"><b>Day 4:</b> Hotel La Côte Turquoise<br><b>Rating:</b> 3.7★<br><b>Price:</b> 9900 DZD/night</div>`)[0];
+                popup_96182bed538e0c8c8b22f6218b995f2e.setContent(html_d578db6ba4166302232f1ed2c37f01ae);
+            
+        
+
+        marker_36457156950d33bf9730c5eafbc5c54c.bindPopup(popup_96182bed538e0c8c8b22f6218b995f2e)
+        ;
+
+        
+    
+    
+            marker_36457156950d33bf9730c5eafbc5c54c.bindTooltip(
+                `<div>
+                     Day 4 Hotel: Hotel La Côte Turquoise
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_36457156950d33bf9730c5eafbc5c54c.setIcon(icon_b7f7f09a025dda3ff416c2b286015bf5);
+            
+    
+            var marker_321b267c3978da8f819a24c9764f0cd6 = L.marker(
+                [36.5894, 2.55],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_6afb14e9708c5b23239c9d551de4e57b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a80cc93c00852e3b5b6fa42fec770a5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d3c4137f287f5b6ea7e65952581be57 = $(`<div id="html_9d3c4137f287f5b6ea7e65952581be57" style="width: 100.0%; height: 100.0%;"><b>Day 4:</b> hotel l'étoile de la mediterranne 2<br><b>Rating:</b> 4.1★<br><b>Price:</b> 9900 DZD/night</div>`)[0];
+                popup_a80cc93c00852e3b5b6fa42fec770a5f.setContent(html_9d3c4137f287f5b6ea7e65952581be57);
+            
+        
+
+        marker_321b267c3978da8f819a24c9764f0cd6.bindPopup(popup_a80cc93c00852e3b5b6fa42fec770a5f)
+        ;
+
+        
+    
+    
+            marker_321b267c3978da8f819a24c9764f0cd6.bindTooltip(
+                `<div>
+                     Day 4 Hotel: hotel l'étoile de la mediterranne 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_321b267c3978da8f819a24c9764f0cd6.setIcon(icon_6afb14e9708c5b23239c9d551de4e57b);
+            
+    
+            var marker_f1c137ae7ecb69d68dfe352f89988a09 = L.marker(
+                [36.5894, 2.55],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_41c135f05f5617fd70a57b3c3e3b441f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_06dcde8256e2e05d98c8be39b15d4261 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d66fd14e162fa16561f56d3263c30d5 = $(`<div id="html_4d66fd14e162fa16561f56d3263c30d5" style="width: 100.0%; height: 100.0%;"><b>Day 4:</b> Ben Aouda Hotel<br><b>Rating:</b> 4.4★<br><b>Price:</b> 13230 DZD/night</div>`)[0];
+                popup_06dcde8256e2e05d98c8be39b15d4261.setContent(html_4d66fd14e162fa16561f56d3263c30d5);
+            
+        
+
+        marker_f1c137ae7ecb69d68dfe352f89988a09.bindPopup(popup_06dcde8256e2e05d98c8be39b15d4261)
+        ;
+
+        
+    
+    
+            marker_f1c137ae7ecb69d68dfe352f89988a09.bindTooltip(
+                `<div>
+                     Day 4 Hotel: Ben Aouda Hotel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f1c137ae7ecb69d68dfe352f89988a09.setIcon(icon_41c135f05f5617fd70a57b3c3e3b441f);
+            
+    
+            var marker_3d5f0630d0978a1a41d1c563cbd7c2da = L.marker(
+                [36.25, 1.95],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_42269e3d183793f29c55a210e23aca6d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8dacadd0c79047cf90394a61c58eebdf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_064f7f8587536840fb77b1e2ca51b068 = $(`<div id="html_064f7f8587536840fb77b1e2ca51b068" style="width: 100.0%; height: 100.0%;"><b>Day 5:</b> Hotel El Amane<br><b>Rating:</b> 4.0★<br><b>Price:</b> 6000 DZD/night</div>`)[0];
+                popup_8dacadd0c79047cf90394a61c58eebdf.setContent(html_064f7f8587536840fb77b1e2ca51b068);
+            
+        
+
+        marker_3d5f0630d0978a1a41d1c563cbd7c2da.bindPopup(popup_8dacadd0c79047cf90394a61c58eebdf)
+        ;
+
+        
+    
+    
+            marker_3d5f0630d0978a1a41d1c563cbd7c2da.bindTooltip(
+                `<div>
+                     Day 5 Hotel: Hotel El Amane
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d5f0630d0978a1a41d1c563cbd7c2da.setIcon(icon_42269e3d183793f29c55a210e23aca6d);
+            
+    
+            var marker_5af79adeef605aa1fbbff19978e61ee9 = L.marker(
+                [36.25, 1.95],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_38ee3b77d87d9e9b8d16fc79b6c692ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_773b5e890eee2854c643b4d68c9faa49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eda87e8c16e3a7f3bbe8786e36147906 = $(`<div id="html_eda87e8c16e3a7f3bbe8786e36147906" style="width: 100.0%; height: 100.0%;"><b>Day 5:</b> Hotel El Waha<br><b>Rating:</b> 3.8★<br><b>Price:</b> 6500 DZD/night</div>`)[0];
+                popup_773b5e890eee2854c643b4d68c9faa49.setContent(html_eda87e8c16e3a7f3bbe8786e36147906);
+            
+        
+
+        marker_5af79adeef605aa1fbbff19978e61ee9.bindPopup(popup_773b5e890eee2854c643b4d68c9faa49)
+        ;
+
+        
+    
+    
+            marker_5af79adeef605aa1fbbff19978e61ee9.bindTooltip(
+                `<div>
+                     Day 5 Hotel: Hotel El Waha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5af79adeef605aa1fbbff19978e61ee9.setIcon(icon_38ee3b77d87d9e9b8d16fc79b6c692ac);
+            
+    
+            var marker_fcadb73cf3577efb45dec0f5581b6b88 = L.marker(
+                [36.25, 1.95],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_d7c22d7e4f590d26e8bd1019065f1c1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d250ccbf9bcd85f99a07986b37343e38 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_037ba875050bfed9354380df3c9f92e7 = $(`<div id="html_037ba875050bfed9354380df3c9f92e7" style="width: 100.0%; height: 100.0%;"><b>Day 5:</b> Hotel Numidia<br><b>Rating:</b> 4.0★<br><b>Price:</b> 7100 DZD/night</div>`)[0];
+                popup_d250ccbf9bcd85f99a07986b37343e38.setContent(html_037ba875050bfed9354380df3c9f92e7);
+            
+        
+
+        marker_fcadb73cf3577efb45dec0f5581b6b88.bindPopup(popup_d250ccbf9bcd85f99a07986b37343e38)
+        ;
+
+        
+    
+    
+            marker_fcadb73cf3577efb45dec0f5581b6b88.bindTooltip(
+                `<div>
+                     Day 5 Hotel: Hotel Numidia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fcadb73cf3577efb45dec0f5581b6b88.setIcon(icon_d7c22d7e4f590d26e8bd1019065f1c1b);
+            
+    
+            var marker_f9f40da355270f05fb2287c49c6807ae = L.marker(
+                [35.62, 1.82],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_754462b5749f20c0ae9a962410d63df9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec37a6a445900f97b31b9491873d362f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6088a57a1561c4d367ff06d0eb9f5318 = $(`<div id="html_6088a57a1561c4d367ff06d0eb9f5318" style="width: 100.0%; height: 100.0%;"><b>Day 6:</b> Hotel El Medad<br><b>Rating:</b> 3.3★<br><b>Price:</b> 5000 DZD/night</div>`)[0];
+                popup_ec37a6a445900f97b31b9491873d362f.setContent(html_6088a57a1561c4d367ff06d0eb9f5318);
+            
+        
+
+        marker_f9f40da355270f05fb2287c49c6807ae.bindPopup(popup_ec37a6a445900f97b31b9491873d362f)
+        ;
+
+        
+    
+    
+            marker_f9f40da355270f05fb2287c49c6807ae.bindTooltip(
+                `<div>
+                     Day 6 Hotel: Hotel El Medad
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9f40da355270f05fb2287c49c6807ae.setIcon(icon_754462b5749f20c0ae9a962410d63df9);
+            
+    
+            var marker_a18088f7bf4fede472800b37fa1d8fd3 = L.marker(
+                [35.62, 1.82],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_8dbe623b20efbe23dcffdfc8248906c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b06c1e7da6365587576b2c8f5ef628b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77ccd76806102f6232546b665c898107 = $(`<div id="html_77ccd76806102f6232546b665c898107" style="width: 100.0%; height: 100.0%;"><b>Day 6:</b> Hotel Les Cèdres<br><b>Rating:</b> 3.5★<br><b>Price:</b> 5800 DZD/night</div>`)[0];
+                popup_8b06c1e7da6365587576b2c8f5ef628b.setContent(html_77ccd76806102f6232546b665c898107);
+            
+        
+
+        marker_a18088f7bf4fede472800b37fa1d8fd3.bindPopup(popup_8b06c1e7da6365587576b2c8f5ef628b)
+        ;
+
+        
+    
+    
+            marker_a18088f7bf4fede472800b37fa1d8fd3.bindTooltip(
+                `<div>
+                     Day 6 Hotel: Hotel Les Cèdres
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a18088f7bf4fede472800b37fa1d8fd3.setIcon(icon_8dbe623b20efbe23dcffdfc8248906c0);
+            
+    
+            var marker_bcb09e25735860f1add7e45d2946e5e0 = L.marker(
+                [35.62, 1.82],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_5aaf7176412bd643fdebee71cf9481b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_778b2554f91ff0538329172baa194cb0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f7dc13ef6dbfbc64e856bf83a6381ca = $(`<div id="html_9f7dc13ef6dbfbc64e856bf83a6381ca" style="width: 100.0%; height: 100.0%;"><b>Day 6:</b> Hotel Tissemsilt Plaza<br><b>Rating:</b> 3.8★<br><b>Price:</b> 6500 DZD/night</div>`)[0];
+                popup_778b2554f91ff0538329172baa194cb0.setContent(html_9f7dc13ef6dbfbc64e856bf83a6381ca);
+            
+        
+
+        marker_bcb09e25735860f1add7e45d2946e5e0.bindPopup(popup_778b2554f91ff0538329172baa194cb0)
+        ;
+
+        
+    
+    
+            marker_bcb09e25735860f1add7e45d2946e5e0.bindTooltip(
+                `<div>
+                     Day 6 Hotel: Hotel Tissemsilt Plaza
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bcb09e25735860f1add7e45d2946e5e0.setIcon(icon_5aaf7176412bd643fdebee71cf9481b3);
+            
+    
+            var marker_ad0af8db0df039966634d6ac5d230d37 = L.marker(
+                [35.4, 1.35],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_0735485c1840a2a2181c0c3e95969abd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1648825c4afb957d9035f5d6a02345b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec9da08933a9db1dbec65d544c7f6b56 = $(`<div id="html_ec9da08933a9db1dbec65d544c7f6b56" style="width: 100.0%; height: 100.0%;"><b>Day 7:</b> Hotel El Wahat<br><b>Rating:</b> 3.5★<br><b>Price:</b> 5500 DZD/night</div>`)[0];
+                popup_1648825c4afb957d9035f5d6a02345b7.setContent(html_ec9da08933a9db1dbec65d544c7f6b56);
+            
+        
+
+        marker_ad0af8db0df039966634d6ac5d230d37.bindPopup(popup_1648825c4afb957d9035f5d6a02345b7)
+        ;
+
+        
+    
+    
+            marker_ad0af8db0df039966634d6ac5d230d37.bindTooltip(
+                `<div>
+                     Day 7 Hotel: Hotel El Wahat
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad0af8db0df039966634d6ac5d230d37.setIcon(icon_0735485c1840a2a2181c0c3e95969abd);
+            
+    
+            var marker_44a4cd53e30638dc732f43fee44fe1f6 = L.marker(
+                [35.4, 1.35],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_8891184075d4d6c4c9f2583829e1819d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f524c1be79182a50470f2a31f9823cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e90afe2439fd5704efb6fe2a4cab3d51 = $(`<div id="html_e90afe2439fd5704efb6fe2a4cab3d51" style="width: 100.0%; height: 100.0%;"><b>Day 7:</b> Hotel Les Oliviers<br><b>Rating:</b> 3.8★<br><b>Price:</b> 6500 DZD/night</div>`)[0];
+                popup_5f524c1be79182a50470f2a31f9823cc.setContent(html_e90afe2439fd5704efb6fe2a4cab3d51);
+            
+        
+
+        marker_44a4cd53e30638dc732f43fee44fe1f6.bindPopup(popup_5f524c1be79182a50470f2a31f9823cc)
+        ;
+
+        
+    
+    
+            marker_44a4cd53e30638dc732f43fee44fe1f6.bindTooltip(
+                `<div>
+                     Day 7 Hotel: Hotel Les Oliviers
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_44a4cd53e30638dc732f43fee44fe1f6.setIcon(icon_8891184075d4d6c4c9f2583829e1819d);
+            
+    
+            var marker_5fdaf30b9f6b2b8954f13cfbd1b72eb2 = L.marker(
+                [35.4, 1.35],
+                {
+}
+            ).addTo(marker_cluster_0414cc78afb988dbf26ccb74ff9ba308);
+        
+    
+            var icon_97e31298a1f013f8514361cd8d04173a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_62485902ac1f9ac75546108817af2757 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b30765c607403dd15a99bd1577500d6 = $(`<div id="html_3b30765c607403dd15a99bd1577500d6" style="width: 100.0%; height: 100.0%;"><b>Day 7:</b> Hotel Zianides<br><b>Rating:</b> 4.0★<br><b>Price:</b> 7200 DZD/night</div>`)[0];
+                popup_62485902ac1f9ac75546108817af2757.setContent(html_3b30765c607403dd15a99bd1577500d6);
+            
+        
+
+        marker_5fdaf30b9f6b2b8954f13cfbd1b72eb2.bindPopup(popup_62485902ac1f9ac75546108817af2757)
+        ;
+
+        
+    
+    
+            marker_5fdaf30b9f6b2b8954f13cfbd1b72eb2.bindTooltip(
+                `<div>
+                     Day 7 Hotel: Hotel Zianides
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5fdaf30b9f6b2b8954f13cfbd1b72eb2.setIcon(icon_97e31298a1f013f8514361cd8d04173a);
+            
+    
+            marker_cluster_0414cc78afb988dbf26ccb74ff9ba308.addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            var poly_line_ff543ecdec08083f98d62c35d0c31487 = L.polyline(
+                [[36.7345, 3.0915], [36.748, 3.076], [36.76139, 3.04611], [36.74504, 3.0733], [36.7742, 3.0703], [36.764, 3.0577], [36.7848, 3.06], [36.74305, 2.9724]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            poly_line_ff543ecdec08083f98d62c35d0c31487.bindTooltip(
+                `<div>
+                     Day 1 Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_a176b1569887a3b122ed1164e5cbd0af = L.polyline(
+                [[36.476018, 2.839571], [36.4282, 2.8339], [36.428455, 2.879427]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            poly_line_a176b1569887a3b122ed1164e5cbd0af.bindTooltip(
+                `<div>
+                     Day 2 Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c207a84b84973f19da78a1f60b5a5168 = L.polyline(
+                [[36.5894, 2.55], [36.6, 2.45], [36.60260469072381, 2.4128991659261496]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            poly_line_c207a84b84973f19da78a1f60b5a5168.bindTooltip(
+                `<div>
+                     Day 4 Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_db4a7161c5b4eb180d8522401e136496 = L.polyline(
+                [[36.25, 1.95], [36.2, 1.92]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            poly_line_db4a7161c5b4eb180d8522401e136496.bindTooltip(
+                `<div>
+                     Day 5 Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_e970cd72b4e964b603b0e91f6f4c9a32 = L.polyline(
+                [[35.62, 1.82], [35.61, 1.81], [35.6, 1.8]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            poly_line_e970cd72b4e964b603b0e91f6f4c9a32.bindTooltip(
+                `<div>
+                     Day 6 Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_b7149e9a7618ee1a77d6d5573f683fb0 = L.polyline(
+                [[35.4, 1.35], [35.37, 1.32]],
+                {"bubblingMouseEvents": true, "color": "lightred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "lightred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+        
+    
+            poly_line_b7149e9a7618ee1a77d6d5573f683fb0.bindTooltip(
+                `<div>
+                     Day 7 Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var layer_control_7b301d603931721efe232a28a4fae6a7_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_ea2bd5cebf23c6f9a9ce79bd67858bb1,
+                },
+                overlays :  {
+                    "Attractions" : marker_cluster_683110329508329f2b1fa2b38dc4444e,
+                    "Hotels" : marker_cluster_0414cc78afb988dbf26ccb74ff9ba308,
+                },
+            };
+            let layer_control_7b301d603931721efe232a28a4fae6a7 = L.control.layers(
+                layer_control_7b301d603931721efe232a28a4fae6a7_layers.base_layers,
+                layer_control_7b301d603931721efe232a28a4fae6a7_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_f3b3a17ab680c230eae7768f2b71b571);
+
+        
+</script>
+</html>

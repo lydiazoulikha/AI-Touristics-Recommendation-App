@@ -1,0 +1,3507 @@
+[
+    {
+        "hotel": "Hotel Best Night 2",
+        "price": 69741,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "Hotel_Best_Night_2.webp"
+    },
+    {
+        "hotel": "Holiday Inn Algiers - Cheraga Tower by IHG",
+        "price": 99300,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "holiday_inn.avif"
+    },
+    {
+        "hotel": "Hotel Best Night",
+        "price": 75676,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Hotel_Best_Night.jpg"
+    },
+    {
+        "hotel": "Hôtel Sidi Yahia",
+        "price": 109956,
+        "city": "Algiers",
+        "avg_review": 4.2,
+        "image": "Hôtel_Sidi_Yahia.jpg"
+    },
+    {
+        "hotel": "Mercure Alger Palais Des Congres",
+        "price": 92400,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "Mercure_Alger_Palais_Des_Congres.jpg"
+    },
+    {
+        "hotel": "ibis Alger Aéroport",
+        "price": 88920,
+        "city": "Algiers",
+        "avg_review": 3.0,
+        "image": "ibis_Alger_Aéroport.jpg"
+    },
+    {
+        "hotel": "Lalla Doudja Hotel",
+        "price": 99400,
+        "city": "Algiers",
+        "avg_review": 4.2,
+        "image": "Lalla_Doudja_Hotel.jpg"
+    },
+    {
+        "hotel": "Hotel Hammamet",
+        "price": 105000,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Hotel_Hammamet.jpg"
+    },
+    {
+        "hotel": "Numidien Hotel",
+        "price": 73500,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Numidien_Hotel.jpg"
+    },
+    {
+        "hotel": "Golden Tulip Opera Alger",
+        "price": 113400,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "Golden_Tulip_Opera_Alger.jpg"
+    },
+    {
+        "hotel": "Cozi et très chaleureux",
+        "price": 47600,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Cozi_et_très_chaleureux.jpg"
+    },
+    {
+        "hotel": "Hôtel Zinou zm",
+        "price": 77000,
+        "city": "Algiers",
+        "avg_review": 4.2,
+        "image": "Hôtel_Zinou_zm.jpg"
+    },
+    {
+        "hotel": "M Suite Hotel",
+        "price": 106780,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "M_Suite_Hotel.jpg"
+    },
+    {
+        "hotel": "AZ Hôtels Kouba",
+        "price": 109200,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "AZ_Hôtels_Kouba.jpg"
+    },
+    {
+        "hotel": "AZ Hôtels Vieux Kouba",
+        "price": 147000,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "AZ_Hotel_Vieux_Kouba.jpg"
+    },
+    {
+        "hotel": "Algiers Marriott Hotel Bab Ezzouar",
+        "price": 164900,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Algiers_Marriott_Hotel_Bab_Ezzouar.jpg"
+    },
+    {
+        "hotel": "Residence Inn by Marriott Algiers Bab Ezzouar",
+        "price": 325500,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Residence_Inn_by_Marriott_Algiers_Bab_Ezzouar.jpg"
+    },
+    {
+        "hotel": "Coast Haven",
+        "price": 80920,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Coast_Haven.jpg"
+    },
+    {
+        "hotel": "Hotel El Biar",
+        "price": 47775,
+        "city": "Algiers",
+        "avg_review": 3.0,
+        "image": "Hotel_El_Biar.jpg"
+    },
+    {
+        "hotel": "Rym El Djamil Hotel",
+        "price": 81900,
+        "city": "Annaba",
+        "avg_review": 4.0,
+        "image": "Rym_El_Djamil_Hotel.jpg"
+    },
+    {
+        "hotel": "MAJESTIC Hotel Annaba",
+        "price": 57225,
+        "city": "Annaba",
+        "avg_review": 3.0,
+        "image": "MAJESTIC_Hotel_Annaba.jpg"
+    },
+    {
+        "hotel": "Azur",
+        "price": 78750,
+        "city": "Annaba",
+        "avg_review": 4.0,
+        "image": "Azur.jpg"
+    },
+    {
+        "hotel": "Hotel D'orient",
+        "price": 58800,
+        "city": "Annaba",
+        "avg_review": 3.0,
+        "image": "Hotel_D'orient.webp"
+    },
+    {
+        "hotel": "Hotel Sabri",
+        "price": 86100,
+        "city": "Annaba",
+        "avg_review": 4.0,
+        "image": "Hotel_Sabri.jpg"
+    },
+    {
+        "hotel": "HOTEL SALDAE",
+        "price": 8000,
+        "city": "Béjaïa",
+        "avg_review": 4.7,
+        "image": "HOTEL_SALDAE.webp"
+    },
+    {
+        "hotel": "Atlantis Béjaïa Aéroport",
+        "price": 12350,
+        "city": "Béjaïa",
+        "avg_review": 4.2,
+        "image": "Atlantis_Béjaïa_Aéroport.webp"
+    },
+    {
+        "hotel": "Brahmi Hotel",
+        "price": 5175,
+        "city": "Béjaïa",
+        "avg_review": 4.5,
+        "image": "Brahmi_Hotel.webp"
+    },
+    {
+        "hotel": "Golden H",
+        "price": 5175,
+        "city": "Béjaïa",
+        "avg_review": 4.7,
+        "image": "Golden_H.webp"
+    },
+    {
+        "hotel": "Résidence riad kharfallah",
+        "price": 9750,
+        "city": "Béjaïa",
+        "avg_review": 4.0,
+        "image": "Résidence_riad_kharfallah.webp"
+    },
+    {
+        "hotel": "LES HAMMADITES",
+        "price": 6970,
+        "city": "Béjaïa",
+        "avg_review": 4.0,
+        "image": "LES_HAMMADITES.jpg"
+    },
+    {
+        "hotel": "Novotel Constantine",
+        "price": 69849,
+        "city": "Constantine",
+        "avg_review": 3.0,
+        "image": "novotel_hotel.jpg"
+    },
+    {
+        "hotel": "Hotel El Bey Constantine",
+        "price": 67200,
+        "city": "Constantine",
+        "avg_review": 4.2,
+        "image": "Hotel_El_Bey_Constantine.jpg"
+    },
+    {
+        "hotel": "Hostel le Rhumel",
+        "price": 21000,
+        "city": "Constantine",
+        "avg_review": 4.5,
+        "image": "Hostel_le_Rhumel.jpg"
+    },
+    {
+        "hotel": "El khayem Hotel",
+        "price": 59325,
+        "city": "Constantine",
+        "avg_review": 4.7,
+        "image": "El_khayem_Hotel.jpg"
+    },
+    {
+        "hotel": "Constantine Marriott Hotel",
+        "price": 158500,
+        "city": "Constantine",
+        "avg_review": 4.5,
+        "image": "Constantine_Marriott_Hotel.jpg"
+    },
+    {
+        "hotel": "résidence infinity",
+        "price": 23562,
+        "city": "Constantine",
+        "avg_review": 4.0,
+        "image": "résidence_infinity.jpg"
+    },
+    {
+        "hotel": "Mirana Mayotte Hostel 47",
+        "price": 4000,
+        "city": "Ghardaïa",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Charming Studio for Two Persons",
+        "price": 3528,
+        "city": "Ghardaïa",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "HABIB Farm",
+        "price": 10125,
+        "city": "Ghardaïa",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Thanmirth Ghardaïa",
+        "price": 19600,
+        "city": "Ghardaïa",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Noumerat",
+        "price": 6500,
+        "city": "Ghardaïa",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Mediterranean Village",
+        "price": 3000,
+        "city": "Oran",
+        "avg_review": 4.6,
+        "image": "Mediterranean_Village.jpg"
+    },
+    {
+        "hotel": "Hotel MEDINA",
+        "price": 11000,
+        "city": "Oran",
+        "avg_review": 4.2,
+        "image": "Hotel_MEDINA.jpg"
+    },
+    {
+        "hotel": "LE PALME HOTEL",
+        "price": 14500,
+        "city": "Oran",
+        "avg_review": 4.5,
+        "image": "LE_PALME_HOTEL.webp"
+    },
+    {
+        "hotel": "Hôtel Ottoman - ORAN",
+        "price": 14000,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "Hôtel_Ottoman_ORAN.jpg"
+    },
+    {
+        "hotel": "HOTEL IKRAM ORAN",
+        "price": 31014,
+        "city": "Oran",
+        "avg_review": 3.0,
+        "image": "hotel_ikram_oran.jpg"
+    },
+    {
+        "hotel": "Hotel 2H",
+        "price": 31000,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "Hotel_2H.jpg"
+    },
+    {
+        "hotel": "T2 résidence le wencharis Oran",
+        "price": 8000,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "T2_résidence_le_wencharis_Oran.jpg"
+    },
+    {
+        "hotel": "Liberté Hotels Oran",
+        "price": 17000,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "Liberté_Hotels_Oran.jpg"
+    },
+    {
+        "hotel": "Melissa Hotel",
+        "price": 14000,
+        "city": "Oran",
+        "avg_review": 3.0,
+        "image": "Melissa_Hotel.jpg"
+    },
+    {
+        "hotel": "ONYX by luna",
+        "price": 17000,
+        "city": "Oran",
+        "avg_review": 4.5,
+        "image": "ONYX_by_luna.jpg"
+    },
+    {
+        "hotel": "Calypso",
+        "price": 10000,
+        "city": "Oran",
+        "avg_review": 4.2,
+        "image": "Calypso.jpg"
+    },
+    {
+        "hotel": "Four Points by Sheraton Oran",
+        "price": 116800,
+        "city": "Oran",
+        "avg_review": 3.0,
+        "image": "four_points_hotel.avif"
+    },
+    {
+        "hotel": "Le Meridien Oran Hotel",
+        "price": 153900,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "le_meridien_hotel.jpg"
+    },
+    {
+        "hotel": "West khaw",
+        "price": 61880,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "west_khaw.jpg"
+    },
+    {
+        "hotel": "dreamHome",
+        "price": 5000,
+        "city": "Sétif",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Sétif deplux",
+        "price": 8000,
+        "city": "Sétif",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Park Mall Hotel & Conference Center",
+        "price": 16361,
+        "city": "Sétif",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "TADJ EL MAOUADA",
+        "price": 8160,
+        "city": "Sétif",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "19000Sétif rue khabchache embarek",
+        "price": 5120,
+        "city": "Sétif",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Borsa",
+        "price": 6200,
+        "city": "Sétif",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Guest apartment for a family or for family members",
+        "price": 6300,
+        "city": "Sétif",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "studio el karma",
+        "price": 5225,
+        "city": "Sétif",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Tipaza ville",
+        "price": 26275,
+        "city": "Tipaza",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hôtel Ben Aouda & Spa",
+        "price": 121800,
+        "city": "Tipaza",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Au bord de la mer",
+        "price": 76636,
+        "city": "Tipaza",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Studio peirechahin",
+        "price": 23800,
+        "city": "Tipaza",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Apart F3 in Tipaza, 10 mins from the beach",
+        "price": 35819,
+        "city": "Tipaza",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Eagle nest",
+        "price": 35700,
+        "city": "Tipaza",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Pieds dans l'eau",
+        "price": 81218,
+        "city": "Tipaza",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "ibis Tlemcen",
+        "price": 56345,
+        "city": "Tlemcen",
+        "avg_review": 4.0,
+        "image": "ibis_Tlemcen_hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel El Menzah Kazi",
+        "price": 32130,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hôtel résidence pomaria",
+        "price": 29750,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Location Tlemcen",
+        "price": 17850,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "El Hartoune",
+        "price": 27846,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "STAMBOULI",
+        "price": 41440,
+        "city": "Tlemcen",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Résidence EL-HANA",
+        "price": 57330,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Résidence EL-HANA",
+        "price": 73710,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Résidence Sofia",
+        "price": 48195,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Villa avec piscine et jardin",
+        "price": 385000,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hôtel El Hayat",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.2,
+        "image": "Hôtel_El_Hayat.webp"
+    },
+    {
+        "hotel": "Hôtel Messaoudi",
+        "price": 12420,
+        "city": "Batna",
+        "avg_review": 4.4,
+        "image": "Hôtel_Messaoudi.jpg"
+    },
+    {
+        "hotel": "فندق براهيمي",
+        "price": 4590,
+        "city": "Batna",
+        "avg_review": 4.1,
+        "image": "فندق_براهيمي.jpg"
+    },
+    {
+        "hotel": "Hotel CH Chaker",
+        "price": 10125,
+        "city": "Batna",
+        "avg_review": 3.8,
+        "image": "Hotel_CH_Chaker.jpg"
+    },
+    {
+        "hotel": "TIMGAD HÔTEL HAZEM",
+        "price": 6345,
+        "city": "Batna",
+        "avg_review": 3.9,
+        "image": "TIMGAD_HÔTEL_HAZEM.webp"
+    },
+    {
+        "hotel": "Hôtel Guettafi",
+        "price": 6345,
+        "city": "Batna",
+        "avg_review": 3.7,
+        "image": "Hôtel_Guettafi.jpg"
+    },
+    {
+        "hotel": "Hotel elmadera",
+        "price": 5670,
+        "city": "Batna",
+        "avg_review": 4.2,
+        "image": "Hotel_elmadera.webp"
+    },
+    {
+        "hotel": "Hôtel Kourtel",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.1,
+        "image": "Hôtel_Kourtel.jpg"
+    },
+    {
+        "hotel": "فندق سليم",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 3.5,
+        "image": "فندق_سليم.webp"
+    },
+    {
+        "hotel": "hôtel résidence el mahdi",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.5,
+        "image": "hôtel_résidence_el_mahdi.jpg"
+    },
+    {
+        "hotel": "Timgad Trajan Hotel",
+        "price": 6885,
+        "city": "Batna",
+        "avg_review": 4.5,
+        "image": "Timgad_Trajan_Hotel.jpg"
+    },
+    {
+        "hotel": "MOFATIS Hotel",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.3,
+        "image": "MOFATIS_Hotel.webp"
+    },
+    {
+        "hotel": "hotel mont chélia فندق الهواء النقي شليا",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.0,
+        "image": "hotel_mont_chélia.webp"
+    },
+    {
+        "hotel": "مرقد لمهنوي hotel mhnawi",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.3,
+        "image": "مرقد_لمهنوي_hotel_mhnawi.jpg"
+    },
+    {
+        "hotel": "Hotel Transatlantique - Ghoufi",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.4,
+        "image": "Hotel_Transatlantique-Ghoufi.jpg"
+    },
+    {
+        "hotel": "HOTEL AMINE نزل أمين",
+        "price": 9900,
+        "city": "Batna",
+        "avg_review": 4.0,
+        "image": "HOTEL_AMINE_نزل_أمين.webp"
+    },
+    {
+        "hotel": "Hôtel du Lac",
+        "price": 7155,
+        "city": "Béjaïa",
+        "avg_review": 4.4,
+        "image": "Hôtel_du_Lac.webp"
+    },
+    {
+        "hotel": "Hôtel Cristal",
+        "price": 7020,
+        "city": "Béjaïa",
+        "avg_review": 3.8,
+        "image": "Hôtel_Cristal.jpg"
+    },
+    {
+        "hotel": "Hôtel de l'Étoile",
+        "price": 8505,
+        "city": "Béjaïa",
+        "avg_review": 4.8,
+        "image": "Hôtel_de_l'Étoile.webp"
+    },
+    {
+        "hotel": "Hôtel La Bravoure",
+        "price": 5670,
+        "city": "Béjaïa",
+        "avg_review": 4.2,
+        "image": "Hôtel_La_Bravoure.webp"
+    },
+    {
+        "hotel": "Hôtel Royal",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.5,
+        "image": "Hôtel_Royal_bejaia.jpg"
+    },
+    {
+        "hotel": "Hôtel Le Zéphyr",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.7,
+        "image": "Hôtel_Le_Zéphyr.jpg"
+    },
+    {
+        "hotel": "Hotel Chrea",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.7,
+        "image": "Hotel_Chrea.jpg"
+    },
+    {
+        "hotel": "Hôtel du Nord",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 4.1,
+        "image": "Hôtel_du_Nord.png"
+    },
+    {
+        "hotel": "Hôtel Le Sarrasin",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.7,
+        "image": "Hôtel_Le_Sarrasin.jpg"
+    },
+    {
+        "hotel": "Hôtel Le Palace",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.7,
+        "image": "Hôtel_Le_Palace.jpg"
+    },
+    {
+        "hotel": "Hôtel Madala",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.5,
+        "image": "Hôtel_Madala.jpg"
+    },
+    {
+        "hotel": "Hôtel Providentia",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.8,
+        "image": "Hôtel_Providentia.jpg"
+    },
+    {
+        "hotel": "Hôtel taïs",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.8,
+        "image": "Hôtel_taïs.jpg"
+    },
+    {
+        "hotel": "Hôtel Essalem",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 4.1,
+        "image": "Hôtel_Essalem.jpg"
+    },
+    {
+        "hotel": "Hôtel Thiziri",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 3.9,
+        "image": "Hôtel_Thiziri.jpg"
+    },
+    {
+        "hotel": "Hôtel Delphine",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 2.7,
+        "image": "Hôtel_Delphine.jpg"
+    },
+    {
+        "hotel": "Hôtel Cap Carbon",
+        "price": 9900,
+        "city": "Béjaïa",
+        "avg_review": 4.2,
+        "image": "Hôtel_Cap_Carbon.jpg"
+    },
+    {
+        "hotel": "Auberge Le Thais",
+        "price": 6579,
+        "city": "Béjaïa",
+        "avg_review": 4.0,
+        "image": "Auberge_Le_Thais.webp"
+    },
+    {
+        "hotel": "Afric Hotel",
+        "price": 6075,
+        "city": "Algiers",
+        "avg_review": 4.1,
+        "image": "Afric_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel El Aurassi",
+        "price": 12825,
+        "city": "Algiers",
+        "avg_review": 4.1,
+        "image": "EL_Aurassi.jpg"
+    },
+    {
+        "hotel": "Nelson Hotel",
+        "price": 6480,
+        "city": "Algiers",
+        "avg_review": 4.2,
+        "image": "Nelson_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Saint Eugène",
+        "price": 15255,
+        "city": "Algiers",
+        "avg_review": 4.7,
+        "image": "Hôtel_Saint_Eugène.jpg"
+    },
+    {
+        "hotel": "The Post Hotel",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "The_Post_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel RALF",
+        "price": 15255,
+        "city": "Algiers",
+        "avg_review": 4.7,
+        "image": "Hôtel_RALF.avif"
+    },
+    {
+        "hotel": "Oasis Hotel",
+        "price": 4185,
+        "city": "Algiers",
+        "avg_review": 3.3,
+        "image": "Oasis_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Audin",
+        "price": 7830,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Hôtel_Audin.jpg"
+    },
+    {
+        "hotel": "City Hotel Algiers",
+        "price": 5535,
+        "city": "Algiers",
+        "avg_review": 3.8,
+        "image": "City_Hotel_Algiers.jpg"
+    },
+    {
+        "hotel": "Space Telemly Hotel",
+        "price": 8370,
+        "city": "Algiers",
+        "avg_review": 4.4,
+        "image": "Space_Telemly_Hotel.jpg"
+    },
+    {
+        "hotel": "Atlantis Hotel - Algiers",
+        "price": 11880,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "Atlantis_Hotel-Algiers.jpg"
+    },
+    {
+        "hotel": "The Legacy Luxury Hotel",
+        "price": 12150,
+        "city": "Algiers",
+        "avg_review": 4.2,
+        "image": "The_Legacy_Luxury_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Suisse",
+        "price": 8640,
+        "city": "Algiers",
+        "avg_review": 3.8,
+        "image": "Hôtel_Suisse.jpg"
+    },
+    {
+        "hotel": "Hotel El Djazair",
+        "price": 10530,
+        "city": "Algiers",
+        "avg_review": 4.1,
+        "image": "hotel-el-djazair.jpg"
+    },
+    {
+        "hotel": "Hôtel Elghanami",
+        "price": 11070,
+        "city": "Algiers",
+        "avg_review": 4.3,
+        "image": "Hôtel_Elghanami.jpg"
+    },
+    {
+        "hotel": "El Kettani Hotel",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 3.5,
+        "image": "El_Kettani_Hotel.jpg"
+    },
+    {
+        "hotel": "Terminus Hotel",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 3.2,
+        "image": "Terminus_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel El Badr",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 2.6,
+        "image": "Hôtel_El_Badr.jpg"
+    },
+    {
+        "hotel": "Hotel Amirouche",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 3.4,
+        "image": "Hotel_Amirouche.jpg"
+    },
+    {
+        "hotel": "Grand Hôtel des étrangers",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 5.0,
+        "image": "Grand_Hôtel_des_étrangers.jpg"
+    },
+    {
+        "hotel": "HOTEL LA FAMILLE",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 3.7,
+        "image": "HOTEL_LA_FAMILLE.jpg"
+    },
+    {
+        "hotel": "Hydra Hotel",
+        "price": 4455,
+        "city": "Algiers",
+        "avg_review": 3.4,
+        "image": "Hydra_Hotel.jpg"
+    },
+    {
+        "hotel": "Hotel Saray",
+        "price": 9045,
+        "city": "Algiers",
+        "avg_review": 4.3,
+        "image": "Hotel_Saray.jpg"
+    },
+    {
+        "hotel": "Hôtel Ikram El Dhayf",
+        "price": 9990,
+        "city": "Algiers",
+        "avg_review": 4.3,
+        "image": "Hôtel_Ikram_El_Dhayf.jpg"
+    },
+    {
+        "hotel": "AD Hotel, Hydra",
+        "price": 16200,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "AD_Hotel_Hydra.jpg"
+    },
+    {
+        "hotel": "Hôtel du Val",
+        "price": 14040,
+        "city": "Algiers",
+        "avg_review": 4.2,
+        "image": "Hôtel_du_Val.avif"
+    },
+    {
+        "hotel": "Plaza Hotel Algiers",
+        "price": 6480,
+        "city": "Algiers",
+        "avg_review": 3.7,
+        "image": "Plaza_Hotel_Algiers.avif"
+    },
+    {
+        "hotel": "Hotel Dar Diaf",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 4.0,
+        "image": "Hotel_Dar_Diaf.jpg"
+    },
+    {
+        "hotel": "Hotel restaurant le 103",
+        "price": 9900,
+        "city": "Algiers",
+        "avg_review": 4.5,
+        "image": "Hotel_restaurant_le_103.jpg"
+    },
+    {
+        "hotel": "El Bey Hotel - Jijel",
+        "price": 11205,
+        "city": "Jijel",
+        "avg_review": 4.6
+    },
+    {
+        "hotel": "BARBAROUS Royal Hotel",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hôtel Le Convivial",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 4.4
+    },
+    {
+        "hotel": "Hôtel la Résidence",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hôtel sultan jijel",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hôtel Dar El Aaz",
+        "price": 7965,
+        "city": "Jijel",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hôtel Taghrast",
+        "price": 7020,
+        "city": "Jijel",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hôtel de la Plage d'or jijel",
+        "price": 4590,
+        "city": "Jijel",
+        "avg_review": 3.7,
+        "image": "hotel_la_plage_jijel.jpg"
+    },
+    {
+        "hotel": "Hôtel Rouikha Meriem ep Zaimen",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "BABA AROUJ Hotel",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Residence Hôtelière El Macif",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Hôtel les emeraudes",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hôtel Barbarouse",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "فندق الزمرد",
+        "price": 9900,
+        "city": "Jijel",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hôtel Mongorno - Berrouaghia",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hôtel El Andalous",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Hotel boughezoul",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Hotel Marhba نزل مرحبا",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel MBC",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hotel sekhri",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel boughezoul 2",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 3.0
+    },
+    {
+        "hotel": "فندق النور",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "HOTEL LE RAVIN BLEU",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel happiness",
+        "price": 9900,
+        "city": "Médéa",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Royal Hotel Oran",
+        "price": 14580,
+        "city": "Oran",
+        "avg_review": 4.4,
+        "image": "Royal_Hotel_Oran.jpg"
+    },
+    {
+        "hotel": "Best Western Hotel Colombe Oran",
+        "price": 8100,
+        "city": "Oran",
+        "avg_review": 4.4,
+        "image": "Best_Western_Hotel_Colombe_Oran.jpg"
+    },
+    {
+        "hotel": "ASSALA HOTEL",
+        "price": 10800,
+        "city": "Oran",
+        "avg_review": 4.3,
+        "image": "ASSALA_HOTEL.webp"
+    },
+    {
+        "hotel": "MH HOTEL",
+        "price": 5670,
+        "city": "Oran",
+        "avg_review": 4.2,
+        "image": "MH_HOTEL.avif"
+    },
+    {
+        "hotel": "Plaza Hotel Oran",
+        "price": 9315,
+        "city": "Oran",
+        "avg_review": 3.4,
+        "image": "Plaza_Hotel_Oran.webp"
+    },
+    {
+        "hotel": "RODINA Hotel & SPA",
+        "price": 12285,
+        "city": "Oran",
+        "avg_review": 3.9,
+        "image": "RODINA_Hotel_SPA.jpg"
+    },
+    {
+        "hotel": "Ibiris Hotel",
+        "price": 7695,
+        "city": "Oran",
+        "avg_review": 4.6,
+        "image": "Ibiris_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Bay Oran",
+        "price": 18360,
+        "city": "Oran",
+        "avg_review": 4.1,
+        "image": "Hôtel_Bay_Oran.webp"
+    },
+    {
+        "hotel": "Hôtel El Ksar",
+        "price": 6480,
+        "city": "Oran",
+        "avg_review": 2.6,
+        "image": "Hôtel_El_Ksar.jpg"
+    },
+    {
+        "hotel": "Hôtel Adef",
+        "price": 10530,
+        "city": "Oran",
+        "avg_review": 2.9,
+        "image": "Hôtel_Adef.avif"
+    },
+    {
+        "hotel": "Hotel MZ",
+        "price": 9000,
+        "city": "Oran",
+        "avg_review": 3.8,
+        "image": "Hotel_MZ.jpg"
+    },
+    {
+        "hotel": "Hôtel Houna",
+        "price": 9900,
+        "city": "Oran",
+        "avg_review": 3.6,
+        "image": "Hôtel_Houna.png"
+    },
+    {
+        "hotel": "Hotel Mansour",
+        "price": 9900,
+        "city": "Oran",
+        "avg_review": 3.7,
+        "image": "Hotel_Mansour.webp"
+    },
+    {
+        "hotel": "Hôtel tahtaha وهران",
+        "price": 6000,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "Hôtel_tahtaha.jpg"
+    },
+    {
+        "hotel": "Hôtel Andalous",
+        "price": 9900,
+        "city": "Oran",
+        "avg_review": 3.4,  
+        "image": "Hôtel_Andalous.jpg"
+    },
+    {
+        "hotel": "Hôtel Bel Air",
+        "price": 7000,
+        "city": "Oran",
+        "avg_review": 3.2,
+        "image": "Hôtel_Bel_Air.jpg"
+    },
+    {
+        "hotel": "HOTEL HAYATT REGENCY Algiers",
+        "price": 35000,
+        "city": "Algiers",
+        "avg_review": 4.9,
+        "image": "hyatt_hotel.jpg"
+    },
+    {
+        "hotel": "SH Hotel",
+        "price": 9900,
+        "city": "Oran",
+        "avg_review": 5.0,
+        "image": "SH_hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel le Majestic Oran",
+        "price": 9900,
+        "city": "Oran",
+        "avg_review": 4.0,
+        "image": "Hôtel_le_Majestic_Oran.jpg"
+    },
+    {
+        "hotel": "Constantine Marriott Hotel",
+        "price": 19845,
+        "city": "Constantine",
+        "avg_review": 4.4,
+        "image": "Constantine_Marriott_Hotel.jpg"
+    },
+    {
+        "hotel": "Grand Hotel Cirta",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 3.6,
+        "image": "hotel_citra.jpg"
+    },
+    {
+        "hotel": "Eucalyptus Hotel",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 4.2,
+        "image": "Eucalyptus_Hotel.webp"
+    },
+    {
+        "hotel": "Remes Hotel",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 4.1,
+        "image": "Remes_Hotel.avif"
+    },
+    {
+        "hotel": "Hotel el-Hawa Talk",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 3.1,
+        "image": "Hotel_el-Hawa_Talk.jpg"
+    },
+    {
+        "hotel": "Hotel Des Princes",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 3.4,
+        "image": "Hotel_Des_Princes.avif"
+    },
+    {
+        "hotel": "فندق بلقيس",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 3.9,
+        "image": "فندق_بلقيس.png"
+    },
+    {
+        "hotel": "Hôtel Dali Constantine",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 4.3,
+        "image": "Hôtel_Dali_Constantine.jpg"
+    },
+    {
+        "hotel": "L'escale hotel aéroport Constantine",
+        "price": 9900,
+        "city": "Constantine",
+        "avg_review": 4.2,
+        "image": "L'escale_hotel_aéroport_Constantine.jpg"
+    },
+    {
+        "hotel": "Park Mall Hotel & Conference Center",
+        "price": 10395,
+        "city": "Sétif",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hôtel Frantz Fanon",
+        "price": 4455,
+        "city": "Sétif",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hôtel Zidane",
+        "price": 10530,
+        "city": "Sétif",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel & Restaurant Sétif",
+        "price": 8505,
+        "city": "Sétif",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hôtel Azdif",
+        "price": 11070,
+        "city": "Sétif",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Golden Rose Hôtel & Spa",
+        "price": 11610,
+        "city": "Sétif",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hôtel Rue D'or",
+        "price": 6885,
+        "city": "Sétif",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hôtel Ferdi",
+        "price": 7425,
+        "city": "Sétif",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hôtel El-Kenz",
+        "price": 9720,
+        "city": "Sétif",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hôtel Tadj el Mouada",
+        "price": 8775,
+        "city": "Sétif",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Nova",
+        "price": 9045,
+        "city": "Sétif",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "HÔTEL BAYAZID",
+        "price": 12285,
+        "city": "Sétif",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel el hidhab",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 3.1
+    },
+    {
+        "hotel": "Hôtel Hamdani",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Dar El Sultan Hôtel",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hôtel El-Rabie",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hôtel El Bachir",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 3.2
+    },
+    {
+        "hotel": "SétifIS Hôtel",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hôtel el Fouara",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 2.7
+    },
+    {
+        "hotel": "Hôtel Tassili",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 2.8
+    },
+    {
+        "hotel": "Hôtel Rif",
+        "price": 9900,
+        "city": "Sétif",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Ben Aouda Hotel",
+        "price": 13230,
+        "city": "Tipaza",
+        "avg_review": 4.4
+    },
+    {
+        "hotel": "Cesaria Hotel",
+        "price": 10260,
+        "city": "Tipaza",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel La Côte Turquoise",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hôtel Munatec",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 3.1
+    },
+    {
+        "hotel": "Hôtel Namymas - Berard",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 4.1,
+        "image": "Hôtel_Namymas.jpg"
+    },
+    {
+        "hotel": "Hotel Es-salem فندق السلام",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 3.1
+    },
+    {
+        "hotel": "Hôtel Fouka",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 3.0
+    },
+    {
+        "hotel": "hotel l'étoile de la mediterranne 2",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "فندق السلام",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "فندق نسيب",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 3.0
+    },
+    {
+        "hotel": "COMPLEXE GOUNINI",
+        "price": 9900,
+        "city": "Tipaza",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Sheraton Annaba Hotel",
+        "price": 19305,
+        "city": "Annaba",
+        "avg_review": 4.2,
+        "image": "sheraton_annaba_hotel.jpg"
+    },
+    {
+        "hotel": "Hotel Royal Elisa Annaba",
+        "price": 11880,
+        "city": "Annaba",
+        "avg_review": 3.6,
+        "image": "Hotel_Royal_Elisa_Annaba.avif"
+    },
+    {
+        "hotel": "El Nour Hotel",
+        "price": 5535,
+        "city": "Annaba",
+        "avg_review": 4.2,
+        "image": "El_Nour_Hotel.jpg"
+    },
+    {
+        "hotel": "HOTEL TÉLÉPHÉRIQUE ANNABA",
+        "price": 5805,
+        "city": "Annaba",
+        "avg_review": 3.6,
+        "image": "HOTEL_TÉLÉPHÉRIQUE_ANNABA.jpg"
+    },
+    {
+        "hotel": "Seybouse international hotel",
+        "price": 19845,
+        "city": "Annaba",
+        "avg_review": 3.7,
+        "image": "Seybouse_international_hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Sidi Brahim",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.0,
+        "image": "Hôtel_Sidi_Brahim.jpg"
+    },
+    {
+        "hotel": "HÔTEL SINDIBAD",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.5,
+        "image": "HÔTEL_SINDIBAD.jpg"
+    },
+    {
+        "hotel": "فندق دار لياس",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.0,
+        "image": "فندق_دار_لياس.avif"
+    },
+    {
+        "hotel": "فندق تامانارت",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 4.1,
+        "image": "فندق_تامانارت.jpg"
+    },
+    {
+        "hotel": "Hôtel El Mouna",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.7,
+        "image": "Hôtel_El_Mouna.jpg"
+    },
+    {
+        "hotel": "Hôtel Safsaf",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.7,
+        "image": "Hôtel_Safsaf.jpg"
+    },
+    {
+        "hotel": "Hôtel Andalous",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 4.3,
+        "image": "Hôtel_Andalous.jpg"
+    },
+    {
+        "hotel": "Hôtel El Hana",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 4.5,
+        "image": "Hôtel_El_Hana.jpg"
+    },
+    {
+        "hotel": "فندق تورينغ",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.3,
+        "image": "فندق_تورينغ.jpg"
+    },
+    {
+        "hotel": "Hôtel Résidence Hippone",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 2.8,
+        "image": "Hôtel_Résidence_Hippone.jpg"
+    },
+    {
+        "hotel": "Hôtel Marignan",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.8,
+        "image": "Hôtel_Marignan.jpg"
+    },
+    {
+        "hotel": "Hôtel Splendid",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 2.8,
+        "image": "Hôtel_Splendid.jpg"
+    },
+    {
+        "hotel": "Hôtel Dar Chadli",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.8,
+        "image": "Hôtel_Dar_Chadli.jpg"
+    },
+    {
+        "hotel": "Hotel Cirta",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 4.6,
+        "image": "Hotel_Cirta.jpg"
+    },
+    {
+        "hotel": "Hôtel Hoggar",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.7,
+        "image": "Hôtel_Hoggar.jpg"
+    },
+    {
+        "hotel": "Hôtel Mondial",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 4.4,
+        "image": "Hôtel_Mondial.jpg"
+    },
+    {
+        "hotel": "فندق الحرية",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 4.3,
+        "image": "فندق_الحرية.png"
+    },
+    {
+        "hotel": "Hôtel Familial Marhaba",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.2,
+        "image": "Hôtel_Familial_Marhaba.webp"
+    },
+    {
+        "hotel": "فندق رشراش",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.1,
+        "image": "فندق_رشراش.webp"
+    },
+    {
+        "hotel": "Hôtel Alexandria",
+        "price": 9900,
+        "city": "Annaba",
+        "avg_review": 3.0,
+        "image": "Hôtel_Alexandria.webp"
+    },
+    {
+        "hotel": "Renaissance Tlemcen Hotel",
+        "price": 19454,
+        "city": "Tlemcen",
+        "avg_review": 4.1,
+        "image": "renaissance_hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Les Zianides",
+        "price": 7124,
+        "city": "Tlemcen",
+        "avg_review": 3.3,
+        "image": "hotel_ziandies.jpg"
+    },
+    {
+        "hotel": "Hôtel Stambouli",
+        "price": 3425,
+        "city": "Tlemcen",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "ibis Tlemcen",
+        "price": 7672,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Relax Hotel",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "El menzah kazi Hotel",
+        "price": 3973,
+        "city": "Tlemcen",
+        "avg_review": 4.6
+    },
+    {
+        "hotel": "Hôtel Islam ll Tlemcen",
+        "price": 6576,
+        "city": "Tlemcen",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hôtel ELMAFROUCHE restaurant salle polyvalente",
+        "price": 3973,
+        "city": "Tlemcen",
+        "avg_review": 4.6
+    },
+    {
+        "hotel": "Hôtel Grand Bassin Tlemcen",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel la perle",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Shrine Belkaid",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 3.2
+    },
+    {
+        "hotel": "Venisia Hotel Tlemcen",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hôtel KZ Tlemcen",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.5
+    },
+    {
+        "hotel": "Hotel Tlemcen Medina فندق تلمسان المدينة",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Hotel Majestic",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hôtel Maghreb",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Hotel Meriem Tlemcen",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hôtel hamid",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 2.5
+    },
+    {
+        "hotel": "Ghouti",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "citè des jardins batimentA",
+        "price": 9900,
+        "city": "Tlemcen",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Soleil Tours Zelfana",
+        "price": 15481,
+        "city": "Tlemcen",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "فندق الطريق",
+        "price": 5480,
+        "city": "Ghardaïa",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "M'zab Hotel",
+        "price": 11234,
+        "city": "Ghardaïa",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Belvedere hotel",
+        "price": 10686,
+        "city": "Ghardaïa",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El djanoub",
+        "price": 6987,
+        "city": "Ghardaïa",
+        "avg_review": 3.1
+    },
+    {
+        "hotel": "Résidence Aghlen Paradise",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Maison d'hôtes Taskift",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "Gîte TARIST",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.6
+    },
+    {
+        "hotel": "Les Deux Tours",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Maison traditionnelle Akham",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Résidence maison d'hôte TAJAMI",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Caravansérail Ghardaïa",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Dar El Diaf",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Résidence Al Riyadh Land",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Mzab Hotel Tagherdayt",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "HOTEL PARADISE",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Hotel Ghardaïa",
+        "price": 9900,
+        "city": "Ghardaïa",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hôtel Vescera sud",
+        "price": 12741,
+        "city": "Biskra",
+        "avg_review": 4.4,
+        "image": "Hôtel_Vescera_sud.avif"
+    },
+    {
+        "hotel": "Hammam Salihine",
+        "price": 6165,
+        "city": "Biskra",
+        "avg_review": 3.5,
+        "image": "Hammam_Salihine.jpg"
+    },
+    {
+        "hotel": "Hotel Cristal",
+        "price": 5069,
+        "city": "Biskra",
+        "avg_review": 4.6,
+        "image": "Hotel_Cristal.webp"
+    },
+    {
+        "hotel": "Complexe touristiques thermal Sidi Yahia - Biskra",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.9,
+        "image": "Complexe_touristiques_thermal_Sidi_Yahia-Biskra.webp"
+    },
+    {
+        "hotel": "Hôtel Maurice Laban",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 4.4,
+        "image": "Hôtel_Maurice_Laban.jpeg"
+    },
+    {
+        "hotel": "AN Hôtel",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.8,
+        "image": "AN_Hôtel.jpg"
+    },
+    {
+        "hotel": "JB HÔTEL BISKRA",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.4,
+        "image": "JB_HÔTEL_BISKRA.jpg"
+    },
+    {
+        "hotel": "Hôtel Palace Biskra",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.3,
+        "image": "Hôtel_Palace_Biskra.webp"
+    },
+    {
+        "hotel": "Hôtel Royal",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.7,
+        "image": "Hôtel_Royal.jpg"
+    },
+    {
+        "hotel": "Hôtel Bab Sahara",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.6,
+        "image": "Hôtel_Bab_Sahara.jpg"
+    },
+    {
+        "hotel": "Hôtel El Qods",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.7,
+        "image": "Hôtel_El_Qods.webp"
+    },
+    {
+        "hotel": "hotel nail zakaria",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 4.2,
+        "image": "hotel_nail_zakaria.webp"
+    },
+    {
+        "hotel": "HOTEL ET RESTAURANT SELAMI",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.9,
+        "image": "HOTEL_ET_RESTAURANT_SELAMI.jpg"
+    },
+    {
+        "hotel": "Hôtel PTT",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 3.4,
+        "image": "Hôtel_PTT.webp"
+    },
+    {
+        "hotel": "Hôtel Ennakhil",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 2.9,
+        "image": "Hôtel_Ennakhil.jpg"
+    },
+    {
+        "hotel": "Le Grand Hôtel",
+        "price": 9900,
+        "city": "Biskra",
+        "avg_review": 2.7,
+        "image": "Le_Grand_Hôtel.webp"
+    },
+    {
+        "hotel": "HOTEL YOUCEF",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Oasis de seïar",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 4.7
+    },
+    {
+        "hotel": "فندق دار الضياف",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Hôtel des PTT khenchela MGPTT",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 2.9
+    },
+    {
+        "hotel": "Complexe Touristique Bouzidi",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "فندق بوزيدي",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hôtel remila (houssin)",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "فندق ايث عزوز",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hotel des finances",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hotel El Kahina",
+        "price": 9900,
+        "city": "Khenchela",
+        "avg_review": 2.6
+    },
+    {
+        "hotel": "Hotel Hana",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 5.0,
+        "image": "Hotel_Hana.jpg"
+    },
+    {
+        "hotel": "Hotel El Hidhab",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 2.8,
+        "image": "Hotel_El_Hidhab.jpg"
+    },
+    {
+        "hotel": "Hôtel doaa",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel BOURENANE",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 3.8,
+        "image": "Hotel_BOURENANE.jpg"
+    },
+    {
+        "hotel": "Hôtel Fahmi KSEL",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 3.5,
+        "image": "Hôtel_Fahmi_KSEL.jpg"
+    },
+    {
+        "hotel": "Hôtel Nadjem",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 3.6,
+        "image": "Hotel_Nadjem.webp"
+    },
+    {
+        "hotel": "Hotel Sidi Sheikh",
+        "price": 9900,
+        "city": "El Bayadh",
+        "avg_review": 3.4,
+        "image": "Hotel_Sidi_Sheikh.jpg"
+    },
+    {
+        "hotel": "AB Hôtel",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 4.5,
+        "image": "AB_Hôtel.jpg"
+    },
+    {
+        "hotel": "Hotel Al Mokhtar",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 4.4,
+        "image": "Hotel_Al_Mokhtar.jpg"
+    },
+    {
+        "hotel": "Hôtel Errich",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 3.2,
+        "image": "Hôtel_Errich.webp"
+    },
+    {
+        "hotel": "Hôtel Le Royal - Bouira",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 3.3,
+        "image": "Hôtel_Le_Royal-Bouira.webp"
+    },
+    {
+        "hotel": "Hôtel Résidence Mekdouh",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 3.2,
+        "image": "Hôtel_Résidence_Mekdouh.webp"
+    },
+    {
+        "hotel": "Sofy Hotel",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 3.5,
+        "image": "Sofy_Hotel.webp"
+    },
+    {
+        "hotel": "El ATTIK BOUIRA HOTEL",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 3.1,
+        "image": "El_ATTIK_BOUIRA_HOTEL.webp"
+    },
+    {
+        "hotel": "Dortoir hôtel ouest",
+        "price": 9900,
+        "city": "Bouira",
+        "avg_review": 4.3,
+        "image": "Dortoir_hôtel_ouest.webp"
+    },
+    {
+        "hotel": "Hotel Touat",
+        "price": 20000,
+        "city": "Adrar",
+        "avg_review": 4.2,
+        "image": "Hotel_Touat.jpg"
+    },
+    {
+        "hotel": "Mraguen Hotel",
+        "price": 8000,
+        "city": "Adrar",
+        "avg_review": 4.0,
+        "image": "Mraguen_Hotel.jpg"
+    },
+    {
+        "hotel": "Hôtel Gourara",
+        "price": 10000,
+        "city": "Timimoun",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Takialt",
+        "price": 9500,
+        "city": "Adrar",
+        "avg_review": 4.0,
+        "image": "Hotel_Takialt.jpg"
+    },
+    {
+        "hotel": "Hotel Mirador Palace",
+        "price": 12000,
+        "city": "Chlef",
+        "avg_review": 4.3,
+        "image": "Hotel_Mirador_Palace.jpg"
+    },
+    {
+        "hotel": "Hotel Castellum",
+        "price": 7000,
+        "city": "Chlef",
+        "avg_review": 3.5,
+        "image": "Hotel_Castellum.webp"
+    },
+    {
+        "hotel": "Hôtel de La Vallée",
+        "price": 9000,
+        "city": "Chlef",
+        "avg_review": 3.8,
+        "image": "Hôtel_de_La_Vallée.jpg"
+    },
+    {
+        "hotel": "Hotel Ben Osman",
+        "price": 5500,
+        "city": "Tébessa",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hôtel Tarek",
+        "price": 5000,
+        "city": "Tébessa",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Les Pyramides",
+        "price": 4500,
+        "city": "Tébessa",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hôtel Belloua",
+        "price": 8500,
+        "city": "Tizi Ouzou",
+        "avg_review": 4.4
+    },
+    {
+        "hotel": "Hotel Nord-Est",
+        "price": 7000,
+        "city": "Tizi Ouzou",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hôtel Abzim",
+        "price": 6500,
+        "city": "Tizi Ouzou",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Ittourar Hotel",
+        "price": 6000,
+        "city": "Tizi Ouzou",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hôtel Le Relais Vert",
+        "price": 7500,
+        "city": "Tizi Ouzou",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hôtel Amraoua",
+        "price": 7000,
+        "city": "Tizi Ouzou",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hôtel Sindibad",
+        "price": 5000,
+        "city": "Oum El Bouaghi",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hôtel El Chourafaa",
+        "price": 4800,
+        "city": "Oum El Bouaghi",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hôtel Makomadess",
+        "price": 4500,
+        "city": "Oum El Bouaghi",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Hôtel Madjid’s 1",
+        "price": 5500,
+        "city": "Oum El Bouaghi",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hôtel Madjid’s 2",
+        "price": 5000,
+        "city": "Oum El Bouaghi",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hôtel Sidi Brahim",
+        "price": 5200,
+        "city": "Ain El Beida",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Motel Salem Fateh et Frères",
+        "price": 4800,
+        "city": "Ain El Beida",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Kasbah Tizimi",
+        "price": 12000,
+        "city": "Adrar",
+        "avg_review": 4.3,
+        "image": "Kasbah_Tizimi.jpg"
+    },
+    {
+        "hotel": "Chez Le Pacha",
+        "price": 11000,
+        "city": "Adrar",
+        "avg_review": 4.2,
+        "image": "Chez_Le_Pacha.jpg"
+    },
+    {
+        "hotel": "La Perle du Draa",
+        "price": 11500,
+        "city": "Adrar",
+        "avg_review": 4.1,
+        "image": "La_Perle_du_Draa.jpg"
+    },
+    {
+        "hotel": "Hotel les Orangers",
+        "price": 5418,
+        "city": "Chlef",
+        "avg_review": 4.3,
+        "image": "Hotel_les_Orangers.webp"
+    },
+    {
+        "hotel": "Caracalla Hotel",
+        "price": 6000,
+        "city": "Tébessa",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel El Kahina",
+        "price": 5200,
+        "city": "Tébessa",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel El Manar",
+        "price": 4800,
+        "city": "Tébessa",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Les Zibans",
+        "price": 7000,
+        "city": "Biskra",
+        "avg_review": 4.2,
+        "image": "Hotel_Les_Zibans.jpg"
+    },
+    {
+        "hotel": "Hotel El Oued",
+        "price": 6200,
+        "city": "Biskra",
+        "avg_review": 3.9,
+        "image": "Hotel_El_Oued.jpg"
+    },
+    {
+        "hotel": "Hotel Oasis",
+        "price": 6800,
+        "city": "Biskra",
+        "avg_review": 4.0,
+        "image": "Hotel_Oasis_biskra.jpg"
+    },
+    {
+        "hotel": "Hotel Aurès",
+        "price": 5500,
+        "city": "Khenchela",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Mouggar",
+        "price": 6000,
+        "city": "Khenchela",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Numidia",
+        "price": 5800,
+        "city": "Khenchela",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Tassili",
+        "price": 5700,
+        "city": "Khenchela",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel El Khroub",
+        "price": 5900,
+        "city": "Khenchela",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel El Kalaa",
+        "price": 5600,
+        "city": "Khenchela",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 6100,
+        "city": "Khenchela",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel El djanoub",
+        "price": 12450,
+        "city": "El Bayadh",
+        "avg_review": 3.2,
+        "image": "Hotel_El_djanoub.webp"
+    },
+    {
+        "hotel": "Hotel Bay Diab",
+        "price": 22333,
+        "city": "El Bayadh",
+        "avg_review": 4.3,
+        "image": "Hotel_Bay_Diab.webp"
+    },
+    {
+        "hotel": "Hotel Numidia",
+        "price": 6300,
+        "city": "Bouira",
+        "avg_review": 4.4,
+        "image": "Hotel_Numidia_bouira.jpg"
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 6400,
+        "city": "Bouira",
+        "avg_review": 4.5,
+        "image": "Hotel_El_Amir_Bouira.webp"
+    },
+    {
+        "hotel": "Hotel El Amane",
+        "price": 6000,
+        "city": "Aïn Defla",
+        "avg_review": 4.0,
+        "image": "Hotel_El_Amane.webp"
+    },
+    {
+        "hotel": "Hotel El Waha",
+        "price": 6500,
+        "city": "Aïn Defla",
+        "avg_review": 3.8,
+        "image": "Hotel_El_Waha.jpg"
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 6200,
+        "city": "Aïn Defla",
+        "avg_review": 3.9,
+        "image": "Hotel_El_Amir.jpg"
+    },
+    {
+        "hotel": "Hotel Numidia",
+        "price": 7100,
+        "city": "Aïn Defla",
+        "avg_review": 4.0,
+        "image": "Hotel_Numidia.png"
+    },
+    {
+        "hotel": "Hotel El Mouggar",
+        "price": 6300,
+        "city": "Aïn Defla",
+        "avg_review": 3.7,
+        "image": "Hotel_El_Mouggar.jpg"
+    },
+    {
+        "hotel": "Hotel El Bahia",
+        "price": 7500,
+        "city": "Aïn Témouchent",
+        "avg_review": 4.3,
+        "image": "Hotel_El_Bahia.jpg"
+    },
+    {
+        "hotel": "Hotel El Waha",
+        "price": 7000,
+        "city": "Aïn Témouchent",
+        "avg_review": 4.0,
+        "image": "Hotel_El_Waha.jpg"
+    },
+    {
+        "hotel": "Hotel Tassili",
+        "price": 6800,
+        "city": "Aïn Témouchent",
+        "avg_review": 3.9,
+        "image": "Hotel_Tassili.jpg"
+    },
+    {
+        "hotel": "Hotel El Manar",
+        "price": 7100,
+        "city": "Aïn Témouchent",
+        "avg_review": 4.0,
+        "image": "Hotel_El_Manar.jpg"
+    },
+    {
+        "hotel": "Hotel Khaouni",
+        "price": 6500,
+        "city": "Bordj Bou Arréridj",
+        "avg_review": 4.0,
+        "image": "Hotel_Khaouni.jpg"
+    },
+    {
+        "hotel": "Hotel Beni Hamad",
+        "price": 8673,
+        "city": "Bordj Bou Arréridj",
+        "avg_review": 4.1,
+        "image": "Hotel_Beni_Hamad.webp"
+    },
+    {
+        "hotel": "Hotel Rue D'or",
+        "price": 4727,
+        "city": "Bordj Bou Arréridj",
+        "avg_review": 3.8,
+        "image": "Hotel_Rue_D'or.webp"
+    },
+    {
+        "hotel": "Hotel Lina",
+        "price": 8691,
+        "city": "Bordj Bou Arréridj",
+        "avg_review": 3.7,
+        "image": "Hotel_Lina.webp"
+    },
+    {
+        "hotel": "Hotel Des Bibans",
+        "price": 6300,
+        "city": "Bordj Bou Arréridj",
+        "avg_review": 2.9,
+        "image": "Hotel_Des_Bibans.webp"
+    },
+    {
+        "hotel": "Boumerdes Plaza Hotel & Spa",
+        "price": 9817,
+        "city": "Boumerdès",
+        "avg_review": 4.2,
+        "image": "Boumerdes_Plaza_Hotel&Spa.webp"
+    },
+    {
+        "hotel": "Coast hotel",
+        "price": 11679,
+        "city": "Boumerdès",
+        "avg_review": 4.7,
+        "image": "Coast_hotel.jpg"
+    },
+    {
+        "hotel": "Hotel Zinou ZM",
+        "price": 5975,
+        "city": "Boumerdès",
+        "avg_review": 4.7,
+        "image": "Hotel_Zinou_ZM.webp"
+    },
+    {
+        "hotel": "Dar Tlidjene Hotel",
+        "price": 2914,
+        "city": "Boumerdès",
+        "avg_review": 4.0,
+        "image": "Dar_Tlidjene_Hotel.webp"
+    },
+    {
+        "hotel": "Hotel El Amine",
+        "price": 23023,
+        "city": "Boumerdès",
+        "avg_review": 4.0,
+        "image": "Hotel_El_Amine.webp"
+    },
+    {
+        "hotel": "Complexe Touristique Albatros beach",
+        "price": 7100,
+        "city": "Boumerdès",
+        "avg_review": 3.8,
+        "image": "Complexe_Touristique_Albatros_beach.webp"
+    },
+    {
+        "hotel": "The Villa Hotel",
+        "price": 7500,
+        "city": "Boumerdès",
+        "avg_review": 3.5,
+        "image": "The_Villa_Hotel.webp"
+    },
+    {
+        "hotel": "ALRACHAD HOTEL فندق الرشاد",
+        "price": 6000,
+        "city": "Djelfa",
+        "avg_review": 4.5,
+        "image": "ALRACHAD_HOTEL_فندق_الرشاد.jpg"
+    },
+    {
+        "hotel": "Hotel El Amir Djelfa",
+        "price": 6200,
+        "city": "Djelfa",
+        "avg_review": 4.0,
+        "image": "Hotel_El_Amir_Djelfa.jpg"
+    },
+    {
+        "hotel": "Hotel Asslouni",
+        "price": 5800,
+        "city": "Djelfa",
+        "avg_review": 4.3,
+        "image": "Hotel_Asslouni.webp"
+    },
+    {
+        "hotel": "Hôtel Salsabil Naoui Djelfa",
+        "price": 4687,
+        "city": "Djelfa",
+        "avg_review": 4.3,
+        "image": "Hôtel_Salsabil_Naoui_Djelfa.jpg"
+    },
+    {
+        "hotel": "Hotel Rouatel",
+        "price": 5970,
+        "city": "Djelfa",
+        "avg_review": 4.9,
+        "image": "Hotel_Rouatel.jpg"
+    },
+    {
+        "hotel": "Hôtel Sultan Djelfa",
+        "price": 5440,
+        "city": "Djelfa",
+        "avg_review": 4.1,
+        "image": "Hôtel_Sultan_Djelfa.webp"
+    },
+    {
+        "hotel": "Hotel El Bayt",
+        "price": 6500,
+        "city": "Djelfa",
+        "avg_review": 4.2,
+        "image": "Hotel_El_Bayt.webp"
+    },
+    {
+        "hotel": "Royal Tulip Skikda",
+        "price": 10800,
+        "city": "Skikda",
+        "avg_review": 4.4
+    },
+    {
+        "hotel": "Résidence Plage Oued Tanger",
+        "price": 9500,
+        "city": "Skikda",
+        "avg_review": 4.5
+    },
+    {
+        "hotel": "Golden GbS",
+        "price": 9000,
+        "city": "Skikda",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Rusica Park",
+        "price": 8500,
+        "city": "Skikda",
+        "avg_review": 4.5
+    },
+    {
+        "hotel": "Hôtel Le Paquebot",
+        "price": 8000,
+        "city": "Skikda",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Hôtel Mon Royaume",
+        "price": 7500,
+        "city": "Skikda",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Hotel Boulefkhad",
+        "price": 7000,
+        "city": "Skikda",
+        "avg_review": 5.0
+    },
+    {
+        "hotel": "Lynatel Palace",
+        "price": 12000,
+        "city": "Ouargla",
+        "avg_review": 4.5
+    },
+    {
+        "hotel": "HOTEL AIFA",
+        "price": 11000,
+        "city": "Ouargla",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Anis Residence",
+        "price": 10000,
+        "city": "Ouargla",
+        "avg_review": 4.4
+    },
+    {
+        "hotel": "Euro Japan Residence",
+        "price": 9500,
+        "city": "Ouargla",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Sahara Ouargla",
+        "price": 9000,
+        "city": "Ouargla",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel El Waha",
+        "price": 8500,
+        "city": "Ouargla",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 8000,
+        "city": "Ouargla",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Kalaa",
+        "price": 7000,
+        "city": "M'Sila",
+        "avg_review": 2.8
+    },
+    {
+        "hotel": "Hotel El Waha",
+        "price": 6500,
+        "city": "M'Sila",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 6000,
+        "city": "M'Sila",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel Tassili",
+        "price": 5500,
+        "city": "M'Sila",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Hotel Numidia",
+        "price": 5000,
+        "city": "M'Sila",
+        "avg_review": 3.2
+    },
+    {
+        "hotel": "Hotel El Mouggar",
+        "price": 4500,
+        "city": "M'Sila",
+        "avg_review": 3.1
+    },
+    {
+        "hotel": "Hotel El Manar",
+        "price": 4000,
+        "city": "M'Sila",
+        "avg_review": 3.0
+    },
+    {
+        "hotel": "Hotel In Salah",
+        "price": 8000,
+        "city": "In Salah",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Oasis",
+        "price": 7500,
+        "city": "In Salah",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Sahara",
+        "price": 7000,
+        "city": "In Salah",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Waha",
+        "price": 6500,
+        "city": "In Salah",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 6000,
+        "city": "In Salah",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Tassili",
+        "price": 5500,
+        "city": "In Salah",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Numidia",
+        "price": 5000,
+        "city": "In Salah",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel El Ghoula",
+        "price": 6500,
+        "city": "Laghouat",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Résidence Tizghen",
+        "price": 5500,
+        "city": "Laghouat",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Djebel Amour",
+        "price": 6000,
+        "city": "Laghouat",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel Oasis Laghouat",
+        "price": 7000,
+        "city": "Laghouat",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel El Baraka",
+        "price": 5800,
+        "city": "Laghouat",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Les Zibans",
+        "price": 6200,
+        "city": "Laghouat",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Sahara Club",
+        "price": 7500,
+        "city": "Laghouat",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Saoura",
+        "price": 7000,
+        "city": "Béchar",
+        "avg_review": 3.9,
+        "image": "Hotel_Saoura.webp"
+    },
+    {
+        "hotel": "Hotel Grand Erg",
+        "price": 7200,
+        "city": "Béchar",
+        "avg_review": 4.0,
+        "image": "Hotel_Grand_Erg.webp"
+    },
+    {
+        "hotel": "Hotel El Mordjane",
+        "price": 6800,
+        "city": "Béchar",
+        "avg_review": 3.7,
+        "image": "Hotel_El_Mordjane.webp"
+    },
+    {
+        "hotel": "Antar Hotel",
+        "price": 8163,
+        "city": "Béchar",
+        "avg_review": 3.2,
+        "image": "Antar_Hotel.webp"
+    },
+    {
+        "hotel": "Hotel Chréa",
+        "price": 8000,
+        "city": "Blida",
+        "avg_review": 4.1,
+        "image": "Hotel_Chréa.jpg"
+    },
+    {
+        "hotel": "Hotel El Kef",
+        "price": 7500,
+        "city": "Blida",
+        "avg_review": 3.9,
+        "image": "Hotel_El_Kef.jpg"
+    },
+    {
+        "hotel": "Hotel El Annasser",
+        "price": 7000,
+        "city": "Blida",
+        "avg_review": 3.8,
+        "image": "Hotel_El_Annasser.jpg"
+    },
+    {
+        "hotel": "Hotel Atlas",
+        "price": 7200,
+        "city": "Blida",
+        "avg_review": 3.9,
+        "image": "Hotel_Atlas.jpg"
+    },
+    {
+        "hotel": "Hotel Blida Plaza",
+        "price": 9000,
+        "city": "Blida",
+        "avg_review": 4.3,
+        "image": "Hotel_Blida_Plaza.jpg"
+    },
+    {
+        "hotel": "Hotel Tahat",
+        "price": 9000,
+        "city": "Tamanrasset",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Assekrem",
+        "price": 8500,
+        "city": "Tamanrasset",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Hoggar",
+        "price": 9500,
+        "city": "Tamanrasset",
+        "avg_review": 4.3
+    },
+    {
+        "hotel": "Hotel Tamanrasset Inn",
+        "price": 8000,
+        "city": "Tamanrasset",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Désert Rose",
+        "price": 8800,
+        "city": "Tamanrasset",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Tin Hinan",
+        "price": 9200,
+        "city": "Tamanrasset",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Sahara Lodge",
+        "price": 8700,
+        "city": "Tamanrasset",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Tagdempt",
+        "price": 6000,
+        "city": "Tiaret",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel El Wahat",
+        "price": 5500,
+        "city": "Tiaret",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Tiaret Plaza",
+        "price": 7000,
+        "city": "Tiaret",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Les Oliviers",
+        "price": 6500,
+        "city": "Tiaret",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Djebel",
+        "price": 6200,
+        "city": "Tiaret",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Numidia Tiaret",
+        "price": 6800,
+        "city": "Tiaret",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Zianides",
+        "price": 7200,
+        "city": "Tiaret",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel El Youdi",
+        "price": 5000,
+        "city": "Saïda",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel Djebel Ouarkziz",
+        "price": 4500,
+        "city": "Saïda",
+        "avg_review": 3.2
+    },
+    {
+        "hotel": "Hotel Saïda Center",
+        "price": 5500,
+        "city": "Saïda",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Les Pins",
+        "price": 6000,
+        "city": "Saïda",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel El Mountazah",
+        "price": 5200,
+        "city": "Saïda",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Hammam Rabbi",
+        "price": 5800,
+        "city": "Saïda",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Saïda Plaza",
+        "price": 6500,
+        "city": "Saïda",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Mekerra",
+        "price": 5800,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Sidi Brahim",
+        "price": 5200,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Bel Abbès Inn",
+        "price": 6000,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel El Qods",
+        "price": 5500,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Les Glycines",
+        "price": 6200,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Medina",
+        "price": 6500,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Ziri Ibn Atiya",
+        "price": 7000,
+        "city": "Sidi Bel Abbès",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Hammam Debagh",
+        "price": 6200,
+        "city": "Guelma",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Numidie",
+        "price": 5700,
+        "city": "Guelma",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel Guelma Plaza",
+        "price": 6800,
+        "city": "Guelma",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel El Hachimia",
+        "price": 6000,
+        "city": "Guelma",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Les Thermes",
+        "price": 6500,
+        "city": "Guelma",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Calama",
+        "price": 7000,
+        "city": "Guelma",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel El Djenina",
+        "price": 5500,
+        "city": "Guelma",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Rym",
+        "price": 7500,
+        "city": "Mostaganem",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Les Sablettes",
+        "price": 7000,
+        "city": "Mostaganem",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Mostaganem Beach",
+        "price": 8000,
+        "city": "Mostaganem",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel El Marsa",
+        "price": 7200,
+        "city": "Mostaganem",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Sidi Lakhdar",
+        "price": 6800,
+        "city": "Mostaganem",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Oued El Kheir",
+        "price": 6500,
+        "city": "Mostaganem",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Mazagran",
+        "price": 7800,
+        "city": "Mostaganem",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Emir Abdelkader",
+        "price": 6500,
+        "city": "Mascara",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Mokrani",
+        "price": 6000,
+        "city": "Mascara",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Mascara Plaza",
+        "price": 7000,
+        "city": "Mascara",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel El Amir",
+        "price": 6800,
+        "city": "Mascara",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Les Oliviers",
+        "price": 6200,
+        "city": "Mascara",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel Sidi Kada",
+        "price": 5800,
+        "city": "Mascara",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Ghriss",
+        "price": 7200,
+        "city": "Mascara",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Djanet",
+        "price": 9500,
+        "city": "Illizi",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Tassili N'Ajjer",
+        "price": 8500,
+        "city": "Illizi",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Illizi Safari",
+        "price": 9000,
+        "city": "Illizi",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Tadrart",
+        "price": 8800,
+        "city": "Illizi",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Oasis Illizi",
+        "price": 8200,
+        "city": "Illizi",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Erg Admer",
+        "price": 9200,
+        "city": "Illizi",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Tin Alkoum",
+        "price": 8700,
+        "city": "Illizi",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel La Cigale",
+        "price": 7200,
+        "city": "El Tarf",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Les Plages",
+        "price": 6800,
+        "city": "El Tarf",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Kala",
+        "price": 7500,
+        "city": "El Tarf",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Lac des Oiseaux",
+        "price": 7000,
+        "city": "El Tarf",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Cap Rosa",
+        "price": 7800,
+        "city": "El Tarf",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Les Palmiers",
+        "price": 6500,
+        "city": "El Tarf",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel El Tarf Plaza",
+        "price": 8000,
+        "city": "El Tarf",
+        "avg_review": 4.2
+    },
+    {
+        "hotel": "Hotel Oasis Rouge",
+        "price": 8000,
+        "city": "Tindouf",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel Reggane",
+        "price": 7500,
+        "city": "Tindouf",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Tindouf Plaza",
+        "price": 8500,
+        "city": "Tindouf",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel El Hamada",
+        "price": 7800,
+        "city": "Tindouf",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Sahara Lodge",
+        "price": 8200,
+        "city": "Tindouf",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel Bordj Badji Mokhtar",
+        "price": 7000,
+        "city": "Tindouf",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Les Dunes",
+        "price": 8800,
+        "city": "Tindouf",
+        "avg_review": 4.1
+    },
+    {
+        "hotel": "Hotel Boucheligua",
+        "price": 5500,
+        "city": "Tissemsilt",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel El Medad",
+        "price": 5000,
+        "city": "Tissemsilt",
+        "avg_review": 3.3
+    },
+    {
+        "hotel": "Hotel Tissemsilt Inn",
+        "price": 6000,
+        "city": "Tissemsilt",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Les Cèdres",
+        "price": 5800,
+        "city": "Tissemsilt",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Theniet El Had",
+        "price": 5200,
+        "city": "Tissemsilt",
+        "avg_review": 3.4
+    },
+    {
+        "hotel": "Hotel Oued Hallail",
+        "price": 6200,
+        "city": "Tissemsilt",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel Tissemsilt Plaza",
+        "price": 6500,
+        "city": "Tissemsilt",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Souf",
+        "price": 7000,
+        "city": "El Oued",
+        "avg_review": 3.9,
+        "image": "Hotel_Souf.jpg"
+    },
+    {
+        "hotel": "Hotel El Oued Plaza",
+        "price": 7500,
+        "city": "El Oued",
+        "avg_review": 4.0,
+        "image": "Hotel_El_Oued_Plaza.webp"
+    },
+    {
+        "hotel": "Hotel Oasis El Oued",
+        "price": 7200,
+        "city": "El Oued",
+        "avg_review": 4.0,
+        "image": "Hotel_Oasis_El_Oued.webp"
+    },
+    {
+        "hotel": "Hotel Sahara Inn",
+        "price": 7800,
+        "city": "El Oued",
+        "avg_review": 4.1,
+        "image": "Hotel_Sahara_Inn.jpg"
+    },
+    {
+        "hotel": "Hotel Thagaste",
+        "price": 6000,
+        "city": "Souk Ahras",
+        "avg_review": 3.7
+    },
+    {
+        "hotel": "Hotel Saint Augustin",
+        "price": 5800,
+        "city": "Souk Ahras",
+        "avg_review": 3.6
+    },
+    {
+        "hotel": "Hotel Souk Ahras Plaza",
+        "price": 6500,
+        "city": "Souk Ahras",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Numidia",
+        "price": 6200,
+        "city": "Souk Ahras",
+        "avg_review": 3.8
+    },
+    {
+        "hotel": "Hotel Tiffech",
+        "price": 5500,
+        "city": "Souk Ahras",
+        "avg_review": 3.5
+    },
+    {
+        "hotel": "Hotel Les Oliviers",
+        "price": 6800,
+        "city": "Souk Ahras",
+        "avg_review": 3.9
+    },
+    {
+        "hotel": "Hotel Khemissa",
+        "price": 7000,
+        "city": "Souk Ahras",
+        "avg_review": 4.0
+    },
+    {
+        "hotel": "Hotel AGHA",
+        "price": 5700,
+        "city": "Mila",
+        "avg_review": 3.7,
+        "image": "Hotel_AGHA.jpg"
+    },
+    {
+        "hotel": "Hotel Tapis Rouge",
+        "price": 6500,
+        "city": "Mila",
+        "avg_review": 3.9,
+        "image": "Hotel_Tapis_Rouge.jpg"
+    },
+    {
+        "hotel": "Hotel Djebel Mekter",
+        "price": 5000,
+        "city": "Naâma",
+        "avg_review": 3.4,
+        "image": "Hotel_Djebel_Mekter.webp"
+    },
+    {
+        "hotel": "Hotel Mina",
+        "price": 5800,
+        "city": "Relizane",
+        "avg_review": 3.6,
+        "image": "Hotel_Mina.jpg"
+    },
+    {
+        "hotel": "Hotel Oued Rhiou",
+        "price": 5300,
+        "city": "Relizane",
+        "avg_review": 3.5,
+        "image": "Hotel_Oued_Rhiou.jpg"
+    },
+    {
+        "hotel": "Hotel Relizane Plaza",
+        "price": 6500,
+        "city": "Relizane",
+        "avg_review": 3.8,
+        "image": "Hotel_Relizane_Plaza.jpg"
+    }
+]
